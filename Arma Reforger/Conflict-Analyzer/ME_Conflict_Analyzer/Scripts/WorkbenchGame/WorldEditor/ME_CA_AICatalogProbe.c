@@ -1,5 +1,5 @@
-[WorkbenchPluginAttribute(name: "Read ambient AI catalog", wbModules: {"WorldEditor"}, category: "[ME] Conflict Analyzer/Diagnostics")]
-class ME_CA_AICatalogProbe : WorldEditorPlugin
+[WorkbenchPluginAttribute(name: "Read ambient AI catalog", wbModules: {"ResourceManager", "WorldEditor"}, category: "[ME] Conflict Analyzer/Diagnostics")]
+class ME_CA_AICatalogProbe : WorkbenchPlugin
 {
     int m_Index;
     override void RunCommandline() { Run(); }
