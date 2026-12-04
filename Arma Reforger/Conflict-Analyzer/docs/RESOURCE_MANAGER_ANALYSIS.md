@@ -26,3 +26,11 @@
 
 - [Bohemia: Workbench Plugin](https://community.bistudio.com/wiki/Arma_Reforger:Workbench_Plugin).
 - [Bohemia: BaseContainerTools](https://community.bistudio.com/wikidata/external-data/arma-reforger/EnfusionScriptAPIPublic/interfaceBaseContainerTools.html).
+
+## Проба мира и слоя — 04.12.2026
+
+Добавлена команда Inspect world resource access в ResourceManager. Проверенный процесс 5612 (logs_2026-12-04_13-29-08) завершился на 1.9.0.42: Resource.Load вернул недоступный ресурс для worlds/MP/CTI_Campaign_HQC_Eden.ent, предполагаемого CTI_Campaign_HQC_Eden_Layers/default.layer и worlds/Eden/Eden.ent; COMPLETE присутствует. Недоступность не доказывает отсутствие файлов или правильность предполагаемого пути слоя.
+
+Предварительная попытка FileIO (процесс 16532) и отдельная попытка BaseContainerTools.LoadContainer (13088) не вернулись за 30 секунд; тестовые процессы закрыты. Ожидание разрешения FileIO — гипотеза, интерфейс не наблюдался. Эти попытки не считаются подтверждением недоступности API.
+
+Обход мира, сравнение координат и полноты не реализованы. Следующая проверка — интерактивный доступ FileIO к исходному миру, затем определение реальных слоёв и родительского мира. До неё новый снимок не создаётся, полный перенос остаётся открытым.
