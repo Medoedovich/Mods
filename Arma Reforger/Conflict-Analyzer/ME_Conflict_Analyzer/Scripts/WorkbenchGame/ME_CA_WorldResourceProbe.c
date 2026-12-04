@@ -9,6 +9,8 @@ class ME_CA_WorldResourceProbe : WorkbenchPlugin
         array<string> paths = {"worlds/MP/CTI_Campaign_HQC_Eden.ent", "worlds/MP/CTI_Campaign_HQC_Eden_Layers/default.layer", "worlds/Eden/Eden.ent"};
         foreach (string path : paths)
         {
+            FileHandle file = FileIO.OpenFile(path, FileMode.READ);
+            if (file) { PrintFormat("[ME_CA_WORLD_RESOURCE] FILE bytes=%1 path=%2", file.GetLength(), path); Inspect(file); file.Close(); }
             Resource holder = Resource.Load(path);
             if (!holder || !holder.GetResource())
             {
@@ -24,5 +26,16 @@ class ME_CA_WorldResourceProbe : WorkbenchPlugin
             PrintFormat("[ME_CA_WORLD_RESOURCE] CONTAINER path=%1 class=%2", path, container.GetClassName());
         }
         Print("[ME_CA_WORLD_RESOURCE] COMPLETE");
+    }
+    void Inspect(FileHandle file)
+    {
+        string signature;
+        file.ReadLine(signature);
+        if (signature.StartsWith("EBIN"))
+        {
+            Print("[ME_CA_WORLD_RESOURCE] FORMAT EBIN binary=1 textParsingSkipped=1");
+            return;
+        }
+        Print("[ME_CA_WORLD_RESOURCE] FORMAT UNKNOWN textParsingSkipped=1");
     }
 }
