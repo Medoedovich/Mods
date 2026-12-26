@@ -1,0 +1,67 @@
+{
+  "Status": "TWO_GRID_SCAN_VERIFIED",
+  "World": "enoch",
+  "MapName": "Livonia",
+  "GameVersion": "1.30.164484.93",
+  "WorldSize": 12800,
+  "Bounds": "0 <= X,Z <= WorldSize",
+  "CellSizes": [
+    512,
+    384
+  ],
+  "CompletedCells": [
+    625,
+    1156
+  ],
+  "InstanceMultisetSHA256": "9F71C16895B75B9328F871A33DB508CB4C807A3E70EAC3E5E655E3F4EC451DE8",
+  "MatchingInstanceMultisets": true,
+  "RawInstanceMultisetSHA256": [
+    "82F86FAF0AC5E75B8B1B04CDD453A676F892B95086748E8EDD27CE328442D389",
+    "129AA976D07F5FAE3FF75EA455CAC10657B4F427D61CED2C4EC7C9EF3769698F"
+  ],
+  "RawInstanceMultisetsMatch": false,
+  "RawBuildingInstances": [
+    8527,
+    8528
+  ],
+  "ExcludedInstances": [
+    1,
+    2
+  ],
+  "ExcludedClasses": [
+    "Land_Underground_WaterReservoir_Water"
+  ],
+  "BuildingInstances": 8526,
+  "BuildingClasses": 333,
+  "UnnamedStructureInstances": 182294,
+  "UnnamedStructureModels": 977,
+  "CEGroupInstances": 5753,
+  "CEGroupClasses": 240,
+  "CEMatchedWithinOneMetre": 5753,
+  "CEUnmatchedInstances": 0,
+  "CESourceSHA256": "FE43DF7ADDF71F8C67EEA9DF63F6195A1A230D1EC1F8FE34A739B9C5DEE302D6",
+  "MapInstancesWithoutCE": 2773,
+  "MapClassesWithoutAnyCE": 93,
+  "ClassesWithPartialCEMismatch": 0,
+  "Scope": "Engine-queryable Building/House objects with origins inside terrain bounds; unnamed DZ structures resource-family models reported separately; named script-created water-plane helpers excluded under catalog/scan-exclusions.json",
+  "FullWRPEnumerationProven": false,
+  "ElapsedSeconds": [
+    28.928001403808594,
+    37.061004638671875
+  ],
+  "RunDirectory": "(local run; profiles and logs are not distributed)",
+  "GeneratedAt": "2026-12-26T15:11:47.1448718+03:00",
+  "ExclusionPolicy": "catalog/scan-exclusions.json",
+  "ExclusionPolicySHA256": "5596EC77760CCB720BB74FAB04E68C7E121AFE34124935613B5FC683A5D39FDB",
+  "ExclusionPolicyHashFormat": "UTF-8 LF",
+  "CollectorSourceSHA256": "6AF951A8D041898FBE9BFAB0422B921A3CAFD8C4C5875B80A26F7CBA5B759DAE",
+  "MissionSourceSHA256": "7D97BA66B8FAD34AB0AB798DE73D1179F43A9B73A260B06E81FFA330B7003CF5",
+  "SourceHashFormat": "UTF-8 LF",
+  "CollectorVersion": "0.2.0",
+  "CESourcePath": "DZ\\worlds\\enoch\\ce\\mapgrouppos.xml",
+  "CESourceFile": "installed-mapgrouppos.xml",
+  "ReferenceCESourceSHA256": "FE43DF7ADDF71F8C67EEA9DF63F6195A1A230D1EC1F8FE34A739B9C5DEE302D6",
+  "MatchesReferenceCE": true,
+  "Packaging": "UNPACKED_MISSION",
+  "PBOBuilt": false
+}

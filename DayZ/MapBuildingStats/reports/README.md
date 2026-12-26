@@ -17,8 +17,21 @@ These are official source snapshots processed on 26 December 2026. A game versio
 
 Nasdara's source contains one exact duplicate placement record; it remains included in the 13,937-entry total. The per-map metadata records this explicitly.
 
-A separate [ChernarusPlus native map scan and CE comparison (Russian)](map-chernarusplus/REPORT.ru.md) is available. Livonia, Sakhal and Nasdara have CE reports only at this stage.
+## Native map audits and classes without CE
 
-For ChernarusPlus, there is also a [grouped list of map classes with no CE placements](map-chernarusplus/REPORT-NO-CE.en.md): **155 classes, 6,782 objects**, with a [grouped CSV](map-chernarusplus/classes-without-ce.en.csv). The filter selects classes with zero entries in mapgrouppos.xml; it does not establish whether a prototype exists or whether the model is suitable for additional loot.
+These lists come from independent scans of each loaded terrain, compared with CE captured from the installed game. The no-CE filter selects whole classes with `MapCount > 0` and `CECount = 0`. It does not establish whether a prototype exists or whether a model is suitable for additional loot.
+
+| Map | Retained map objects | No-CE classes | Objects in no-CE classes | No-CE groups | English no-CE list | Grouped CSV | Map audit (Russian) |
+|---|---:|---:|---:|---:|---|---|---|
+| ChernarusPlus | 18,461 | 155 | 6,782 | 27 | [List](map-chernarusplus/REPORT-NO-CE.en.md) | [CSV](map-chernarusplus/classes-without-ce.en.csv) | [Audit](map-chernarusplus/REPORT.ru.md) |
+| Livonia (Enoch) | 8,526 | 93 | 2,773 | 22 | [List](map-enoch/REPORT-NO-CE.en.md) | [CSV](map-enoch/classes-without-ce.en.csv) | [Audit](map-enoch/REPORT.ru.md) |
+| Sakhal | 11,364 | 137 | 3,032 | 26 | [List](map-sakhal/REPORT-NO-CE.en.md) | [CSV](map-sakhal/classes-without-ce.en.csv) | [Audit](map-sakhal/REPORT.ru.md) |
+| Nasdara | 22,887 | 197 | 8,950 | 35 | [List](map-nasdara/REPORT-NO-CE.en.md) | [CSV](map-nasdara/classes-without-ce.en.csv) | [Audit](map-nasdara/REPORT.ru.md) |
+
+DayZDiag version: **1.30.164484.93**. Every retained classname/model/position instance matches between two full-terrain grids, and all registered CE positions and class placement counts match their map objects on all four maps. The captured installed-game CE XML snapshots match the separate official reference snapshots.
+
+Livonia's raw passes contain one and two instances of a script-created water-plane helper. That named class is excluded under the explicit [scan policy](../catalog/scan-exclusions.json), with [raw excluded instances](map-enoch/scan-exclusions.csv) and both raw hashes/counts preserved in its audit. Every remaining object matches; unfiltered raw equality is not claimed for Livonia. Sakhal and Nasdara raw typed-object passes match without exclusions.
+
+The engine family Building/House also includes lamps, gates and stream segments. Unnamed structure models and internal proxies are outside these exact-class lists. The original ChernarusPlus audit retains its historical collector revision; the newer collector includes structures resource families when counting unnamed models on the other terrains.
 
 [Project and usage](../README.md) · [License and attribution](../LICENSE.md)

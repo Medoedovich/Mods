@@ -298,8 +298,22 @@
       "OTHER"
     ]
   },
-  "GeneratedAt": "2026-12-26T14:27:30.6397911+03:00",
+  "GeneratedAt": "2026-12-26T15:06:43.9969068+03:00",
   "Classes": [
+    {
+      "Classname": "EffectArea",
+      "Model": "bmp",
+      "Category": "UNCATEGORIZED",
+      "CategoryLabel": "Без категории",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "UNCATEGORIZED",
+      "GroupLabel": "Без категории",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "EffectArea"
+    },
     {
       "Classname": "Land_Airfield_Radar_Tall",
       "Model": "\\dz\\structures\\military\\airfield\\airfield_radar_tall.p3d",
@@ -311,7 +325,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Airfield_Radar_Tall"
     },
     {
@@ -325,7 +339,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Airfield_ServiceHangar_L"
     },
     {
@@ -339,7 +353,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Airfield_ServiceHangar_R"
     },
     {
@@ -353,7 +367,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AIRFIELDS",
       "GroupLabel": "Специальные объекты → Аэродромы",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Airport_Small_Hangar"
     },
     {
@@ -367,7 +381,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AIRFIELDS",
       "GroupLabel": "Специальные объекты → Аэродромы",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Airport_Small_Hangar2"
     },
     {
@@ -381,7 +395,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AIRFIELDS",
       "GroupLabel": "Специальные объекты → Аэродромы",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Airport_Small_Main"
     },
     {
@@ -395,7 +409,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/BARNS",
       "GroupLabel": "Промышленные объекты → Амбары",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Barn_Wood1"
     },
     {
@@ -409,8 +423,92 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/BARNS",
       "GroupLabel": "Промышленные объекты → Амбары",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Barn_Wood2"
+    },
+    {
+      "Classname": "Land_Bilboard_Beach",
+      "Model": "\\DZ\\structures\\Signs\\Billboards\\Bilboard_Beach.p3d",
+      "Category": "SIGNS",
+      "CategoryLabel": "Знаки и указатели",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SIGNS",
+      "GroupLabel": "Знаки и указатели",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Bilboard_Beach"
+    },
+    {
+      "Classname": "Land_Bilboard_Bienvenudo",
+      "Model": "\\DZ\\structures\\Signs\\Billboards\\Bilboard_Bienvenudo.p3d",
+      "Category": "SIGNS",
+      "CategoryLabel": "Знаки и указатели",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SIGNS",
+      "GroupLabel": "Знаки и указатели",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Bilboard_Bienvenudo"
+    },
+    {
+      "Classname": "Land_Bilboard_likery_bardak",
+      "Model": "\\DZ\\structures\\Signs\\Billboards\\Bilboard_likery_bardak.p3d",
+      "Category": "SIGNS",
+      "CategoryLabel": "Знаки и указатели",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SIGNS",
+      "GroupLabel": "Знаки и указатели",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Bilboard_likery_bardak"
+    },
+    {
+      "Classname": "Land_Bilboard_notacola",
+      "Model": "\\DZ\\structures\\Signs\\Billboards\\Bilboard_notacola.p3d",
+      "Category": "SIGNS",
+      "CategoryLabel": "Знаки и указатели",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SIGNS",
+      "GroupLabel": "Знаки и указатели",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Bilboard_notacola"
+    },
+    {
+      "Classname": "Land_Bilboard_strana_noveho_radu",
+      "Model": "\\DZ\\structures\\Signs\\Billboards\\Bilboard_strana_noveho_radu.p3d",
+      "Category": "SIGNS",
+      "CategoryLabel": "Знаки и указатели",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SIGNS",
+      "GroupLabel": "Знаки и указатели",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Bilboard_strana_noveho_radu"
+    },
+    {
+      "Classname": "Land_Bilboard_vodka",
+      "Model": "\\DZ\\structures\\Signs\\Billboards\\Bilboard_vodka.p3d",
+      "Category": "SIGNS",
+      "CategoryLabel": "Знаки и указатели",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SIGNS",
+      "GroupLabel": "Знаки и указатели",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Bilboard_vodka"
     },
     {
       "Classname": "Land_Boat_Small1",
@@ -423,7 +521,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small1"
     },
     {
@@ -437,7 +535,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small10_Blue"
     },
     {
@@ -451,7 +549,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small10_Red"
     },
     {
@@ -465,7 +563,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small2"
     },
     {
@@ -479,8 +577,50 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small3"
+    },
+    {
+      "Classname": "Land_Boat_Small4",
+      "Model": "\\DZ\\structures_bliss\\Wrecks\\Ships\\Boat_Small4.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Boat_Small4"
+    },
+    {
+      "Classname": "Land_Boat_Small5",
+      "Model": "\\DZ\\structures_bliss\\Wrecks\\Ships\\Boat_Small5.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Boat_Small5"
+    },
+    {
+      "Classname": "Land_Boat_Small6",
+      "Model": "\\DZ\\structures_bliss\\Wrecks\\Ships\\Boat_Small6.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Boat_Small6"
     },
     {
       "Classname": "Land_Boat_Small7",
@@ -493,8 +633,36 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small7"
+    },
+    {
+      "Classname": "Land_Boat_Small8_Blue",
+      "Model": "\\DZ\\structures_sakhal\\wrecks\\Boat_Small8_Blue.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Boat_Small8_Blue"
+    },
+    {
+      "Classname": "Land_Boat_Small8_Red",
+      "Model": "\\DZ\\structures_sakhal\\wrecks\\Boat_Small8_Red.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Boat_Small8_Red"
     },
     {
       "Classname": "Land_Boat_Small9",
@@ -507,7 +675,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boat_Small9"
     },
     {
@@ -521,7 +689,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/HARBOUR",
       "GroupLabel": "Промышленные объекты → Порты и причалы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Boathouse"
     },
     {
@@ -535,7 +703,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Bunker3_1"
     },
     {
@@ -549,8 +717,22 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Bunker3_2"
+    },
+    {
+      "Classname": "Land_Buoy",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Buoy.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Buoy"
     },
     {
       "Classname": "Land_BusStation_building",
@@ -563,7 +745,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/BUS",
       "GroupLabel": "Жилые здания → Автостанции и остановки",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_BusStation_building"
     },
     {
@@ -577,7 +759,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/BUS",
       "GroupLabel": "Жилые здания → Автостанции и остановки",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_BusStation_wall_bench"
     },
     {
@@ -591,7 +773,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/BUS",
       "GroupLabel": "Жилые здания → Автостанции и остановки",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_BusStop_Village2"
     },
     {
@@ -605,7 +787,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_ExpeditionA"
     },
     {
@@ -619,7 +801,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_ExpeditionB"
     },
     {
@@ -633,7 +815,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_ExpeditionC"
     },
     {
@@ -647,7 +829,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_Hall1"
     },
     {
@@ -661,7 +843,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_Hall2_Brick"
     },
     {
@@ -675,8 +857,22 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_Hall2_Grey"
+    },
+    {
+      "Classname": "Land_CementWorks_MillA",
+      "Model": "\\dz\\structures\\industrial\\cementworks\\CementWorks_MillA.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "CEMENTWORKS",
+      "SubcategoryLabel": "Цементный завод",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/CEMENTWORKS",
+      "GroupLabel": "Промышленные объекты → Цементный завод",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_CementWorks_MillA"
     },
     {
       "Classname": "Land_CementWorks_MillB",
@@ -689,7 +885,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_MillB"
     },
     {
@@ -703,7 +899,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CEMENTWORKS",
       "GroupLabel": "Промышленные объекты → Цементный завод",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CementWorks_MillC"
     },
     {
@@ -717,7 +913,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/CHURCHES",
       "GroupLabel": "Специальные объекты → Церкви и часовни",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Chapel"
     },
     {
@@ -731,8 +927,22 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/CHURCHES",
       "GroupLabel": "Специальные объекты → Церкви и часовни",
-      "ModelSource": "DZ/structures_bliss/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Chapel2_White_Dam"
+    },
+    {
+      "Classname": "Land_Church2_1",
+      "Model": "\\dz\\structures\\specific\\churches\\Church2_1.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "CHURCHES",
+      "SubcategoryLabel": "Церкви и часовни",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/CHURCHES",
+      "GroupLabel": "Специальные объекты → Церкви и часовни",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Church2_1"
     },
     {
       "Classname": "Land_Church2_2",
@@ -745,7 +955,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/CHURCHES",
       "GroupLabel": "Специальные объекты → Церкви и часовни",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Church2_2"
     },
     {
@@ -759,7 +969,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/CHURCHES",
       "GroupLabel": "Специальные объекты → Церкви и часовни",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Church3"
     },
     {
@@ -773,7 +983,7 @@
       "FamilyLabel": "Пожарные части",
       "GroupKey": "RESIDENTIAL/CITY/FIRESTATIONS",
       "GroupLabel": "Жилые здания → Городские здания → Пожарные части",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_FireStation"
     },
     {
@@ -787,7 +997,7 @@
       "FamilyLabel": "Больницы",
       "GroupKey": "RESIDENTIAL/CITY/HOSPITALS",
       "GroupLabel": "Жилые здания → Городские здания → Больницы",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Hospital_East"
     },
     {
@@ -801,7 +1011,7 @@
       "FamilyLabel": "Больницы",
       "GroupKey": "RESIDENTIAL/CITY/HOSPITALS",
       "GroupLabel": "Жилые здания → Городские здания → Больницы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Hospital_Ghost1"
     },
     {
@@ -815,7 +1025,7 @@
       "FamilyLabel": "Больницы",
       "GroupKey": "RESIDENTIAL/CITY/HOSPITALS",
       "GroupLabel": "Жилые здания → Городские здания → Больницы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Hospital_Ghost2"
     },
     {
@@ -829,7 +1039,7 @@
       "FamilyLabel": "Школы",
       "GroupKey": "RESIDENTIAL/CITY/SCHOOLS",
       "GroupLabel": "Жилые здания → Городские здания → Школы",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_School_East"
     },
     {
@@ -843,7 +1053,7 @@
       "FamilyLabel": "Киоски",
       "GroupKey": "RESIDENTIAL/CITY/KIOSKS",
       "GroupLabel": "Жилые здания → Городские здания → Киоски",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Stand_FastFood"
     },
     {
@@ -857,7 +1067,7 @@
       "FamilyLabel": "Киоски",
       "GroupKey": "RESIDENTIAL/CITY/KIOSKS",
       "GroupLabel": "Жилые здания → Городские здания → Киоски",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Stand_Grocery"
     },
     {
@@ -871,7 +1081,7 @@
       "FamilyLabel": "Киоски",
       "GroupKey": "RESIDENTIAL/CITY/KIOSKS",
       "GroupLabel": "Жилые здания → Городские здания → Киоски",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Stand_News1"
     },
     {
@@ -885,7 +1095,7 @@
       "FamilyLabel": "Киоски",
       "GroupKey": "RESIDENTIAL/CITY/KIOSKS",
       "GroupLabel": "Жилые здания → Городские здания → Киоски",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Stand_News2"
     },
     {
@@ -899,7 +1109,7 @@
       "FamilyLabel": "Магазины",
       "GroupKey": "RESIDENTIAL/CITY/STORES",
       "GroupLabel": "Жилые здания → Городские здания → Магазины",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_City_Store_WithStairs"
     },
     {
@@ -913,7 +1123,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/COALPLANT",
       "GroupLabel": "Промышленные объекты → Угольные предприятия",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_CoalPlant_Main"
     },
     {
@@ -927,7 +1137,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONSTRUCTION",
       "GroupLabel": "Промышленные объекты → Стройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Construction_Building"
     },
     {
@@ -941,7 +1151,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONSTRUCTION",
       "GroupLabel": "Промышленные объекты → Стройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Construction_Crane"
     },
     {
@@ -955,7 +1165,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONSTRUCTION",
       "GroupLabel": "Промышленные объекты → Стройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Construction_House1"
     },
     {
@@ -969,7 +1179,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONSTRUCTION",
       "GroupLabel": "Промышленные объекты → Стройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Construction_House2"
     },
     {
@@ -983,7 +1193,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONTAINERS",
       "GroupLabel": "Промышленные объекты → Контейнеры",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Container_1Aoh"
     },
     {
@@ -997,7 +1207,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONTAINERS",
       "GroupLabel": "Промышленные объекты → Контейнеры",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Container_1Bo"
     },
     {
@@ -1011,7 +1221,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONTAINERS",
       "GroupLabel": "Промышленные объекты → Контейнеры",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Container_1Mo"
     },
     {
@@ -1025,8 +1235,22 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/CONTAINERS",
       "GroupLabel": "Промышленные объекты → Контейнеры",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Container_1Moh"
+    },
+    {
+      "Classname": "Land_Conveyor_End",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\stockyard\\Conveyor_End.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "STOCKYARDS",
+      "SubcategoryLabel": "Складские площадки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/STOCKYARDS",
+      "GroupLabel": "Промышленные объекты → Складские площадки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Conveyor_End"
     },
     {
       "Classname": "Land_DieselPowerPlant_Building",
@@ -1039,7 +1263,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_DieselPowerPlant_Building"
     },
     {
@@ -1053,7 +1277,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_DieselPowerPlant_Tank_Big"
     },
     {
@@ -1067,8 +1291,36 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_DieselPowerPlant_Tank_Small"
+    },
+    {
+      "Classname": "Land_DryDock_End",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\DryDock_End.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_DryDock_End"
+    },
+    {
+      "Classname": "Land_DryDock_Middle",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\DryDock_Middle.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_DryDock_Middle"
     },
     {
       "Classname": "Land_Factory_Lathes",
@@ -1081,7 +1333,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/FACTORIES",
       "GroupLabel": "Промышленные объекты → Фабрики",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Factory_Lathes"
     },
     {
@@ -1095,7 +1347,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/FACTORIES",
       "GroupLabel": "Промышленные объекты → Фабрики",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Factory_Small"
     },
     {
@@ -1109,7 +1361,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/FARMS",
       "GroupLabel": "Промышленные объекты → Фермерские постройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Farm_CowshedA"
     },
     {
@@ -1123,7 +1375,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/FARMS",
       "GroupLabel": "Промышленные объекты → Фермерские постройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Farm_CowshedB"
     },
     {
@@ -1137,8 +1389,36 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/FARMS",
       "GroupLabel": "Промышленные объекты → Фермерские постройки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Farm_CowshedC"
+    },
+    {
+      "Classname": "Land_Farm_Hopper",
+      "Model": "\\dz\\structures\\industrial\\farms\\farm_hopper.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "FARMS",
+      "SubcategoryLabel": "Фермерские постройки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/FARMS",
+      "GroupLabel": "Промышленные объекты → Фермерские постройки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Farm_Hopper"
+    },
+    {
+      "Classname": "Land_Farm_WaterTower_Small",
+      "Model": "\\dz\\structures\\industrial\\farms\\farm_watertower_small.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "FARMS",
+      "SubcategoryLabel": "Фермерские постройки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/FARMS",
+      "GroupLabel": "Промышленные объекты → Фермерские постройки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Farm_WaterTower_Small"
     },
     {
       "Classname": "Land_FuelStation_Build",
@@ -1151,8 +1431,22 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/FUELSTATIONS",
       "GroupLabel": "Специальные объекты → Автозаправки",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_FuelStation_Build"
+    },
+    {
+      "Classname": "Land_FuelStation_Feed",
+      "Model": "\\dz\\structures\\specific\\fuelstation\\Fuelstation_Feed.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "FUELSTATIONS",
+      "SubcategoryLabel": "Автозаправки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/FUELSTATIONS",
+      "GroupLabel": "Специальные объекты → Автозаправки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_FuelStation_Feed"
     },
     {
       "Classname": "Land_Garage_Big",
@@ -1165,8 +1459,22 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/GARAGES",
       "GroupLabel": "Промышленные объекты → Гаражи",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Garage_Big"
+    },
+    {
+      "Classname": "Land_Garage_Medium",
+      "Model": "\\DZ\\structures_bliss\\Industrial\\Garages\\Garage_Medium.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "GARAGES",
+      "SubcategoryLabel": "Гаражи",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/GARAGES",
+      "GroupLabel": "Промышленные объекты → Гаражи",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Garage_Medium"
     },
     {
       "Classname": "Land_Garage_Office",
@@ -1179,7 +1487,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/GARAGES",
       "GroupLabel": "Промышленные объекты → Гаражи",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Garage_Office"
     },
     {
@@ -1193,7 +1501,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/GARAGES",
       "GroupLabel": "Промышленные объекты → Гаражи",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Garage_Row_Big"
     },
     {
@@ -1207,7 +1515,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/GARAGES",
       "GroupLabel": "Промышленные объекты → Гаражи",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Garage_Row_Small"
     },
     {
@@ -1221,7 +1529,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/GARAGES",
       "GroupLabel": "Промышленные объекты → Гаражи",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Garage_Small"
     },
     {
@@ -1235,7 +1543,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/GARAGES",
       "GroupLabel": "Промышленные объекты → Гаражи",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Garage_Tall"
     },
     {
@@ -1249,7 +1557,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_CoolingStack"
     },
     {
@@ -1263,7 +1571,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_Corridor_Main"
     },
     {
@@ -1277,8 +1585,22 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_DrillTower"
+    },
+    {
+      "Classname": "Land_Geoplant_MainHall_Left",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_MainHall_Left.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_MainHall_Left"
     },
     {
       "Classname": "Land_Geoplant_MainHall_Middle",
@@ -1291,8 +1613,22 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_MainHall_Middle"
+    },
+    {
+      "Classname": "Land_Geoplant_MainHall_Right",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_MainHall_Right.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_MainHall_Right"
     },
     {
       "Classname": "Land_Geoplant_MaintenanceHall",
@@ -1305,8 +1641,36 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_MaintenanceHall"
+    },
+    {
+      "Classname": "Land_Geoplant_MaintenanceHall_Corridor",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_MaintenanceHall_Corridor.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_MaintenanceHall_Corridor"
+    },
+    {
+      "Classname": "Land_Geoplant_OpenTank",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_OpenTank.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_OpenTank"
     },
     {
       "Classname": "Land_Geoplant_PipeHall",
@@ -1319,7 +1683,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_PipeHall"
     },
     {
@@ -1333,8 +1697,64 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Geoplant_PowerHall"
+    },
+    {
+      "Classname": "Land_Geoplant_PowerHall_Corridor",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_PowerHall_Corridor.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_PowerHall_Corridor"
+    },
+    {
+      "Classname": "Land_Geoplant_PowerHall_Pole",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_PowerHall_Pole.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_PowerHall_Pole"
+    },
+    {
+      "Classname": "Land_Geoplant_Well_Edgy",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_Well_Edgy.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_Well_Edgy"
+    },
+    {
+      "Classname": "Land_Geoplant_Well_Round",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\powerplant\\Geoplant_Well_Round.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "POWER",
+      "SubcategoryLabel": "Энергетика",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/POWER",
+      "GroupLabel": "Промышленные объекты → Энергетика",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Geoplant_Well_Round"
     },
     {
       "Classname": "Land_Guardhouse",
@@ -1347,7 +1767,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/BUILDINGS",
       "GroupLabel": "Промышленные объекты → Промышленные здания",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Guardhouse"
     },
     {
@@ -1361,7 +1781,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/HOTELS",
       "GroupLabel": "Специальные объекты → Гостиницы и виллы",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Hotel"
     },
     {
@@ -1375,7 +1795,7 @@
       "FamilyLabel": "Пабы",
       "GroupKey": "RESIDENTIAL/HOUSE/PUBS",
       "GroupLabel": "Жилые здания → Дома → Пабы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1B01_Pub"
     },
     {
@@ -1389,7 +1809,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W01"
     },
     {
@@ -1403,7 +1823,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W01_Red"
     },
     {
@@ -1417,7 +1837,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W02"
     },
     {
@@ -1431,7 +1851,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W02_Blue"
     },
     {
@@ -1445,7 +1865,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W03"
     },
     {
@@ -1459,7 +1879,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W03_Yellow"
     },
     {
@@ -1473,7 +1893,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W04"
     },
     {
@@ -1487,7 +1907,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W04_Yellow"
     },
     {
@@ -1501,7 +1921,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W05"
     },
     {
@@ -1515,7 +1935,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W05_Yellow"
     },
     {
@@ -1529,7 +1949,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W06"
     },
     {
@@ -1543,7 +1963,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W06_Blue"
     },
     {
@@ -1557,7 +1977,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W07"
     },
     {
@@ -1571,7 +1991,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W07_Green"
     },
     {
@@ -1585,7 +2005,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W08"
     },
     {
@@ -1599,7 +2019,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W08_Blue"
     },
     {
@@ -1613,7 +2033,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W08_Brown"
     },
     {
@@ -1627,7 +2047,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W09"
     },
     {
@@ -1641,7 +2061,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W09_Yellow"
     },
     {
@@ -1655,7 +2075,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W10"
     },
     {
@@ -1669,7 +2089,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W10_Brown"
     },
     {
@@ -1683,7 +2103,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W11"
     },
     {
@@ -1697,7 +2117,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W11_Blue"
     },
     {
@@ -1711,7 +2131,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W12"
     },
     {
@@ -1725,7 +2145,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W12_Brown"
     },
     {
@@ -1739,7 +2159,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W13_Dam_NoIvy"
     },
     {
@@ -1753,7 +2173,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W13_Dam_Snow"
     },
     {
@@ -1767,7 +2187,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W14_Dam"
     },
     {
@@ -1781,7 +2201,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W14_Dam_Snow"
     },
     {
@@ -1795,7 +2215,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W15_Dam"
     },
     {
@@ -1809,7 +2229,7 @@
       "FamilyLabel": "Дом 1W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_1W",
       "GroupLabel": "Жилые здания → Дома → Дом 1W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_1W15_Dam_Snow"
     },
     {
@@ -1823,7 +2243,7 @@
       "FamilyLabel": "Дом 2B",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2B",
       "GroupLabel": "Жилые здания → Дома → Дом 2B",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2B01"
     },
     {
@@ -1837,7 +2257,7 @@
       "FamilyLabel": "Дом 2B",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2B",
       "GroupLabel": "Жилые здания → Дома → Дом 2B",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2B02"
     },
     {
@@ -1851,7 +2271,7 @@
       "FamilyLabel": "Дом 2B",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2B",
       "GroupLabel": "Жилые здания → Дома → Дом 2B",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2B03"
     },
     {
@@ -1865,7 +2285,7 @@
       "FamilyLabel": "Дом 2B",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2B",
       "GroupLabel": "Жилые здания → Дома → Дом 2B",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2B04"
     },
     {
@@ -1879,7 +2299,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W01"
     },
     {
@@ -1893,7 +2313,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W01_Yellow"
     },
     {
@@ -1907,7 +2327,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W02"
     },
     {
@@ -1921,7 +2341,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W03"
     },
     {
@@ -1935,7 +2355,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W03_Brown"
     },
     {
@@ -1949,7 +2369,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W04"
     },
     {
@@ -1963,7 +2383,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W04_Blue"
     },
     {
@@ -1977,7 +2397,7 @@
       "FamilyLabel": "Дом 2W",
       "GroupKey": "RESIDENTIAL/HOUSE/HOUSE_2W",
       "GroupLabel": "Жилые здания → Дома → Дом 2W",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_House_2W04_Yellow"
     },
     {
@@ -1991,7 +2411,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/HARBOUR",
       "GroupLabel": "Промышленные объекты → Порты и причалы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Lighthouse"
     },
     {
@@ -2005,8 +2425,36 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AMUSEMENT",
       "GroupLabel": "Специальные объекты → Парки аттракционов",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Lunapark_Autodrome"
+    },
+    {
+      "Classname": "Land_Lunapark_Bumper_Car",
+      "Model": "\\dz\\structures\\specific\\lunapark\\Lunapark_Bumper_Car.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "AMUSEMENT",
+      "SubcategoryLabel": "Парки аттракционов",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/AMUSEMENT",
+      "GroupLabel": "Специальные объекты → Парки аттракционов",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Lunapark_Bumper_Car"
+    },
+    {
+      "Classname": "Land_Lunapark_Carousel_Small",
+      "Model": "\\dz\\structures\\specific\\lunapark\\Lunapark_Carousel_Small.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "AMUSEMENT",
+      "SubcategoryLabel": "Парки аттракционов",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/AMUSEMENT",
+      "GroupLabel": "Специальные объекты → Парки аттракционов",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Lunapark_Carousel_Small"
     },
     {
       "Classname": "Land_Lunapark_Carousel_Swan",
@@ -2019,7 +2467,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AMUSEMENT",
       "GroupLabel": "Специальные объекты → Парки аттракционов",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Lunapark_Carousel_Swan"
     },
     {
@@ -2033,7 +2481,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AMUSEMENT",
       "GroupLabel": "Специальные объекты → Парки аттракционов",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Lunapark_Ferris_wheel"
     },
     {
@@ -2047,7 +2495,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/AMUSEMENT",
       "GroupLabel": "Специальные объекты → Парки аттракционов",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Lunapark_Shooting_Gallery"
     },
     {
@@ -2061,7 +2509,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MEDICAL",
       "GroupLabel": "Жилые здания → Медицинские здания",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Medical_Tent_Big"
     },
     {
@@ -2075,7 +2523,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MEDICAL",
       "GroupLabel": "Жилые здания → Медицинские здания",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Medical_Tent_Shower"
     },
     {
@@ -2089,8 +2537,22 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Airfield_HQ"
+    },
+    {
+      "Classname": "Land_Mil_Antena_K7",
+      "Model": "\\DZ\\structures_sakhal\\military\\radar\\Mil_Antena_K7.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Mil_Antena_K7"
     },
     {
       "Classname": "Land_Mil_Barracks_Round",
@@ -2103,7 +2565,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks_Round"
     },
     {
@@ -2117,7 +2579,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks1"
     },
     {
@@ -2131,7 +2593,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks2"
     },
     {
@@ -2145,7 +2607,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks3"
     },
     {
@@ -2159,7 +2621,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks4"
     },
     {
@@ -2173,7 +2635,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks5"
     },
     {
@@ -2187,7 +2649,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks6_Ghost1"
     },
     {
@@ -2201,7 +2663,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks6_Ghost2"
     },
     {
@@ -2215,8 +2677,22 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Barracks6_Old"
+    },
+    {
+      "Classname": "Land_Mil_CamoNet_Roof_east",
+      "Model": "\\dz\\structures\\military\\Improvised\\Mil_CamoNet_Roof_east.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Mil_CamoNet_Roof_east"
     },
     {
       "Classname": "Land_Mil_ControlTower_East",
@@ -2229,7 +2705,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_ControlTower_East"
     },
     {
@@ -2243,7 +2719,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/FIREDEP",
       "GroupLabel": "Жилые здания → Пожарные части",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_FireStation"
     },
     {
@@ -2257,7 +2733,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Fortified_Nest_Big"
     },
     {
@@ -2271,7 +2747,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Fortified_Nest_Small"
     },
     {
@@ -2285,7 +2761,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_bliss/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_GuardBox_Brown"
     },
     {
@@ -2299,7 +2775,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Guardhouse1"
     },
     {
@@ -2313,7 +2789,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Guardhouse2"
     },
     {
@@ -2327,7 +2803,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_bliss/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_GuardHouse3"
     },
     {
@@ -2341,7 +2817,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_GuardShed"
     },
     {
@@ -2355,7 +2831,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_GuardTower"
     },
     {
@@ -2369,8 +2845,50 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Radome_Big"
+    },
+    {
+      "Classname": "Land_Mil_Radome_Small",
+      "Model": "\\DZ\\structures_sakhal\\military\\radar\\Mil_Radome_Small.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Mil_Radome_Small"
+    },
+    {
+      "Classname": "Land_Mil_ReinforcedTank1_Sakhal",
+      "Model": "\\DZ\\structures_sakhal\\military\\airfield\\Mil_ReinforcedTank1_Sakhal.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Mil_ReinforcedTank1_Sakhal"
+    },
+    {
+      "Classname": "Land_Mil_ReinforcedTank2_Sakhal",
+      "Model": "\\DZ\\structures_sakhal\\military\\airfield\\Mil_ReinforcedTank2_Sakhal.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Mil_ReinforcedTank2_Sakhal"
     },
     {
       "Classname": "Land_Mil_Tent_Big1_1",
@@ -2383,7 +2901,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big1_1"
     },
     {
@@ -2397,7 +2915,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big1_2"
     },
     {
@@ -2411,7 +2929,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big1_3"
     },
     {
@@ -2425,7 +2943,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big1_4"
     },
     {
@@ -2439,7 +2957,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big1_5"
     },
     {
@@ -2453,7 +2971,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big2_1"
     },
     {
@@ -2467,7 +2985,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big2_2"
     },
     {
@@ -2481,7 +2999,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big2_3"
     },
     {
@@ -2495,7 +3013,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big2_4"
     },
     {
@@ -2509,7 +3027,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big2_5"
     },
     {
@@ -2523,7 +3041,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big3"
     },
     {
@@ -2537,8 +3055,22 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mil_Tent_Big4"
+    },
+    {
+      "Classname": "Land_Mil_Tower_Small",
+      "Model": "\\dz\\structures\\military\\houses\\mil_tower_small.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Mil_Tower_Small"
     },
     {
       "Classname": "Land_Mine_Building",
@@ -2551,7 +3083,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/MINES",
       "GroupLabel": "Промышленные объекты → Шахты",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Mine_Building"
     },
     {
@@ -2565,7 +3097,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_misc_chickenCoop"
     },
     {
@@ -2579,8 +3111,64 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_DogHouse"
+    },
+    {
+      "Classname": "Land_Misc_FireBarrel_Blue",
+      "Model": "\\DZ\\structures_sakhal\\residential\\misc\\Misc_FireBarrel_Blue.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_FireBarrel_Blue"
+    },
+    {
+      "Classname": "Land_Misc_FireBarrel_Green",
+      "Model": "\\DZ\\structures_sakhal\\residential\\misc\\Misc_FireBarrel_Green.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_FireBarrel_Green"
+    },
+    {
+      "Classname": "Land_Misc_FireBarrel_Red",
+      "Model": "\\DZ\\structures_sakhal\\residential\\misc\\Misc_FireBarrel_Red.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_FireBarrel_Red"
+    },
+    {
+      "Classname": "Land_Misc_FireBarrel_Yellow",
+      "Model": "\\DZ\\structures_sakhal\\residential\\misc\\Misc_FireBarrel_Yellow.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_FireBarrel_Yellow"
     },
     {
       "Classname": "Land_Misc_Greenhouse",
@@ -2593,7 +3181,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Greenhouse"
     },
     {
@@ -2607,7 +3195,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/MISC",
       "GroupLabel": "Промышленные объекты → Разное",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Pallet_Spawn"
     },
     {
@@ -2621,7 +3209,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Polytunnel"
     },
     {
@@ -2635,7 +3223,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/MISC",
       "GroupLabel": "Промышленные объекты → Разное",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Scaffolding"
     },
     {
@@ -2649,7 +3237,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Table_Large_Spawn"
     },
     {
@@ -2663,8 +3251,36 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Table_Market_Spawn"
+    },
+    {
+      "Classname": "Land_Misc_Through_Static_Frozen",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\misc\\Misc_Through_Static_Frozen.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/MISC",
+      "GroupLabel": "Промышленные объекты → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_Through_Static_Frozen"
+    },
+    {
+      "Classname": "Land_Misc_Through_Trailer_Frozen",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\misc\\Misc_Through_Trailer_Frozen.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/MISC",
+      "GroupLabel": "Промышленные объекты → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_Through_Trailer_Frozen"
     },
     {
       "Classname": "Land_Misc_Toilet_Dry",
@@ -2677,8 +3293,22 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MISC",
       "GroupLabel": "Жилые здания → Разное",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_Toilet_Dry"
+    },
+    {
+      "Classname": "Land_Misc_Toilet_Mobile",
+      "Model": "\\DZ\\structures\\Residential\\Misc\\Misc_Toilet_Mobile.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Misc_Toilet_Mobile"
     },
     {
       "Classname": "Land_Misc_WoodenCrate_Spawn",
@@ -2691,7 +3321,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/MISC",
       "GroupLabel": "Промышленные объекты → Разное",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Misc_WoodenCrate_Spawn"
     },
     {
@@ -2705,8 +3335,36 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/RESEARCH",
       "GroupLabel": "Специальные объекты → Научные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_MobileLaboratory"
+    },
+    {
+      "Classname": "Land_MobileLaboratory_Ruin",
+      "Model": "\\DZ\\structures_sakhal\\specific\\volcano\\MobileLaboratory_Ruin.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "RESEARCH",
+      "SubcategoryLabel": "Научные объекты",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/RESEARCH",
+      "GroupLabel": "Специальные объекты → Научные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_MobileLaboratory_Ruin"
+    },
+    {
+      "Classname": "Land_MooringBuoy",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\MooringBuoy.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_MooringBuoy"
     },
     {
       "Classname": "Land_Office1",
@@ -2719,7 +3377,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/OFFICE",
       "GroupLabel": "Жилые здания → Офисы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Office1"
     },
     {
@@ -2733,7 +3391,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/OFFICE",
       "GroupLabel": "Жилые здания → Офисы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Office2"
     },
     {
@@ -2747,7 +3405,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/OFFICE",
       "GroupLabel": "Жилые здания → Офисы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Office2_Ghost1"
     },
     {
@@ -2761,8 +3419,92 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/OFFICE",
       "GroupLabel": "Жилые здания → Офисы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Office2_Ghost2"
+    },
+    {
+      "Classname": "Land_OutsideThermometer",
+      "Model": "\\dz\\structures_sakhal\\residential\\misc\\OutsideThermometer.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_OutsideThermometer"
+    },
+    {
+      "Classname": "Land_OutsideThermometer_1",
+      "Model": "\\dz\\structures_sakhal\\residential\\misc\\OutsideThermometer_1.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_OutsideThermometer_1"
+    },
+    {
+      "Classname": "Land_OutsideThermometer_2",
+      "Model": "\\dz\\structures_sakhal\\residential\\misc\\OutsideThermometer_2.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_OutsideThermometer_2"
+    },
+    {
+      "Classname": "Land_OutsideThermometer_2_wall",
+      "Model": "\\dz\\structures_sakhal\\residential\\misc\\OutsideThermometer_2_wall.p3d",
+      "Category": "RESIDENTIAL",
+      "CategoryLabel": "Жилые здания",
+      "Subcategory": "MISC",
+      "SubcategoryLabel": "Разное",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RESIDENTIAL/MISC",
+      "GroupLabel": "Жилые здания → Разное",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_OutsideThermometer_2_wall"
+    },
+    {
+      "Classname": "Land_Pier_Concrete4_Ladders",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Concrete4_Ladders.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Concrete4_Ladders"
+    },
+    {
+      "Classname": "Land_Pier_Concrete5_Ladder",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Concrete5_Ladder.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Concrete5_Ladder"
     },
     {
       "Classname": "Land_Pier_Crane_A",
@@ -2775,7 +3517,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/HARBOUR",
       "GroupLabel": "Промышленные объекты → Порты и причалы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Pier_Crane_A"
     },
     {
@@ -2789,8 +3531,36 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/HARBOUR",
       "GroupLabel": "Промышленные объекты → Порты и причалы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Pier_Crane_B"
+    },
+    {
+      "Classname": "Land_Pier_Crane_Submarine",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Crane_Submarine.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Crane_Submarine"
+    },
+    {
+      "Classname": "Land_Pier_Crane2_Base",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Crane2_Base.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Crane2_Base"
     },
     {
       "Classname": "Land_Pier_Crane2_Top",
@@ -2803,8 +3573,134 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/HARBOUR",
       "GroupLabel": "Промышленные объекты → Порты и причалы",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Pier_Crane2_Top"
+    },
+    {
+      "Classname": "Land_Pier_Floating_50m",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Floating_50m.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Floating_50m"
+    },
+    {
+      "Classname": "Land_Pier_Floating_Bridge",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Floating_Bridge.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Floating_Bridge"
+    },
+    {
+      "Classname": "Land_Pier_Wooden3_Ladder",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\harbour\\Pier_Wooden3_Ladder.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "HARBOUR",
+      "SubcategoryLabel": "Порты и причалы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/HARBOUR",
+      "GroupLabel": "Промышленные объекты → Порты и причалы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pier_Wooden3_Ladder"
+    },
+    {
+      "Classname": "Land_Pipe_Big_BuildL",
+      "Model": "\\dz\\structures\\Industrial\\Pipes\\Pipe_Big_BuildL.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "PIPES",
+      "SubcategoryLabel": "Трубопроводы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/PIPES",
+      "GroupLabel": "Промышленные объекты → Трубопроводы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pipe_Big_BuildL"
+    },
+    {
+      "Classname": "Land_Pipe_Big_BuildR",
+      "Model": "\\dz\\structures\\Industrial\\Pipes\\Pipe_Big_BuildR.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "PIPES",
+      "SubcategoryLabel": "Трубопроводы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/PIPES",
+      "GroupLabel": "Промышленные объекты → Трубопроводы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pipe_Big_BuildR"
+    },
+    {
+      "Classname": "Land_Pipe_Big_CornerL",
+      "Model": "\\dz\\structures\\Industrial\\Pipes\\Pipe_Big_CornerL.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "PIPES",
+      "SubcategoryLabel": "Трубопроводы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/PIPES",
+      "GroupLabel": "Промышленные объекты → Трубопроводы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pipe_Big_CornerL"
+    },
+    {
+      "Classname": "Land_Pipe_Big_CornerR",
+      "Model": "\\dz\\structures\\Industrial\\Pipes\\Pipe_Big_CornerR.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "PIPES",
+      "SubcategoryLabel": "Трубопроводы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/PIPES",
+      "GroupLabel": "Промышленные объекты → Трубопроводы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pipe_Big_CornerR"
+    },
+    {
+      "Classname": "Land_Pipe_Big_Ground1",
+      "Model": "\\dz\\structures\\Industrial\\Pipes\\Pipe_Big_Ground1.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "PIPES",
+      "SubcategoryLabel": "Трубопроводы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/PIPES",
+      "GroupLabel": "Промышленные объекты → Трубопроводы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pipe_Big_Ground1"
+    },
+    {
+      "Classname": "Land_Pipe_Big_Ground2",
+      "Model": "\\dz\\structures\\Industrial\\Pipes\\Pipe_Big_Ground2.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "PIPES",
+      "SubcategoryLabel": "Трубопроводы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/PIPES",
+      "GroupLabel": "Промышленные объекты → Трубопроводы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Pipe_Big_Ground2"
     },
     {
       "Classname": "Land_Power_Station",
@@ -2817,7 +3713,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Power_Station"
     },
     {
@@ -2831,7 +3727,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/POWER",
       "GroupLabel": "Промышленные объекты → Энергетика",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Power_Transformer_Build"
     },
     {
@@ -2845,7 +3741,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/QUARRIES",
       "GroupLabel": "Промышленные объекты → Карьеры",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Quarry_Main"
     },
     {
@@ -2859,8 +3755,22 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/RADIO",
       "GroupLabel": "Специальные объекты → Радио- и телецентры",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Radio_building_East"
+    },
+    {
+      "Classname": "Land_Radio_PanelBig",
+      "Model": "\\dz\\structures\\Specific\\Radio\\Radio_PanelBig.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "RADIO",
+      "SubcategoryLabel": "Радио- и телецентры",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/RADIO",
+      "GroupLabel": "Специальные объекты → Радио- и телецентры",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Radio_PanelBig"
     },
     {
       "Classname": "Land_Repair_Center",
@@ -2873,8 +3783,22 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Repair_Center"
+    },
+    {
+      "Classname": "Land_Roadblock_Table",
+      "Model": "\\dz\\structures\\Military\\Improvised\\Roadblock_Table.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Roadblock_Table"
     },
     {
       "Classname": "Land_Roadblock_WoodenCrate",
@@ -2887,8 +3811,106 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Roadblock_WoodenCrate"
+    },
+    {
+      "Classname": "Land_Ruin_Camp_House",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_Camp_House.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_Camp_House"
+    },
+    {
+      "Classname": "Land_Ruin_Chimney",
+      "Model": "\\DZ\\structures\\Ruins\\Ruin_Chimney.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_Chimney"
+    },
+    {
+      "Classname": "Land_Ruin_House_1W01",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_House_1W01.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_House_1W01"
+    },
+    {
+      "Classname": "Land_Ruin_House_1W02",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_House_1W02.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_House_1W02"
+    },
+    {
+      "Classname": "Land_Ruin_House_1W03",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_House_1W03.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_House_1W03"
+    },
+    {
+      "Classname": "Land_Ruin_House_1W05",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_House_1W05.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_House_1W05"
+    },
+    {
+      "Classname": "Land_Ruin_House_1W06",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_House_1W06.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_House_1W06"
     },
     {
       "Classname": "Land_Ruin_HouseBig1_NoIvy_Half",
@@ -2901,7 +3923,7 @@
       "FamilyLabel": "",
       "GroupKey": "RUINS",
       "GroupLabel": "Руины",
-      "ModelSource": "DZ/structures_bliss/ruins/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ruin_HouseBig1_NoIvy_Half"
     },
     {
@@ -2915,7 +3937,7 @@
       "FamilyLabel": "",
       "GroupKey": "RUINS",
       "GroupLabel": "Руины",
-      "ModelSource": "DZ/structures_bliss/ruins/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ruin_HouseBig2_NoIvy_Half"
     },
     {
@@ -2929,8 +3951,64 @@
       "FamilyLabel": "",
       "GroupKey": "RUINS",
       "GroupLabel": "Руины",
-      "ModelSource": "DZ/structures_bliss/ruins/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ruin_HouseBig3_NoIvy_Half"
+    },
+    {
+      "Classname": "Land_Ruin_Shed_Closed2",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_Shed_Closed2.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_Shed_Closed2"
+    },
+    {
+      "Classname": "Land_Ruin_Slum_House2",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_Slum_House2.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_Slum_House2"
+    },
+    {
+      "Classname": "Land_Ruin_Slum_House3",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_Slum_House3.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_Slum_House3"
+    },
+    {
+      "Classname": "Land_Ruin_Slum_House4",
+      "Model": "\\DZ\\structures_bliss\\Ruins\\Ruin_Slum_House4.p3d",
+      "Category": "RUINS",
+      "CategoryLabel": "Руины",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "RUINS",
+      "GroupLabel": "Руины",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Ruin_Slum_House4"
     },
     {
       "Classname": "Land_Sawmill_Building",
@@ -2943,7 +4021,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SAWMILLS",
       "GroupLabel": "Промышленные объекты → Лесопилки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Sawmill_Building"
     },
     {
@@ -2957,7 +4035,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SAWMILLS",
       "GroupLabel": "Промышленные объекты → Лесопилки",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Sawmill_Illuminanttower"
     },
     {
@@ -2971,7 +4049,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SHEDS",
       "GroupLabel": "Промышленные объекты → Сараи и навесы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_Closed"
     },
     {
@@ -2985,7 +4063,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SHEDS",
       "GroupLabel": "Промышленные объекты → Сараи и навесы",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_Closed_Small1"
     },
     {
@@ -2999,7 +4077,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SHEDS",
       "GroupLabel": "Промышленные объекты → Сараи и навесы",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_Closed_Small2"
     },
     {
@@ -3013,7 +4091,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SHEDS",
       "GroupLabel": "Промышленные объекты → Сараи и навесы",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_Closed2"
     },
     {
@@ -3027,7 +4105,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_M1"
     },
     {
@@ -3041,7 +4119,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_M3"
     },
     {
@@ -3055,7 +4133,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_M4"
     },
     {
@@ -3069,7 +4147,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_W1"
     },
     {
@@ -3083,7 +4161,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_W2"
     },
     {
@@ -3097,7 +4175,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_W3"
     },
     {
@@ -3111,7 +4189,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_W4"
     },
     {
@@ -3125,7 +4203,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_W5"
     },
     {
@@ -3139,7 +4217,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SHEDS",
       "GroupLabel": "Жилые здания → Сараи",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Shed_W6"
     },
     {
@@ -3153,7 +4231,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ship_Big_BackA"
     },
     {
@@ -3167,7 +4245,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ship_Big_BackB"
     },
     {
@@ -3181,7 +4259,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ship_Big_Castle"
     },
     {
@@ -3195,7 +4273,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ship_Big_FrontA"
     },
     {
@@ -3209,7 +4287,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ship_Big_FrontB"
     },
     {
@@ -3223,7 +4301,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/SHIPS",
       "GroupLabel": "Остовы → Суда и лодки",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Ship_Medium2"
     },
     {
@@ -3237,7 +4315,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House1"
     },
     {
@@ -3251,7 +4329,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House2"
     },
     {
@@ -3265,7 +4343,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House3"
     },
     {
@@ -3279,7 +4357,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House4"
     },
     {
@@ -3293,7 +4371,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House5"
     },
     {
@@ -3307,7 +4385,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House6"
     },
     {
@@ -3321,7 +4399,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/SLUMS",
       "GroupLabel": "Жилые здания → Трущобы",
-      "ModelSource": "DZ/structures_bliss/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Slum_House7"
     },
     {
@@ -3335,7 +4413,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SMOKESTACKS",
       "GroupLabel": "Промышленные объекты → Дымовые трубы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Smokestack_Big"
     },
     {
@@ -3349,7 +4427,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SMOKESTACKS",
       "GroupLabel": "Промышленные объекты → Дымовые трубы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Smokestack_Brick"
     },
     {
@@ -3363,8 +4441,36 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/SMOKESTACKS",
       "GroupLabel": "Промышленные объекты → Дымовые трубы",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Smokestack_Medium"
+    },
+    {
+      "Classname": "Land_Smokestack_Metal",
+      "Model": "\\dz\\structures\\industrial\\smokestacks\\smokestack_metal.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "SMOKESTACKS",
+      "SubcategoryLabel": "Дымовые трубы",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/SMOKESTACKS",
+      "GroupLabel": "Промышленные объекты → Дымовые трубы",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Smokestack_Metal"
+    },
+    {
+      "Classname": "Land_Static_An2",
+      "Model": "\\DZ\\structures_sakhal\\wrecks\\Static_An2.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "AIRCRAFT",
+      "SubcategoryLabel": "Авиация",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/AIRCRAFT",
+      "GroupLabel": "Остовы → Авиация",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Static_An2"
     },
     {
       "Classname": "Land_Static_Mi8_Civilian",
@@ -3377,8 +4483,162 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/AIRCRAFT",
       "GroupLabel": "Остовы → Авиация",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Static_Mi8_Civilian"
+    },
+    {
+      "Classname": "Land_Stockyard_Crusher",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\stockyard\\Stockyard_Crusher.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "STOCKYARDS",
+      "SubcategoryLabel": "Складские площадки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/STOCKYARDS",
+      "GroupLabel": "Промышленные объекты → Складские площадки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Stockyard_Crusher"
+    },
+    {
+      "Classname": "Land_Stockyard_Reclaimer",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\stockyard\\Stockyard_Reclaimer.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "STOCKYARDS",
+      "SubcategoryLabel": "Складские площадки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/STOCKYARDS",
+      "GroupLabel": "Промышленные объекты → Складские площадки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Stockyard_Reclaimer"
+    },
+    {
+      "Classname": "Land_Stockyard_Shiploader",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\stockyard\\Stockyard_Shiploader.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "STOCKYARDS",
+      "SubcategoryLabel": "Складские площадки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/STOCKYARDS",
+      "GroupLabel": "Промышленные объекты → Складские площадки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Stockyard_Shiploader"
+    },
+    {
+      "Classname": "Land_Stockyard_Shiploader_Arm",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\stockyard\\Stockyard_Shiploader_Arm.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "STOCKYARDS",
+      "SubcategoryLabel": "Складские площадки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/STOCKYARDS",
+      "GroupLabel": "Промышленные объекты → Складские площадки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Stockyard_Shiploader_Arm"
+    },
+    {
+      "Classname": "Land_Submarine_Back",
+      "Model": "\\DZ\\structures_sakhal\\wrecks\\Submarine_Back.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Submarine_Back"
+    },
+    {
+      "Classname": "Land_Submarine_Front",
+      "Model": "\\DZ\\structures_sakhal\\wrecks\\Submarine_Front.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Submarine_Front"
+    },
+    {
+      "Classname": "Land_Submarine_Middle",
+      "Model": "\\DZ\\structures_sakhal\\wrecks\\Submarine_Middle.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "SHIPS",
+      "SubcategoryLabel": "Суда и лодки",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WRECKS/SHIPS",
+      "GroupLabel": "Остовы → Суда и лодки",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Submarine_Middle"
+    },
+    {
+      "Classname": "Land_Tank_Big",
+      "Model": "\\dz\\structures\\Industrial\\Tanks\\Tank_Big.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "TANKS",
+      "SubcategoryLabel": "Резервуары",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/TANKS",
+      "GroupLabel": "Промышленные объекты → Резервуары",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Tank_Big"
+    },
+    {
+      "Classname": "Land_Tank_Big2",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\tanks\\Tank_Big2.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "TANKS",
+      "SubcategoryLabel": "Резервуары",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/TANKS",
+      "GroupLabel": "Промышленные объекты → Резервуары",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Tank_Big2"
+    },
+    {
+      "Classname": "Land_Tank_Big3",
+      "Model": "\\DZ\\structures_sakhal\\industrial\\tanks\\Tank_Big3.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "TANKS",
+      "SubcategoryLabel": "Резервуары",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/TANKS",
+      "GroupLabel": "Промышленные объекты → Резервуары",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Tank_Big3"
+    },
+    {
+      "Classname": "Land_Tank_Medium_Stairs",
+      "Model": "\\dz\\structures\\industrial\\tanks\\tank_medium_stairs.p3d",
+      "Category": "INDUSTRIAL",
+      "CategoryLabel": "Промышленные объекты",
+      "Subcategory": "TANKS",
+      "SubcategoryLabel": "Резервуары",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "INDUSTRIAL/TANKS",
+      "GroupLabel": "Промышленные объекты → Резервуары",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Tank_Medium_Stairs"
     },
     {
       "Classname": "Land_Tenement_Medium",
@@ -3391,7 +4651,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Medium"
     },
     {
@@ -3405,7 +4665,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Medium_Ghost1"
     },
     {
@@ -3419,7 +4679,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Medium_Ghost2"
     },
     {
@@ -3433,7 +4693,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Brick"
     },
     {
@@ -3447,7 +4707,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Brick_Ghost1"
     },
     {
@@ -3461,7 +4721,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Brick_Ghost2"
     },
     {
@@ -3475,7 +4735,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Brown"
     },
     {
@@ -3489,7 +4749,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Brown_Ghost1"
     },
     {
@@ -3503,7 +4763,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Brown_Ghost2"
     },
     {
@@ -3517,7 +4777,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Yellow"
     },
     {
@@ -3531,7 +4791,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Yellow_Ghost1"
     },
     {
@@ -3545,7 +4805,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/TENEMENTS",
       "GroupLabel": "Жилые здания → Многоквартирные дома",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tenement_Small_Yellow_Ghost2"
     },
     {
@@ -3559,7 +4819,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_Barracks"
     },
     {
@@ -3573,7 +4833,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_Base_cooler"
     },
     {
@@ -3587,7 +4847,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_BigHangar_A"
     },
     {
@@ -3601,7 +4861,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_BigHangar_B"
     },
     {
@@ -3615,7 +4875,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_Garages2_Sakhal"
     },
     {
@@ -3629,7 +4889,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_Garages3"
     },
     {
@@ -3643,7 +4903,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_KitchenRoom"
     },
     {
@@ -3657,7 +4917,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_LaunchControl"
     },
     {
@@ -3671,7 +4931,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures/military/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tisy_RadarPlatform_Top"
     },
     {
@@ -3685,8 +4945,36 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/RADIO",
       "GroupLabel": "Специальные объекты → Радио- и телецентры",
-      "ModelSource": "DZ/structures/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tower_TC1"
+    },
+    {
+      "Classname": "Land_Tower_TC3_Grey",
+      "Model": "\\dz\\structures\\specific\\towers\\Tower_TC3_Grey.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "RADIO",
+      "SubcategoryLabel": "Радио- и телецентры",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/RADIO",
+      "GroupLabel": "Специальные объекты → Радио- и телецентры",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Tower_TC3_Grey"
+    },
+    {
+      "Classname": "Land_Tower_TC3_Red",
+      "Model": "\\dz\\structures\\specific\\towers\\Tower_TC3_Red.p3d",
+      "Category": "SPECIFIC",
+      "CategoryLabel": "Специальные объекты",
+      "Subcategory": "RADIO",
+      "SubcategoryLabel": "Радио- и телецентры",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "SPECIFIC/RADIO",
+      "GroupLabel": "Специальные объекты → Радио- и телецентры",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Tower_TC3_Red"
     },
     {
       "Classname": "Land_Tower_TC5",
@@ -3699,7 +4987,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/RADIO",
       "GroupLabel": "Специальные объекты → Радио- и телецентры",
-      "ModelSource": "DZ/structures_bliss/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tower_TC5"
     },
     {
@@ -3713,7 +5001,7 @@
       "FamilyLabel": "",
       "GroupKey": "SPECIFIC/RADIO",
       "GroupLabel": "Специальные объекты → Радио- и телецентры",
-      "ModelSource": "DZ/structures_bliss/specific/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Tower_TC6"
     },
     {
@@ -3727,7 +5015,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MEDICAL",
       "GroupLabel": "Жилые здания → Медицинские здания",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Village_HealthCare_East"
     },
     {
@@ -3741,7 +5029,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MEDICAL",
       "GroupLabel": "Жилые здания → Медицинские здания",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Village_HealthCare_Ghost1"
     },
     {
@@ -3755,7 +5043,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/MEDICAL",
       "GroupLabel": "Жилые здания → Медицинские здания",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Village_HealthCare_Ghost2"
     },
     {
@@ -3769,7 +5057,7 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/POLICE",
       "GroupLabel": "Жилые здания → Полицейские участки",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Village_PoliceStation_East"
     },
     {
@@ -3783,7 +5071,7 @@
       "FamilyLabel": "Пабы",
       "GroupKey": "RESIDENTIAL/HOUSE/PUBS",
       "GroupLabel": "Жилые здания → Дома → Пабы",
-      "ModelSource": "DZ/structures/residential/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Village_Pub"
     },
     {
@@ -3797,8 +5085,512 @@
       "FamilyLabel": "",
       "GroupKey": "RESIDENTIAL/STORES",
       "GroupLabel": "Жилые здания → Магазины",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Village_Store_East"
+    },
+    {
+      "Classname": "Land_Wall_BackAlley_01_l_gate_F",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_BackAlley_01_l_gate_F.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_BackAlley_01_l_gate_F"
+    },
+    {
+      "Classname": "Land_Wall_FenForest_Gate",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_FenForest_Gate.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_FenForest_Gate"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Fen2_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fen2_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Fen2_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Fen2_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fen2_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Fen2_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Fen3",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_Gate_Fen3.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Fen3"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Fen4",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_Gate_Fen4.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Fen4"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenG",
+      "Model": "\\dz\\structures\\walls\\wall_gate_feng.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenG"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenG_Big",
+      "Model": "\\dz\\structures\\walls\\wall_gate_feng_big.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenG_Big"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenG_Big_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_feng_big_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenG_Big_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenG_Big_Open",
+      "Model": "\\dz\\structures\\walls\\wall_gate_feng_big_open.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenG_Big_Open"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenG_Big_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_feng_big_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenG_Big_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenG_Open",
+      "Model": "\\dz\\structures\\walls\\wall_gate_feng_open.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenG_Open"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenR",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fenr.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenR"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenR_Big",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fenr_big.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenR_Big"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenR_Big_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fenr_big_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenR_Big_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenR_Big_Open",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fenr_big_open.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenR_Big_Open"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenR_Big_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fenr_big_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenR_Big_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_FenR_Open",
+      "Model": "\\dz\\structures\\walls\\wall_gate_fenr_open.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_FenR_Open"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind1_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind1_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind1_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind1_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind1_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind1_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind2A_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind2a_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind2A_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind2A_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind2a_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind2A_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind2B_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind2b_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind2B_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind2B_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind2b_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind2B_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind2Rail_L",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind2rail_l.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind2Rail_L"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Ind2Rail_R",
+      "Model": "\\dz\\structures\\walls\\wall_gate_ind2rail_r.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Ind2Rail_R"
+    },
+    {
+      "Classname": "Land_Wall_Gate_IndCnc4",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_Gate_IndCnc4.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_IndCnc4"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Tin6_1",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_Gate_Tin6_1.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Tin6_1"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Tin6_2",
+      "Model": "\\DZ\\structures_bliss\\Walls\\Wall_Gate_Tin6_2.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Tin6_2"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Village",
+      "Model": "\\dz\\structures\\walls\\wall_gate_village.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Village"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Village_Green",
+      "Model": "DZ\\structures_sakhal\\walls\\Wall_Gate_Village_Green.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Village_Green"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Village_Red",
+      "Model": "DZ\\structures_sakhal\\walls\\Wall_Gate_Village_Red.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Village_Red"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Wood1",
+      "Model": "\\dz\\structures\\walls\\wall_gate_wood1.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Wood1"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Wood2",
+      "Model": "\\dz\\structures\\walls\\wall_gate_wood2.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Wood2"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Wood3",
+      "Model": "\\dz\\structures\\walls\\wall_gate_wood3.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Wood3"
+    },
+    {
+      "Classname": "Land_Wall_Gate_Wood4",
+      "Model": "\\dz\\structures\\walls\\wall_gate_wood4.p3d",
+      "Category": "WALLS",
+      "CategoryLabel": "Стены и ограждения",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "WALLS",
+      "GroupLabel": "Стены и ограждения",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wall_Gate_Wood4"
     },
     {
       "Classname": "Land_WarheadStorage_Bunker_Facility",
@@ -3811,8 +5603,36 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_Bunker_Facility"
+    },
+    {
+      "Classname": "Land_WarheadStorage_Entrance",
+      "Model": "\\DZ\\structures_sakhal\\military\\storage\\WarheadStorage_Entrance.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_WarheadStorage_Entrance"
+    },
+    {
+      "Classname": "Land_WarheadStorage_Entrance_Roof",
+      "Model": "\\DZ\\structures_sakhal\\military\\storage\\WarheadStorage_Entrance_Roof.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_WarheadStorage_Entrance_Roof"
     },
     {
       "Classname": "Land_WarheadStorage_Main",
@@ -3825,7 +5645,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_Main"
     },
     {
@@ -3839,7 +5659,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_PowerStation"
     },
     {
@@ -3853,7 +5673,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_Room1"
     },
     {
@@ -3867,7 +5687,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_Room2"
     },
     {
@@ -3881,7 +5701,7 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_Room3"
     },
     {
@@ -3895,8 +5715,22 @@
       "FamilyLabel": "",
       "GroupKey": "MILITARY",
       "GroupLabel": "Военные объекты",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_WarheadStorage_Room4"
+    },
+    {
+      "Classname": "Land_WarheadStorage_Top",
+      "Model": "\\DZ\\structures_sakhal\\military\\storage\\WarheadStorage_Top.p3d",
+      "Category": "MILITARY",
+      "CategoryLabel": "Военные объекты",
+      "Subcategory": "",
+      "SubcategoryLabel": "",
+      "Family": "",
+      "FamilyLabel": "",
+      "GroupKey": "MILITARY",
+      "GroupLabel": "Военные объекты",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_WarheadStorage_Top"
     },
     {
       "Classname": "Land_Water_Station",
@@ -3909,7 +5743,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/BUILDINGS",
       "GroupLabel": "Промышленные объекты → Промышленные здания",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Water_Station"
     },
     {
@@ -3923,7 +5757,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures_bliss/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Workshop_FuelStation"
     },
     {
@@ -3937,7 +5771,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Workshop1"
     },
     {
@@ -3951,7 +5785,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Workshop2"
     },
     {
@@ -3965,7 +5799,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Workshop3"
     },
     {
@@ -3979,7 +5813,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Workshop4"
     },
     {
@@ -3993,7 +5827,7 @@
       "FamilyLabel": "",
       "GroupKey": "INDUSTRIAL/WORKSHOPS",
       "GroupLabel": "Промышленные объекты → Мастерские и ремонт",
-      "ModelSource": "DZ/structures/industrial/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Workshop5"
     },
     {
@@ -4007,7 +5841,7 @@
       "FamilyLabel": "Прочая наземная техника",
       "GroupKey": "WRECKS/VEHICLES/OTHER",
       "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Caravan_MGreen"
     },
     {
@@ -4021,7 +5855,7 @@
       "FamilyLabel": "Прочая наземная техника",
       "GroupKey": "WRECKS/VEHICLES/OTHER",
       "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Caravan_MRust"
     },
     {
@@ -4035,7 +5869,7 @@
       "FamilyLabel": "Прочая наземная техника",
       "GroupKey": "WRECKS/VEHICLES/OTHER",
       "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Caravan_WBrown"
     },
     {
@@ -4049,8 +5883,36 @@
       "FamilyLabel": "Прочая наземная техника",
       "GroupKey": "WRECKS/VEHICLES/OTHER",
       "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Caravan_WGreen"
+    },
+    {
+      "Classname": "Land_Wreck_Harverster",
+      "Model": "\\DZ\\structures\\Wrecks\\Vehicles\\Wreck_Harverster.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "VEHICLES",
+      "SubcategoryLabel": "Наземная техника",
+      "Family": "OTHER",
+      "FamilyLabel": "Прочая наземная техника",
+      "GroupKey": "WRECKS/VEHICLES/OTHER",
+      "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wreck_Harverster"
+    },
+    {
+      "Classname": "Land_Wreck_Harvester_head_trailer",
+      "Model": "\\DZ\\structures\\Wrecks\\Vehicles\\Wreck_Harvester_head_trailer.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "VEHICLES",
+      "SubcategoryLabel": "Наземная техника",
+      "Family": "OTHER",
+      "FamilyLabel": "Прочая наземная техника",
+      "GroupKey": "WRECKS/VEHICLES/OTHER",
+      "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wreck_Harvester_head_trailer"
     },
     {
       "Classname": "Land_Wreck_hb01_aban1_blue",
@@ -4063,7 +5925,7 @@
       "FamilyLabel": "Внедорожники",
       "GroupKey": "WRECKS/VEHICLES/OFFROAD",
       "GroupLabel": "Остовы → Наземная техника → Внедорожники",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb01_aban1_blue"
     },
     {
@@ -4077,7 +5939,7 @@
       "FamilyLabel": "Внедорожники",
       "GroupKey": "WRECKS/VEHICLES/OFFROAD",
       "GroupLabel": "Остовы → Наземная техника → Внедорожники",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb01_aban1_green"
     },
     {
@@ -4091,7 +5953,7 @@
       "FamilyLabel": "Внедорожники",
       "GroupKey": "WRECKS/VEHICLES/OFFROAD",
       "GroupLabel": "Остовы → Наземная техника → Внедорожники",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb01_aban1_white"
     },
     {
@@ -4105,7 +5967,7 @@
       "FamilyLabel": "Внедорожники",
       "GroupKey": "WRECKS/VEHICLES/OFFROAD",
       "GroupLabel": "Остовы → Наземная техника → Внедорожники",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb01_aban2_blue"
     },
     {
@@ -4119,7 +5981,7 @@
       "FamilyLabel": "Внедорожники",
       "GroupKey": "WRECKS/VEHICLES/OFFROAD",
       "GroupLabel": "Остовы → Наземная техника → Внедорожники",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb01_aban2_green"
     },
     {
@@ -4133,7 +5995,7 @@
       "FamilyLabel": "Внедорожники",
       "GroupKey": "WRECKS/VEHICLES/OFFROAD",
       "GroupLabel": "Остовы → Наземная техника → Внедорожники",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb01_aban2_white"
     },
     {
@@ -4147,7 +6009,7 @@
       "FamilyLabel": "Хэтчбеки",
       "GroupKey": "WRECKS/VEHICLES/HATCHBACK",
       "GroupLabel": "Остовы → Наземная техника → Хэтчбеки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb02_aban1_black"
     },
     {
@@ -4161,7 +6023,7 @@
       "FamilyLabel": "Хэтчбеки",
       "GroupKey": "WRECKS/VEHICLES/HATCHBACK",
       "GroupLabel": "Остовы → Наземная техника → Хэтчбеки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb02_aban1_blue"
     },
     {
@@ -4175,7 +6037,7 @@
       "FamilyLabel": "Хэтчбеки",
       "GroupKey": "WRECKS/VEHICLES/HATCHBACK",
       "GroupLabel": "Остовы → Наземная техника → Хэтчбеки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb02_aban1_red"
     },
     {
@@ -4189,7 +6051,7 @@
       "FamilyLabel": "Хэтчбеки",
       "GroupKey": "WRECKS/VEHICLES/HATCHBACK",
       "GroupLabel": "Остовы → Наземная техника → Хэтчбеки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb02_aban2_black"
     },
     {
@@ -4203,7 +6065,7 @@
       "FamilyLabel": "Хэтчбеки",
       "GroupKey": "WRECKS/VEHICLES/HATCHBACK",
       "GroupLabel": "Остовы → Наземная техника → Хэтчбеки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb02_aban2_blue"
     },
     {
@@ -4217,7 +6079,7 @@
       "FamilyLabel": "Хэтчбеки",
       "GroupKey": "WRECKS/VEHICLES/HATCHBACK",
       "GroupLabel": "Остовы → Наземная техника → Хэтчбеки",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_hb02_aban2_red"
     },
     {
@@ -4231,7 +6093,7 @@
       "FamilyLabel": "Прочая наземная техника",
       "GroupKey": "WRECKS/VEHICLES/OTHER",
       "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Ikarus"
     },
     {
@@ -4245,7 +6107,7 @@
       "FamilyLabel": "",
       "GroupKey": "WRECKS/AIRCRAFT",
       "GroupLabel": "Остовы → Авиация",
-      "ModelSource": "DZ/structures_sakhal/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Mi8_Civilian"
     },
     {
@@ -4259,7 +6121,7 @@
       "FamilyLabel": "Прочая наземная техника",
       "GroupKey": "WRECKS/VEHICLES/OTHER",
       "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
-      "ModelSource": "DZ/structures_bliss/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Mining_Excavator"
     },
     {
@@ -4273,7 +6135,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures_bliss/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_Mining_HaulTruck"
     },
     {
@@ -4287,7 +6149,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed01_aban1_black"
     },
     {
@@ -4301,7 +6163,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed01_aban1_white"
     },
     {
@@ -4315,7 +6177,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed01_aban1_wine"
     },
     {
@@ -4329,7 +6191,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed01_aban2_black"
     },
     {
@@ -4343,7 +6205,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed01_aban2_white"
     },
     {
@@ -4357,7 +6219,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed01_aban2_wine"
     },
     {
@@ -4371,7 +6233,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed02_aban1_grey"
     },
     {
@@ -4385,7 +6247,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed02_aban1_red"
     },
     {
@@ -4399,7 +6261,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed02_aban1_yellow"
     },
     {
@@ -4413,7 +6275,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed02_aban2_grey"
     },
     {
@@ -4427,7 +6289,7 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed02_aban2_red"
     },
     {
@@ -4441,8 +6303,36 @@
       "FamilyLabel": "Седаны",
       "GroupKey": "WRECKS/VEHICLES/SEDAN",
       "GroupLabel": "Остовы → Наземная техника → Седаны",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_Wreck_sed02_aban2_yellow"
+    },
+    {
+      "Classname": "Land_Wreck_Tractor",
+      "Model": "\\DZ\\structures_bliss\\Wrecks\\Vehicles\\Wreck_Tractor.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "VEHICLES",
+      "SubcategoryLabel": "Наземная техника",
+      "Family": "OTHER",
+      "FamilyLabel": "Прочая наземная техника",
+      "GroupKey": "WRECKS/VEHICLES/OTHER",
+      "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wreck_Tractor"
+    },
+    {
+      "Classname": "Land_Wreck_Trailer_Closed",
+      "Model": "\\DZ\\structures\\Wrecks\\Vehicles\\Wreck_Trailer_Closed.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "VEHICLES",
+      "SubcategoryLabel": "Наземная техника",
+      "Family": "OTHER",
+      "FamilyLabel": "Прочая наземная техника",
+      "GroupKey": "WRECKS/VEHICLES/OTHER",
+      "GroupLabel": "Остовы → Наземная техника → Прочая наземная техника",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wreck_Trailer_Closed"
     },
     {
       "Classname": "Land_wreck_truck01_aban1_blue",
@@ -4455,7 +6345,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban1_blue"
     },
     {
@@ -4469,7 +6359,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban1_firetruck"
     },
     {
@@ -4483,7 +6373,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban1_green"
     },
     {
@@ -4497,7 +6387,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban1_orange"
     },
     {
@@ -4511,7 +6401,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban2_blue"
     },
     {
@@ -4525,7 +6415,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban2_firetruck"
     },
     {
@@ -4539,7 +6429,7 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban2_green"
     },
     {
@@ -4553,8 +6443,36 @@
       "FamilyLabel": "Грузовики",
       "GroupKey": "WRECKS/VEHICLES/TRUCK",
       "GroupLabel": "Остовы → Наземная техника → Грузовики",
-      "ModelSource": "DZ/structures/wrecks/config.cpp",
+      "ModelSource": "native scan: CfgVehicles model",
       "ModelDefinedBy": "Land_wreck_truck01_aban2_orange"
+    },
+    {
+      "Classname": "Land_Wreck_Uaz",
+      "Model": "\\DZ\\structures\\Wrecks\\Vehicles\\Wreck_Uaz.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "VEHICLES",
+      "SubcategoryLabel": "Наземная техника",
+      "Family": "OFFROAD",
+      "FamilyLabel": "Внедорожники",
+      "GroupKey": "WRECKS/VEHICLES/OFFROAD",
+      "GroupLabel": "Остовы → Наземная техника → Внедорожники",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wreck_Uaz"
+    },
+    {
+      "Classname": "Land_Wreck_V3S",
+      "Model": "\\DZ\\structures\\Wrecks\\Vehicles\\Wreck_V3S.p3d",
+      "Category": "WRECKS",
+      "CategoryLabel": "Остовы",
+      "Subcategory": "VEHICLES",
+      "SubcategoryLabel": "Наземная техника",
+      "Family": "TRUCK",
+      "FamilyLabel": "Грузовики",
+      "GroupKey": "WRECKS/VEHICLES/TRUCK",
+      "GroupLabel": "Остовы → Наземная техника → Грузовики",
+      "ModelSource": "native scan: CfgVehicles model",
+      "ModelDefinedBy": "Land_Wreck_V3S"
     }
   ]
 }

@@ -15,7 +15,7 @@ class CfgMods
         dir = "MapBuildingStats";
         name = "Map Building Stats";
         author = "Medoedovich";
-        version = "0.1.0";
+        version = "0.2.0";
         type = "mod";
         dependencies[] = {"Mission"};
         class defs

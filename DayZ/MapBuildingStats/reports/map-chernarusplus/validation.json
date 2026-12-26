@@ -35,6 +35,7 @@
   "RunDirectory": "(local run; profiles and logs are not distributed)",
   "GeneratedAt": "2026-12-26T14:09:07.9472144+03:00",
   "CollectorSourceSHA256": "AE74EAD099A3757437FD15B3C954F6DE62EE52BBEC141B596A8D72CB16CB8FC3",
+  "CollectorSourceRevision": "0de812cb801dbfad9ed85c5cc18587f059249487",
   "Packaging": "UNPACKED_MISSION",
   "PBOBuilt": false
 }

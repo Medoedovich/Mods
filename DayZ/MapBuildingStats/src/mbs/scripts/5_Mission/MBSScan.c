@@ -8,11 +8,13 @@ class MBSCount
 
 class MBSResult
 {
-    int SchemaVersion = 1;
+    int SchemaVersion = 2;
+    string CollectorVersion = "0.2.0";
     string Status = "RUNNING";
     string WorldName;
     string GameVersion;
-    string Scope = "Engine-queryable Building/House objects with origins inside terrain bounds; unnamed structure models reported separately";
+    string Scope = "Engine-queryable Building/House objects with origins inside terrain bounds; unnamed DZ structures resource-family models reported separately";
+    string CESourcePath;
     int WorldSize;
     int CellSize;
     int Cells;
@@ -56,7 +58,7 @@ class MBSScan
     {
         string worldName = GetGame().GetWorldName();
         worldName.ToLower();
-        if (worldName != "chernarusplus")
+        if (worldName != "chernarusplus" && worldName != "enoch" && worldName != "sakhal" && worldName != "nasdara")
         {
             PrintToRPT("[MBS] UNSUPPORTED_WORLD: " + worldName);
             return;
@@ -97,7 +99,8 @@ class MBSScan
 
     protected void CaptureCE()
     {
-        FileHandle source = OpenFile("DZ\\worlds\\chernarusplus\\ce\\mapgrouppos.xml",FileMode.READ);
+        m_Result.CESourcePath = "DZ\\worlds\\"+m_Result.WorldName+"\\ce\\mapgrouppos.xml";
+        FileHandle source = OpenFile(m_Result.CESourcePath,FileMode.READ);
         if (!source) return;
         string content;
         int bytes = ReadFile(source,content,16000000);
@@ -181,7 +184,9 @@ class MBSScan
                 string normalized = model;
                 normalized.ToLower();
                 normalized.Replace("/","\\");
-                if (!normalized.Contains("\\structures\\") && normalized.IndexOf("dz\\structures\\") != 0) continue;
+                bool structureModel = normalized.IndexOf("dz\\structures\\") == 0 || normalized.IndexOf("dz\\structures_") == 0;
+                structureModel = structureModel || normalized.IndexOf("\\dz\\structures\\") == 0 || normalized.IndexOf("\\dz\\structures_") == 0;
+                if (!structureModel) continue;
                 if (m_Seen.Contains(object)) continue;
                 m_Seen.Insert(object,true);
                 if (!m_Unnamed.Find(model,count))

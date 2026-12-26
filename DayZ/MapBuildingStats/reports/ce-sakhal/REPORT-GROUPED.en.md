@@ -10,7 +10,7 @@ Source: [Bohemia Interactive's official mapgrouppos.xml](https://github.com/Bohe
 
 Groups follow the same hierarchy and order as Proxy Placement Tool: category → subcategory → family → exact classname. Group labels use the editor's English translations and are determined from model paths. Classnames are sorted by descending count within each final group. Colour and damage variants remain separate.
 
-Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall ranking](classnames.csv), [validation metadata](grouping-source.en.json).
+Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall map/CE ranking](classnames.csv), [validation metadata](grouping-source.en.json).
 
 Validation: all 304 classnames appear in exactly one final group; the total remains 8,332. The grouping rules pass 43 existing editor reference checks. Model sources and checksums are recorded in the [catalog snapshot](../../inputs/sakhal-catalog-groups.json).
 

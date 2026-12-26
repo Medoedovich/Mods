@@ -1,6 +1,6 @@
 # Map Building Stats
 
-Отдельный проект Medoedovich для статистики CE на ChernarusPlus, Livonia, Sakhal и Nasdara. Независимый обход карты и сравнение с CE пока поддерживают ChernarusPlus. [English](README.md).
+Отдельный проект Medoedovich для статистики CE, независимого обхода карты и сравнения с CE на ChernarusPlus, Livonia, Sakhal и Nasdara. [English](README.md).
 
 ## Готовые отчёты
 
@@ -13,10 +13,15 @@
 - [Объекты карты по группам редактора](reports/map-chernarusplus/REPORT-GROUPED.ru.md): 12 категорий, 70 конечных групп.
 - [Сравнение по классам](reports/map-chernarusplus/ce-comparison.csv), [координаты объектов без CE](reports/map-chernarusplus/map-without-ce.csv), [безымянные модели](reports/map-chernarusplus/unnamed-structures.csv).
 - [Отдельно классы без размещений CE, по группам](reports/map-chernarusplus/REPORT-NO-CE.ru.md): **155 классов, 6782 объекта**; [English](reports/map-chernarusplus/REPORT-NO-CE.en.md), [CSV](reports/map-chernarusplus/classes-without-ce.csv).
+- [Livonia: классы без CE](reports/map-enoch/REPORT-NO-CE.ru.md): **93 класса, 2773 объекта**, 22 группы; [English](reports/map-enoch/REPORT-NO-CE.en.md).
+- [Sakhal: классы без CE](reports/map-sakhal/REPORT-NO-CE.ru.md): **137 классов, 3032 объекта**, 26 групп; [English](reports/map-sakhal/REPORT-NO-CE.en.md).
+- [Nasdara: классы без CE](reports/map-nasdara/REPORT-NO-CE.ru.md): **197 классов, 8950 объектов**, 35 групп; [English](reports/map-nasdara/REPORT-NO-CE.en.md).
 
-Два прохода по всей площади ChernarusPlus, с ячейками 512 и 384 м и обратным порядком обхода, дали одинаковый набор класса, модели и координат с сохранением повторов. Проверено в DayZDiag **1.30.164484.93**, 26 декабря 2026 года.
+На каждой из четырёх карт выполнены два прохода по всей площади, с ячейками 512 и 384 м и обратным порядком обхода. Все учитываемые экземпляры совпали по классу, модели и координатам с сохранением повторов. В Livonia отдельно исключён скриптовый служебный класс поверхности воды; сырые количества, исключённые экземпляры и причина сохранены. Проверено в DayZDiag **1.30.164484.93**, 26 декабря 2026 года.
 
 **Все 11 679 позиций CE нашли соответствие того же класса в пределах 1 м. Для всех 269 классов CE количество экземпляров также совпало.** Частичных пропусков среди зарегистрированных классов в этом обходе не выявлено. Ещё 6782 объекта, 155 классов, целиком не зарегистрированы в CE.
+
+Для Livonia, Sakhal и Nasdara также совпали все позиции и количества зарегистрированных классов CE. Захваченные игрой CE-файлы совпадают с официальными XML-снимками; данные каждой карты и отдельные списки без CE доступны в [общем указателе](reports/README.md).
 
 Это проверка согласованности, а не доказательство, что разработчики учли каждое здание для лута. Семейство Building/House включает фонари, ворота, опоры и элементы ручьёв; отсутствие CE-записи может быть намеренным. Ещё 317 947 безымянных объектов базовых `DZ/structures` посчитаны отдельно по моделям. Им не назначаются предполагаемые classnames. Не возвращаемые API объекты и внутренние прокси не входят в доказанный охват.
 
@@ -45,9 +50,10 @@
 
 ```powershell
 .\tools\Start-Scan.ps1 -GameDirectory 'D:\SteamLibrary\steamapps\common\DayZ'
+# Другие карты: -World enoch, -World sakhal или -World nasdara
 ```
 
-Создаются распакованная миссия `runs/<время>/collect.chernarusplus`, отдельный профиль и хранилище. Дополнительные моды не подключаются. CE не запускается, здания и лут не создаются. Путь запуска записывается в `last-launch.json`. Опция `-PrepareOnly` только готовит файлы.
+Создаются распакованная миссия `runs/<время>-<world>/collect.<world>`, отдельный профиль и хранилище. Дополнительные моды не подключаются. CE не запускается, здания и лут не создаются. Путь запуска записывается в `last-launch.json` и отдельный `last-launch.<world>.json`. Опция `-PrepareOnly` только готовит файлы и не заменяет запись последнего действительного запуска.
 
 После `Status: COMPLETE` в обоих `profiles/MapBuildingStats/pass*/scan.json`:
 
@@ -63,15 +69,21 @@
 
 ```powershell
 $launch = Get-Content .\last-launch.json -Raw | ConvertFrom-Json
-.\tools\Update-CatalogGroups.ps1 -NativeScanFile (Join-Path $launch.Profiles 'MapBuildingStats\pass1\scan.json')
+.\tools\Update-CatalogGroups.ps1 -World $launch.World -NativeScanFile (Join-Path $launch.Profiles 'MapBuildingStats\pass1\scan.json')
 .\tools\New-GroupedCEReport.ps1 -ReportDirectory (Join-Path $launch.Runtime 'reports') -Dataset MAP
 ```
 
-Альтернативный источник путей моделей для обновления снимка — извлечённые конфиги: `Update-CatalogGroups.ps1 -ConfigRoot 'X:\DayZModding\DZ'`. Для Чернаруси нужны также общие классы из `structures_bliss`. Правила редактора адаптируются в памяти и проверяются на 43 примерах. Неоднозначные определения классов не подменяются догадками.
+Альтернативный источник путей моделей для обновления снимка — извлечённые конфиги: `Update-CatalogGroups.ps1 -World enoch -ConfigRoot 'X:\DayZModding\DZ'`. Для Чернаруси нужны также общие классы из `structures_bliss`. Правила редактора адаптируются в памяти и проверяются на 43 примерах. Неоднозначные определения классов не подменяются догадками.
+
+Для последовательной проверки Livonia, Sakhal и Nasdara используйте `tools/Start-MapAuditBatch.ps1`. Он переключает только собственные завершённые запуски и оставляет последнюю миссию открытой. Если игра уже запущена отдельно, сначала сохраните и закройте сцену; параметр `-CloseExistingGame` явно разрешает закрыть её. `-ResumeRunDirectory` позволяет продолжить с существующего запуска первой карты при наличии его исходного клиента.
+
+Исключения именованных служебных классов заданы в [catalog/scan-exclusions.json](catalog/scan-exclusions.json). Подземный резервуар Livonia создаёт поверхность воды скриптом, поэтому сырые проходы могут разойтись в этом классе. Сырые количества, контрольные суммы и исключённые экземпляры сохраняются; все оставшиеся экземпляры обязаны совпасть. Любое другое расхождение останавливает отчёт.
+
+Аудит использует CE-файл установленной игры и сохраняет его рядом с отчётом. `MatchesReferenceCE` показывает совпадение с отдельным официальным XML-снимком. Исторический результат Чернаруси сохраняет исходную контрольную сумму и ревизию сборщика.
 
 ## Мод
 
-`src/mbs/config.cpp` регистрирует отдельный мод и модуль Mission. `MBSMission.c` запускает сборщик на ChernarusPlus; другие миры отклоняются. Распакованная миссия использует тот же `MBSScan.c`. Runtime не зависит от Proxy Placement Tool.
+`src/mbs/config.cpp` регистрирует отдельный мод и модуль Mission. `MBSMission.c` запускает сборщик на ChernarusPlus, Enoch, Sakhal и Nasdara; другие миры отклоняются. Распакованная миссия использует тот же `MBSScan.c`. Runtime не зависит от Proxy Placement Tool.
 
 ```powershell
 .\tools\Build.ps1

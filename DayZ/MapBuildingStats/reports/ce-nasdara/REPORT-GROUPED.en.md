@@ -12,7 +12,7 @@ The source contains **1 duplicate placement record(s)** with identical name/posi
 
 Groups follow the same hierarchy and order as Proxy Placement Tool: category → subcategory → family → exact classname. Group labels use the editor's English translations and are determined from model paths. Classnames are sorted by descending count within each final group. Colour and damage variants remain separate.
 
-Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall ranking](classnames.csv), [validation metadata](grouping-source.en.json).
+Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall map/CE ranking](classnames.csv), [validation metadata](grouping-source.en.json).
 
 Validation: all 312 classnames appear in exactly one final group; the total remains 13,937. The grouping rules pass 43 existing editor reference checks. Model sources and checksums are recorded in the [catalog snapshot](../../inputs/nasdara-catalog-groups.json).
 

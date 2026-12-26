@@ -1,5 +1,5 @@
 runs/
-last-launch.json
+last-launch*.json
 build/
 *.log
 *.RPT

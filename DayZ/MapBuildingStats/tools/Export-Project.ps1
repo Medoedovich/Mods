@@ -62,11 +62,12 @@ foreach ($taskDatasetDirectory in (Get-ChildItem -LiteralPath (Join-Path $Destin
         Save-Json $taskGroupingPath $taskGrouping
     }
 }
-$taskValidationPath = Join-Path $Destination 'reports\map-chernarusplus\validation.json'
-if (Test-Path -LiteralPath $taskValidationPath) {
+foreach ($taskMapDirectory in (Get-ChildItem -LiteralPath (Join-Path $Destination 'reports') -Directory -Filter 'map-*')) {
+    $taskValidationPath = Join-Path $taskMapDirectory.FullName 'validation.json'
+    if (!(Test-Path -LiteralPath $taskValidationPath)) {continue}
     $taskValidation = Get-Content -LiteralPath $taskValidationPath -Raw | ConvertFrom-Json
     $taskValidation.RunDirectory = '(local run; profiles and logs are not distributed)'
-    $taskValidation | Add-Member -NotePropertyName CollectorSourceSHA256 -NotePropertyValue (Get-FileHash -LiteralPath (Join-Path $Destination 'src\mbs\scripts\5_Mission\MBSScan.c')).Hash -Force
+    # Keep the collector hash recorded for that run, including historical scans.
     $taskValidation | Add-Member -NotePropertyName Packaging -NotePropertyValue 'UNPACKED_MISSION' -Force
     $taskValidation | Add-Member -NotePropertyName PBOBuilt -NotePropertyValue $false -Force
     Save-Json $taskValidationPath $taskValidation

@@ -1,0 +1,65 @@
+{
+  "Status": "TWO_GRID_SCAN_VERIFIED",
+  "World": "nasdara",
+  "MapName": "Nasdara",
+  "GameVersion": "1.30.164484.93",
+  "WorldSize": 16384,
+  "Bounds": "0 <= X,Z <= WorldSize",
+  "CellSizes": [
+    512,
+    384
+  ],
+  "CompletedCells": [
+    1024,
+    1849
+  ],
+  "InstanceMultisetSHA256": "17F5F0A9452A0F4CFC22A278F6ADC4BB8EA623BDF637382F917CB69A6D88C647",
+  "MatchingInstanceMultisets": true,
+  "RawInstanceMultisetSHA256": [
+    "17F5F0A9452A0F4CFC22A278F6ADC4BB8EA623BDF637382F917CB69A6D88C647",
+    "17F5F0A9452A0F4CFC22A278F6ADC4BB8EA623BDF637382F917CB69A6D88C647"
+  ],
+  "RawInstanceMultisetsMatch": true,
+  "RawBuildingInstances": [
+    22887,
+    22887
+  ],
+  "ExcludedInstances": [
+    0,
+    0
+  ],
+  "ExcludedClasses": [],
+  "BuildingInstances": 22887,
+  "BuildingClasses": 509,
+  "UnnamedStructureInstances": 381248,
+  "UnnamedStructureModels": 1462,
+  "CEGroupInstances": 13937,
+  "CEGroupClasses": 312,
+  "CEMatchedWithinOneMetre": 13937,
+  "CEUnmatchedInstances": 0,
+  "CESourceSHA256": "D1920E9C16AB89E91DE350F826016F564D189F0D49B323D279871D0D6235E774",
+  "MapInstancesWithoutCE": 8950,
+  "MapClassesWithoutAnyCE": 197,
+  "ClassesWithPartialCEMismatch": 0,
+  "Scope": "Engine-queryable Building/House objects with origins inside terrain bounds; unnamed DZ structures resource-family models reported separately",
+  "FullWRPEnumerationProven": false,
+  "ElapsedSeconds": [
+    62.371002197265625,
+    101.1189956665039
+  ],
+  "RunDirectory": "(local run; profiles and logs are not distributed)",
+  "GeneratedAt": "2026-12-26T15:12:01.8757265+03:00",
+  "ExclusionPolicy": "catalog/scan-exclusions.json",
+  "ExclusionPolicySHA256": "5596EC77760CCB720BB74FAB04E68C7E121AFE34124935613B5FC683A5D39FDB",
+  "ExclusionPolicyHashFormat": "UTF-8 LF",
+  "CollectorSourceSHA256": "6AF951A8D041898FBE9BFAB0422B921A3CAFD8C4C5875B80A26F7CBA5B759DAE",
+  "MissionSourceSHA256": "7D97BA66B8FAD34AB0AB798DE73D1179F43A9B73A260B06E81FFA330B7003CF5",
+  "SourceHashFormat": "UTF-8 LF",
+  "CollectorVersion": "0.2.0",
+  "CESourcePath": "DZ\\worlds\\nasdara\\ce\\mapgrouppos.xml",
+  "CESourceFile": "installed-mapgrouppos.xml",
+  "ReferenceCESourceSHA256": "D1920E9C16AB89E91DE350F826016F564D189F0D49B323D279871D0D6235E774",
+  "MatchesReferenceCE": true,
+  "Packaging": "UNPACKED_MISSION",
+  "PBOBuilt": false
+}

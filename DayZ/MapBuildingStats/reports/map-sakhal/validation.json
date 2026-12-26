@@ -1,0 +1,65 @@
+{
+  "Status": "TWO_GRID_SCAN_VERIFIED",
+  "World": "sakhal",
+  "MapName": "Sakhal",
+  "GameVersion": "1.30.164484.93",
+  "WorldSize": 15360,
+  "Bounds": "0 <= X,Z <= WorldSize",
+  "CellSizes": [
+    512,
+    384
+  ],
+  "CompletedCells": [
+    900,
+    1600
+  ],
+  "InstanceMultisetSHA256": "74383B5CC595460CD4C0B857EBA3DF63A1F3279A5369B512FC398AD3FA107DAA",
+  "MatchingInstanceMultisets": true,
+  "RawInstanceMultisetSHA256": [
+    "74383B5CC595460CD4C0B857EBA3DF63A1F3279A5369B512FC398AD3FA107DAA",
+    "74383B5CC595460CD4C0B857EBA3DF63A1F3279A5369B512FC398AD3FA107DAA"
+  ],
+  "RawInstanceMultisetsMatch": true,
+  "RawBuildingInstances": [
+    11364,
+    11364
+  ],
+  "ExcludedInstances": [
+    0,
+    0
+  ],
+  "ExcludedClasses": [],
+  "BuildingInstances": 11364,
+  "BuildingClasses": 441,
+  "UnnamedStructureInstances": 164483,
+  "UnnamedStructureModels": 1202,
+  "CEGroupInstances": 8332,
+  "CEGroupClasses": 304,
+  "CEMatchedWithinOneMetre": 8332,
+  "CEUnmatchedInstances": 0,
+  "CESourceSHA256": "803F609567FEB26CED99DC4C24338D022A2405C88F280071D9F66643B2EEFD20",
+  "MapInstancesWithoutCE": 3032,
+  "MapClassesWithoutAnyCE": 137,
+  "ClassesWithPartialCEMismatch": 0,
+  "Scope": "Engine-queryable Building/House objects with origins inside terrain bounds; unnamed DZ structures resource-family models reported separately",
+  "FullWRPEnumerationProven": false,
+  "ElapsedSeconds": [
+    46.897003173828125,
+    85.21200561523438
+  ],
+  "RunDirectory": "(local run; profiles and logs are not distributed)",
+  "GeneratedAt": "2026-12-26T15:11:51.5996225+03:00",
+  "ExclusionPolicy": "catalog/scan-exclusions.json",
+  "ExclusionPolicySHA256": "5596EC77760CCB720BB74FAB04E68C7E121AFE34124935613B5FC683A5D39FDB",
+  "ExclusionPolicyHashFormat": "UTF-8 LF",
+  "CollectorSourceSHA256": "6AF951A8D041898FBE9BFAB0422B921A3CAFD8C4C5875B80A26F7CBA5B759DAE",
+  "MissionSourceSHA256": "7D97BA66B8FAD34AB0AB798DE73D1179F43A9B73A260B06E81FFA330B7003CF5",
+  "SourceHashFormat": "UTF-8 LF",
+  "CollectorVersion": "0.2.0",
+  "CESourcePath": "DZ\\worlds\\sakhal\\ce\\mapgrouppos.xml",
+  "CESourceFile": "installed-mapgrouppos.xml",
+  "ReferenceCESourceSHA256": "803F609567FEB26CED99DC4C24338D022A2405C88F280071D9F66643B2EEFD20",
+  "MatchesReferenceCE": true,
+  "Packaging": "UNPACKED_MISSION",
+  "PBOBuilt": false
+}

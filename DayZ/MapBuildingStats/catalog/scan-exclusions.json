@@ -1,0 +1,7 @@
+[
+  {
+    "Classname": "Land_Underground_WaterReservoir_Water",
+    "Reason": "Script-created water-plane helper for the underground reservoir; excluded from the stable map-object census.",
+    "Source": "https://github.com/BohemiaInteractive/DayZ-Script-Diff/blob/main/scripts/4_world/entities/building/underground/water/land_underground_waterreservoir.c"
+  }
+]

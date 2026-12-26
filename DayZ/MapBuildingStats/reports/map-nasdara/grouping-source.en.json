@@ -1,0 +1,21 @@
+{
+  "Status": "GROUPED_REPORT_COMPLETE",
+  "Dataset": "MAP",
+  "Language": "English",
+  "World": "nasdara",
+  "MapName": "Nasdara",
+  "GroupEntries": 22887,
+  "Classes": 509,
+  "Categories": 11,
+  "LeafGroups": 66,
+  "CountConservationPassed": true,
+  "Classifier": "Proxy Placement Tool IOTCatalogAsset (same rules executed through syntax adapter)",
+  "ClassifierSource": "catalog/IOTCatalogAsset.c",
+  "ClassifierSourceSHA256": "3C9A985CCC3257E8DB05B5431C3DFAFCBA0EB9C42056DADD7908A09E3A12C1D5",
+  "EditorReferenceChecks": 43,
+  "GroupCatalogSHA256": "193E4E4C9FB68E4533B3181C2DC8D3054FECFEE06983FC5258E278F2D76E7313",
+  "CEInputSHA256": "D1920E9C16AB89E91DE350F826016F564D189F0D49B323D279871D0D6235E774",
+  "ModelSource": "CfgVehicles model paths, preferring the native scan when supplied, with locally extracted configs as fallback; model paths establish grouping, not counts",
+  "UnclassifiedClasses": 3,
+  "GeneratedAt": "2026-12-26T15:12:02.5833452+03:00"
+}

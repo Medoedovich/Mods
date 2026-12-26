@@ -213,6 +213,14 @@ if ($taskEnglish) {
         }
     } else {
         $taskEnglishMarkdown.Add('Counts come from an independent scan of the loaded terrain, verified by two matching grid passes. Building/House is a broad engine family which includes buildings, lamps, gates and stream segments. Unnamed models are counted separately and excluded from this ranking. See the [map scan and CE comparison (Russian)](REPORT.ru.md) for scope and limitations.')
+        if ($taskSource.PSObject.Properties['ExcludedClasses'] -and @($taskSource.ExcludedClasses).Count) {
+            $taskEnglishMarkdown.Add('')
+            $taskEnglishMarkdown.Add('Named script-created helpers are excluded under the published [scan policy](../../catalog/scan-exclusions.json). Every retained instance matches between the two grids; raw counts, raw hashes and [excluded instances](scan-exclusions.csv) remain available in the parent audit. This is not a claim that the unfiltered raw scans are identical.')
+        }
+        if ($taskSource.PSObject.Properties['MatchesReferenceCE'] -and !$taskSource.MatchesReferenceCE) {
+            $taskEnglishMarkdown.Add('')
+            $taskEnglishMarkdown.Add('The captured installed-game CE file differs from the official reference snapshot used by the separate CE rankings. This map audit and its no-CE class list use the installed-game file; [exact input](installed-mapgrouppos.xml).')
+        }
         if ($WithoutCE) {
             $taskEnglishMarkdown.Add('')
             $taskEnglishMarkdown.Add('This list includes only classes found on the map with **zero entries in the captured `mapgrouppos.xml`** (`MapCount > 0`, `CECount = 0`). It is a list to review for possible loot-layout work, not a finding that loot is missing by mistake. Classes with only some unmatched placements are excluded from this class-level list.')
@@ -274,6 +282,14 @@ $taskMarkdown.Add('Иерархия, порядок разделов и русс
 $taskMarkdown.Add('')
 if ($Dataset -eq 'MAP') {
     $taskMarkdown.Add('Источник количества — независимый обход загруженной карты, два совпавших прохода. Охват: объекты Building/House с доступным classname, включая здания, фонари, ворота и элементы ручьёв. Это широкое семейство движка. Безымянные модели считаются отдельно и в этот рейтинг не включены. Подробное сравнение с CE и ограничения: [основной отчёт](REPORT.ru.md).')
+    if ($taskSource.PSObject.Properties['ExcludedClasses'] -and @($taskSource.ExcludedClasses).Count) {
+        $taskMarkdown.Add('')
+        $taskMarkdown.Add('Именованные служебные объекты, создаваемые скриптами, исключены по [опубликованной политике](../../catalog/scan-exclusions.json). Все оставшиеся экземпляры совпали в двух сетках; сырые количества, контрольные суммы и [исключённые экземпляры](scan-exclusions.csv) сохранены в основном аудите. Совпадение сырых данных без фильтра при этом не заявляется.')
+    }
+    if ($taskSource.PSObject.Properties['MatchesReferenceCE'] -and !$taskSource.MatchesReferenceCE) {
+        $taskMarkdown.Add('')
+        $taskMarkdown.Add('CE-файл установленной игры отличается от официального снимка отдельного CE-рейтинга. Этот аудит и список классов без CE относятся к файлу установленной игры; [точный входной XML](installed-mapgrouppos.xml).')
+    }
     if ($WithoutCE) {
         $taskMarkdown.Add('')
         $taskMarkdown.Add('В этом списке только классы, найденные на карте и имеющие **ноль записей в захваченном `mapgrouppos.xml`**: `MapCount > 0`, `CECount = 0`. Это список для оценки возможных новых раскладок, а не утверждение об ошибке разработчиков. Классы, у которых отсутствует лишь часть размещений CE, в этот список не входят.')
