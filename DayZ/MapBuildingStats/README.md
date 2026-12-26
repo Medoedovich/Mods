@@ -8,14 +8,14 @@ The project has two independent inputs: official Central Economy group positions
 
 | Dataset | Instances | Exact classnames | Report |
 |---|---:|---:|---|
-| Registered static CE groups | 11,679 | 269 | [Grouped CE ranking](reports/ce-chernarusplus/REPORT-GROUPED.ru.md) |
+| Registered static CE groups | 11,679 | 269 | [Grouped CE ranking](reports/ce-chernarusplus/REPORT-GROUPED.en.md) |
 | Engine-queryable Building/House objects | 18,461 | 424 | [Map scan and CE comparison](reports/map-chernarusplus/REPORT.ru.md) |
 
 The native scan was verified on DayZDiag **1.30.164484.93** on 26 December 2026. Two full-terrain grids, 512 m and 384 m with reverse traversal, returned identical classname/model/position multisets. All 11,679 CE positions matched one native object of the same class within 1 m. All 269 CE classes had matching placement counts. The remaining 6,782 typed objects belong to 155 classes with no CE entry.
 
 **This is a consistency audit, not proof that every building has loot.** Building/House is a broad engine family which also includes lamps, gates and stream segments. Missing CE registration can be intentional. Another 317,947 unnamed base-structure objects were counted separately by model; they are not assigned guessed classnames. Internal proxies and objects unavailable through the query API are outside the proven scope.
 
-Useful exports: [CE classes](reports/ce-chernarusplus/classnames-grouped.csv), [map classes](reports/map-chernarusplus/classnames-grouped.csv), [per-class comparison](reports/map-chernarusplus/ce-comparison.csv), [map positions without CE](reports/map-chernarusplus/map-without-ce.csv), [unnamed structure models](reports/map-chernarusplus/unnamed-structures.csv).
+Useful exports: [CE classes in English](reports/ce-chernarusplus/classnames-grouped.en.csv), [map classes](reports/map-chernarusplus/classnames-grouped.csv), [per-class comparison](reports/map-chernarusplus/ce-comparison.csv), [map positions without CE](reports/map-chernarusplus/map-without-ce.csv), [unnamed structure models](reports/map-chernarusplus/unnamed-structures.csv).
 
 ## Count CE groups without running DayZ
 
@@ -26,6 +26,8 @@ Requires PowerShell 7. Run from this directory:
 ```
 
 Use `-InputFile` for another ChernarusPlus `mapgrouppos.xml` and `-OutputDirectory` for a different destination. Exact classnames and their variants remain separate. The bundled snapshot supplies catalog groups; no game, editor installation or network request is needed for this report.
+
+Both English and Russian grouped reports are generated. To generate only the English grouped output from an existing report directory, run `tools/New-GroupedCEReport.ps1 -Language English`.
 
 ## Scan the installed terrain without packing a PBO
 

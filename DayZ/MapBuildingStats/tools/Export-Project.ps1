@@ -41,8 +41,9 @@ $taskCE = Get-Content -LiteralPath $taskCEPath -Raw | ConvertFrom-Json
 $taskCE.InputFile = 'inputs/chernarusplus-mapgrouppos.xml'
 Save-Json $taskCEPath $taskCE
 foreach ($taskDataset in 'ce-chernarusplus','map-chernarusplus') {
-    $taskGroupingPath = Join-Path $Destination ('reports\'+$taskDataset+'\grouping-source.json')
-    if (Test-Path -LiteralPath $taskGroupingPath) {
+    $taskDatasetPath = Join-Path $Destination ('reports\'+$taskDataset)
+    foreach ($taskGroupingFile in @(Get-ChildItem -LiteralPath $taskDatasetPath -Filter 'grouping-source*.json' -File -ErrorAction SilentlyContinue)) {
+        $taskGroupingPath = $taskGroupingFile.FullName
         $taskGrouping = Get-Content -LiteralPath $taskGroupingPath -Raw | ConvertFrom-Json
         $taskGrouping.ClassifierSource = 'catalog/IOTCatalogAsset.c'
         $taskGrouping.ClassifierSourceSHA256 = $taskCatalog.ClassifierSourceSHA256

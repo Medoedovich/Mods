@@ -1,0 +1,20 @@
+{
+  "Status": "GROUPED_REPORT_COMPLETE",
+  "Dataset": "CE",
+  "Language": "English",
+  "World": "chernarusplus",
+  "GroupEntries": 11679,
+  "Classes": 269,
+  "Categories": 6,
+  "LeafGroups": 60,
+  "CountConservationPassed": true,
+  "Classifier": "Proxy Placement Tool IOTCatalogAsset (same rules executed through syntax adapter)",
+  "ClassifierSource": "catalog/IOTCatalogAsset.c",
+  "ClassifierSourceSHA256": "3C9A985CCC3257E8DB05B5431C3DFAFCBA0EB9C42056DADD7908A09E3A12C1D5",
+  "EditorReferenceChecks": 43,
+  "GroupCatalogSHA256": "C6617AA1B339C982CAD4E7A236A3835BF96DBDF9E120373B70371EB145D08255",
+  "CEInputSHA256": "3EEAAD9786A73C339F61F6E6AD203F0732E36B88F27333978CC8B4BEECE9CEC4",
+  "ModelSource": "CfgVehicles model paths, preferring the native scan when supplied, with locally extracted configs as fallback; model paths establish grouping, not counts",
+  "UnclassifiedClasses": 0,
+  "GeneratedAt": "2026-12-26T14:22:04.9653829+03:00"
+}

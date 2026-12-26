@@ -1,11 +1,23 @@
 [CmdletBinding()]
-param([string]$ReportDirectory = '',[string]$CatalogFile = '',[ValidateSet('CE','MAP')][string]$Dataset = 'CE')
+param([string]$ReportDirectory = '',[string]$CatalogFile = '',[ValidateSet('CE','MAP')][string]$Dataset = 'CE',[ValidateSet('Russian','English')][string]$Language = 'Russian')
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $taskProject = Split-Path -Parent $PSScriptRoot
 if (!$ReportDirectory) { $ReportDirectory = Join-Path $taskProject 'reports\ce-chernarusplus' }
 if (!$CatalogFile) { $CatalogFile = Join-Path $taskProject 'inputs\chernarusplus-catalog-groups.json' }
 $taskCatalog = Get-Content -LiteralPath $CatalogFile -Raw | ConvertFrom-Json
+$taskEnglish = $Language -eq 'English'
+$taskSuffix = ''
+if ($taskEnglish) { $taskSuffix = '.en' }
+$taskLabels = @{}
+if ($taskEnglish) {
+    $taskTranslations = Get-Content -LiteralPath (Join-Path $taskProject 'catalog\strings.json') -Raw | ConvertFrom-Json
+    foreach ($taskTranslation in $taskTranslations) { $taskLabels.Add([string]$taskTranslation[0],[string]$taskTranslation[1]) }
+}
+function Get-EnglishLabel([string]$Key) {
+    if (!$taskLabels.ContainsKey($Key)) { throw "Missing English group label: $Key" }
+    return $taskLabels[$Key]
+}
 $taskCountLabel = 'Записей CE'
 if ($Dataset -eq 'MAP') {
     $taskSource = Get-Content -LiteralPath (Join-Path $ReportDirectory 'validation.json') -Raw | ConvertFrom-Json
@@ -21,6 +33,10 @@ if ($Dataset -eq 'MAP') {
     $taskExpectedClasses = $taskSource.ExactClassnames
     $taskInputHash = $taskSource.SourceSHA256
 }
+if ($taskEnglish) {
+    $taskCountLabel = 'CE placements'
+    if ($Dataset -eq 'MAP') { $taskCountLabel = 'Building/House objects' }
+}
 if ($taskCatalog.World -ne 'chernarusplus') { throw 'Expected a ChernarusPlus grouping catalog.' }
 $taskByClass = [Collections.Generic.Dictionary[string,object]]::new([StringComparer]::Ordinal)
 foreach ($taskDefinition in $taskCatalog.Classes) { $taskByClass.Add($taskDefinition.Classname,$taskDefinition) }
@@ -32,6 +48,27 @@ function Get-OrderIndex([object[]]$Values,[string]$Value) {
 $taskClassified = @($taskRows | ForEach-Object {
     if (!$taskByClass.ContainsKey($_.Classname)) { throw "No editor group for classname: $($_.Classname). Refresh the grouping catalog." }
     $taskDefinition = $taskByClass[$_.Classname]
+    $taskCategoryLabel = $taskDefinition.CategoryLabel
+    $taskSubLabel = $taskDefinition.SubcategoryLabel
+    $taskFamilyLabel = $taskDefinition.FamilyLabel
+    if ($taskEnglish) {
+        $taskCategoryLabel = Get-EnglishLabel ('CATEGORY_'+$taskDefinition.Category)
+        if ($taskDefinition.Subcategory) {
+            $taskPrefix = $taskDefinition.Category+'_SUB_'
+            if ($taskDefinition.Category -eq 'WRECKS') { $taskPrefix = 'WRECK_SUB_' }
+            $taskSubLabel = Get-EnglishLabel ($taskPrefix+$taskDefinition.Subcategory)
+        }
+        if ($taskDefinition.Family) {
+            if ($taskDefinition.Category -eq 'WRECKS') { $taskFamilyLabel = Get-EnglishLabel ('VEHICLE_TYPE_'+$taskDefinition.Family) }
+            elseif ($taskDefinition.Family.StartsWith('HOUSE_')) { $taskFamilyLabel = (Get-EnglishLabel 'RESIDENTIAL_FAMILY_HOUSE')+' '+$taskDefinition.Family.Substring(6) }
+            elseif ($taskDefinition.Family.StartsWith('BLOCK_')) { $taskFamilyLabel = 'HouseBlock '+$taskDefinition.Family.Substring(6) }
+            elseif ($taskDefinition.Family -eq 'OTHER') {
+                $taskFamilyLabel = Get-EnglishLabel ('RESIDENTIAL_FAMILY_OTHER_'+$taskDefinition.Subcategory)
+            }
+            else { $taskFamilyLabel = Get-EnglishLabel ('RESIDENTIAL_FAMILY_'+$taskDefinition.Family) }
+        }
+    }
+    $taskGroupLabel = (@($taskCategoryLabel,$taskSubLabel,$taskFamilyLabel) | Where-Object {$_}) -join ' → '
     $taskSubOrder = 0
     $taskFamilyOrder = 0
     if ($taskDefinition.Subcategory) {
@@ -50,10 +87,10 @@ $taskClassified = @($taskRows | ForEach-Object {
     }
     [pscustomobject][ordered]@{
         Classname=$_.Classname; Count=[int]$_.Count; GlobalRank=[int]$_.Rank;
-        Category=$taskDefinition.Category; CategoryLabel=$taskDefinition.CategoryLabel;
-        Subcategory=$taskDefinition.Subcategory; SubcategoryLabel=$taskDefinition.SubcategoryLabel;
-        Family=$taskDefinition.Family; FamilyLabel=$taskDefinition.FamilyLabel;
-        GroupKey=$taskDefinition.GroupKey; GroupLabel=$taskDefinition.GroupLabel; Model=$taskDefinition.Model;
+        Category=$taskDefinition.Category; CategoryLabel=$taskCategoryLabel;
+        Subcategory=$taskDefinition.Subcategory; SubcategoryLabel=$taskSubLabel;
+        Family=$taskDefinition.Family; FamilyLabel=$taskFamilyLabel;
+        GroupKey=$taskDefinition.GroupKey; GroupLabel=$taskGroupLabel; Model=$taskDefinition.Model;
         CategoryOrder=(Get-OrderIndex @($taskCatalog.Order.Categories) $taskDefinition.Category);
         SubcategoryOrder=$taskSubOrder; FamilyOrder=$taskFamilyOrder
     }
@@ -78,7 +115,7 @@ $taskOutputRows = @($taskClassified | ForEach-Object {
     [pscustomobject][ordered]@{
         Group=$_.GroupLabel; RankInGroup=$taskGroupRank[$_.GroupKey]; Classname=$_.Classname; Count=$_.Count;
         GroupInstances=$taskGroupIndex[$_.GroupKey].Count;
-        ShareInGroupPercent=[Math]::Round(100.0*$_.Count/$taskGroupIndex[$_.GroupKey].Count,3);
+        ShareInGroupPercent=$(if ($taskEnglish) {[Math]::Round(100.0*$_.Count/$taskGroupIndex[$_.GroupKey].Count,3).ToString('0.###',[Globalization.CultureInfo]::InvariantCulture)} else {[Math]::Round(100.0*$_.Count/$taskGroupIndex[$_.GroupKey].Count,3)});
         GlobalRank=$_.GlobalRank; Category=$_.Category; Subcategory=$_.Subcategory; Family=$_.Family;
         GroupKey=$_.GroupKey; Model=$_.Model
     }
@@ -96,11 +133,11 @@ $taskCategoryTotal = [int](($taskCategories | Measure-Object -Property Count -Su
 if ($taskTotal -ne $taskExpectedTotal -or $taskGroupTotal -ne $taskTotal -or $taskCategoryTotal -ne $taskTotal -or $taskOutputRows.Count -ne $taskExpectedClasses) {
     throw 'Grouped counts do not conserve the original CE instances/classnames.'
 }
-$taskOutputRows | Export-Csv -LiteralPath (Join-Path $ReportDirectory 'classnames-grouped.csv') -NoTypeInformation -Encoding UTF8
-$taskGroups | Select-Object GroupKey,GroupLabel,Classes,Count | Export-Csv -LiteralPath (Join-Path $ReportDirectory 'groups.csv') -NoTypeInformation -Encoding UTF8
-$taskCategories | Select-Object Category,Label,Classes,Count,Groups | Export-Csv -LiteralPath (Join-Path $ReportDirectory 'categories.csv') -NoTypeInformation -Encoding UTF8
+$taskOutputRows | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('classnames-grouped'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
+$taskGroups | Select-Object GroupKey,GroupLabel,Classes,Count | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('groups'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
+$taskCategories | Select-Object Category,Label,Classes,Count,Groups | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('categories'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
 $taskMetadata = [ordered]@{
-    Status='GROUPED_REPORT_COMPLETE'; Dataset=$Dataset; World='chernarusplus'; GroupEntries=$taskTotal; Classes=$taskOutputRows.Count;
+    Status='GROUPED_REPORT_COMPLETE'; Dataset=$Dataset; Language=$Language; World='chernarusplus'; GroupEntries=$taskTotal; Classes=$taskOutputRows.Count;
     Categories=$taskCategories.Count; LeafGroups=$taskGroups.Count; CountConservationPassed=$true;
     Classifier=$taskCatalog.Classifier; ClassifierSource=$taskCatalog.ClassifierSource; ClassifierSourceSHA256=$taskCatalog.ClassifierSourceSHA256;
     EditorReferenceChecks=$taskCatalog.EditorReferenceChecks; GroupCatalogSHA256=(Get-FileHash -LiteralPath $CatalogFile).Hash;
@@ -108,7 +145,67 @@ $taskMetadata = [ordered]@{
     UnclassifiedClasses=@($taskClassified | Where-Object Category -eq 'UNCATEGORIZED').Count;
     GeneratedAt=(Get-Date -Format o)
 }
-$taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $ReportDirectory 'grouping-source.json') -Encoding UTF8
+$taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $ReportDirectory ('grouping-source'+$taskSuffix+'.json')) -Encoding UTF8
+if ($taskEnglish) {
+    $taskEnglishMarkdown = [Collections.Generic.List[string]]::new()
+    $taskTitle = '# ChernarusPlus: CE placement frequency by building group'
+    if ($Dataset -eq 'MAP') { $taskTitle = '# ChernarusPlus: map objects by building group' }
+    $taskEnglishMarkdown.Add($taskTitle)
+    $taskEnglishMarkdown.Add('')
+    $taskEnglishMarkdown.Add(('**{0} {4} · {1} exact classnames · {2} categories · {3} groups.**' -f $taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskOutputRows.Count,$taskCategories.Count,$taskGroups.Count,$taskCountLabel))
+    $taskEnglishMarkdown.Add('')
+    if ($Dataset -eq 'CE') {
+        $taskEnglishMarkdown.Add('Use this ranking to prioritise loot-layout work on ChernarusPlus. Each count is the number of registered static Central Economy group placements for an exact classname in `mapgrouppos.xml`.')
+        $taskEnglishMarkdown.Add('')
+        $taskEnglishMarkdown.Add('**Scope:** this is a CE placement list, not a census of every building on the terrain. It includes sheds, containers, wrecks, greenhouses and other loot objects. A classname absent from this XML may still exist on the map. Counts do not represent loot-point counts or the number of items spawned.')
+        $taskEnglishMarkdown.Add('')
+        $taskEnglishMarkdown.Add(('Source: [Bohemia Interactive''s official mapgrouppos.xml]({0}). The game version is not established by this XML alone.' -f $taskSource.SourceUrl))
+    } else {
+        $taskEnglishMarkdown.Add('Counts come from an independent scan of the loaded terrain, verified by two matching grid passes. Building/House is a broad engine family which includes buildings, lamps, gates and stream segments. Unnamed models are counted separately and excluded from this ranking. See the [map scan and CE comparison (Russian)](REPORT.ru.md) for scope and limitations.')
+    }
+    $taskEnglishMarkdown.Add('')
+    $taskEnglishMarkdown.Add('Groups follow the same hierarchy and order as Proxy Placement Tool: category → subcategory → family → exact classname. Group labels use the editor''s English translations and are determined from model paths. Classnames are sorted by descending count within each final group. Colour and damage variants remain separate.')
+    $taskEnglishMarkdown.Add('')
+    $taskFlatName = 'classnames.csv'
+    if ($Dataset -eq 'MAP') { $taskFlatName = 'buildings.csv' }
+    $taskEnglishMarkdown.Add(('Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall ranking]({0}), [validation metadata](grouping-source.en.json).' -f $taskFlatName))
+    $taskEnglishMarkdown.Add('')
+    $taskEnglishMarkdown.Add(('Validation: all {0} classnames appear in exactly one final group; the total remains {1}. The grouping rules pass {2} existing editor reference checks. Model sources and checksums are recorded in the [catalog snapshot](../../inputs/chernarusplus-catalog-groups.json).' -f $taskOutputRows.Count,$taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskCatalog.EditorReferenceChecks))
+    $taskEnglishMarkdown.Add('')
+    $taskEnglishMarkdown.Add('[Russian version](REPORT-GROUPED.ru.md).')
+    $taskEnglishMarkdown.Add('')
+    $taskEnglishMarkdown.Add('## Category totals')
+    $taskEnglishMarkdown.Add('')
+    $taskEnglishMarkdown.Add(('| Category | Classnames | {0} | Groups |' -f $taskCountLabel))
+    $taskEnglishMarkdown.Add('|---|---:|---:|---:|')
+    foreach ($taskCategory in $taskCategories) { $taskEnglishMarkdown.Add(('| {0} | {1} | {2} | {3} |' -f $taskCategory.Label,$taskCategory.Classes,$taskCategory.Count,$taskCategory.Groups)) }
+    $taskEnglishMarkdown.Add('')
+    foreach ($taskCategory in $taskCategories) {
+        $taskEnglishMarkdown.Add(('## {0} — {1} placements, {2} classnames' -f $taskCategory.Label,$taskCategory.Count,$taskCategory.Classes))
+        $taskEnglishMarkdown.Add('')
+        $taskCategoryRows = @($taskClassified | Where-Object Category -eq $taskCategory.Category)
+        foreach ($taskSub in @($taskCategoryRows | Group-Object -Property Subcategory | Sort-Object { $_.Group[0].SubcategoryOrder })) {
+            if ($taskSub.Name) {
+                $taskEnglishMarkdown.Add(('### {0} — {1} placements, {2} classnames' -f $taskSub.Group[0].SubcategoryLabel,(($taskSub.Group | Measure-Object -Property Count -Sum).Sum),$taskSub.Count))
+                $taskEnglishMarkdown.Add('')
+            }
+            foreach ($taskGroup in @($taskGroups | Where-Object { $_.Category -eq $taskCategory.Category -and $_.Subcategory -eq $taskSub.Name })) {
+                if ($taskGroup.Family) {
+                    $taskEnglishMarkdown.Add(('#### {0} — {1} placements, {2} classnames' -f $taskGroup.FamilyLabel,$taskGroup.Count,$taskGroup.Classes))
+                    $taskEnglishMarkdown.Add('')
+                }
+                $taskEnglishMarkdown.Add(('| Rank in group | Exact classname | {0} |' -f $taskCountLabel))
+                $taskEnglishMarkdown.Add('|---:|---|---:|')
+                foreach ($taskRow in @($taskOutputRows | Where-Object GroupKey -eq $taskGroup.GroupKey)) { $taskEnglishMarkdown.Add(('| {0} | `{1}` | {2} |' -f $taskRow.RankInGroup,$taskRow.Classname,$taskRow.Count)) }
+                $taskEnglishMarkdown.Add('')
+            }
+        }
+    }
+    $taskEnglishText = ($taskEnglishMarkdown -join "`n").TrimEnd()+"`n"
+    [IO.File]::WriteAllText((Join-Path $ReportDirectory 'REPORT-GROUPED.en.md'),$taskEnglishText,[Text.UTF8Encoding]::new($false))
+    [pscustomobject]$taskMetadata
+    return
+}
 $taskMarkdown = [Collections.Generic.List[string]]::new()
 if ($Dataset -eq 'MAP') { $taskMarkdown.Add('# ChernarusPlus: объекты карты по группам редактора') }
 else { $taskMarkdown.Add('# ChernarusPlus: частотность CE по группам редактора') }

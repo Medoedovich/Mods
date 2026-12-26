@@ -64,7 +64,8 @@ $taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $O
 $taskGrouping = $null
 if (Test-Path -LiteralPath $CatalogFile) {
     $taskGrouping = & (Join-Path $PSScriptRoot 'New-GroupedCEReport.ps1') -ReportDirectory $OutputDirectory -CatalogFile $CatalogFile
-    $taskMetadata['Grouping'] = [ordered]@{Report='REPORT-GROUPED.ru.md';CSV='classnames-grouped.csv';LeafGroups=$taskGrouping.LeafGroups;Categories=$taskGrouping.Categories;CountConservationPassed=$taskGrouping.CountConservationPassed}
+    & (Join-Path $PSScriptRoot 'New-GroupedCEReport.ps1') -ReportDirectory $OutputDirectory -CatalogFile $CatalogFile -Language English | Out-Null
+    $taskMetadata['Grouping'] = [ordered]@{Report='REPORT-GROUPED.ru.md';CSV='classnames-grouped.csv';EnglishReport='REPORT-GROUPED.en.md';EnglishCSV='classnames-grouped.en.csv';LeafGroups=$taskGrouping.LeafGroups;Categories=$taskGrouping.Categories;CountConservationPassed=$taskGrouping.CountConservationPassed}
     $taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $OutputDirectory 'source.json') -Encoding UTF8
 }
 $taskMarkdown = [Collections.Generic.List[string]]::new()
