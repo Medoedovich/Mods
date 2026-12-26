@@ -178,6 +178,8 @@ $taskMarkdown.Add('Отсутствие CE-записи само по себе �
 $taskMarkdown.Add('')
 $taskMarkdown.Add('Аудит по классам: [ce-comparison.csv](ce-comparison.csv). Координаты объектов карты без CE: [map-without-ce.csv](map-without-ce.csv). Координаты CE без объекта карты: [ce-unmatched.csv](ce-unmatched.csv).')
 $taskMarkdown.Add('')
+$taskMarkdown.Add('Отдельный список классов с нулём размещений CE: [по группам](REPORT-NO-CE.ru.md), [English](REPORT-NO-CE.en.md), [CSV](classes-without-ce.csv). Это классы, целиком отсутствующие в mapgrouppos.xml, с количеством найденных экземпляров.')
+$taskMarkdown.Add('')
 $taskMarkdown.Add('Полный рейтинг: [buildings.csv](buildings.csv). Список CE: [ce-groups.csv](ce-groups.csv). Данные проверки: [validation.json](validation.json). Полный дамп координат создаётся локально в профиле запуска, `MapBuildingStats/pass1/instances.csv`; он не включён в публикацию.')
 $taskMarkdown.Add('')
 $taskMarkdown.Add('| Место | Classname | Экземпляры | Доля, % | CE-группы |')
@@ -186,4 +188,9 @@ foreach ($taskEntry in ($taskRows | Select-Object -First 50)) {
     $taskMarkdown.Add(('| {0} | `{1}` | {2} | {3} | {4} |' -f $taskEntry.Rank,$taskEntry.Classname,$taskEntry.Count,$taskEntry.SharePercent,$taskEntry.CEGroupCount))
 }
 [IO.File]::WriteAllLines((Join-Path $taskOutput 'REPORT.ru.md'),$taskMarkdown,[Text.UTF8Encoding]::new($false))
+$taskGroupCatalogPath = Join-Path $taskProject ('inputs\'+$taskNative.WorldName+'-catalog-groups.json')
+if (Test-Path -LiteralPath $taskGroupCatalogPath) {
+    & (Join-Path $PSScriptRoot 'New-GroupedCEReport.ps1') -ReportDirectory $taskOutput -CatalogFile $taskGroupCatalogPath -Dataset MAP -WithoutCE | Out-Null
+    & (Join-Path $PSScriptRoot 'New-GroupedCEReport.ps1') -ReportDirectory $taskOutput -CatalogFile $taskGroupCatalogPath -Dataset MAP -WithoutCE -Language English | Out-Null
+}
 $taskValidation | ConvertTo-Json -Depth 5

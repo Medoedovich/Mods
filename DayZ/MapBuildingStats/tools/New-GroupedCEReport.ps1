@@ -1,12 +1,29 @@
 [CmdletBinding()]
-param([string]$ReportDirectory = '',[string]$CatalogFile = '',[ValidateSet('CE','MAP')][string]$Dataset = 'CE',[ValidateSet('Russian','English')][string]$Language = 'Russian')
+param([string]$ReportDirectory = '',[string]$CatalogFile = '',[ValidateSet('CE','MAP')][string]$Dataset = 'CE',[ValidateSet('Russian','English')][string]$Language = 'Russian',[switch]$WithoutCE)
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $taskProject = Split-Path -Parent $PSScriptRoot
-if (!$ReportDirectory) { $ReportDirectory = Join-Path $taskProject 'reports\ce-chernarusplus' }
+if ($WithoutCE -and $Dataset -ne 'MAP') { throw '-WithoutCE requires -Dataset MAP and a native map comparison.' }
+if (!$ReportDirectory) {
+    $taskReportFolder = 'reports\ce-chernarusplus'
+    if ($Dataset -eq 'MAP') { $taskReportFolder = 'reports\map-chernarusplus' }
+    $ReportDirectory = Join-Path $taskProject $taskReportFolder
+}
 $taskEnglish = $Language -eq 'English'
 $taskSuffix = ''
 if ($taskEnglish) { $taskSuffix = '.en' }
+$taskClassesFile = 'classnames-grouped'+$taskSuffix+'.csv'
+$taskGroupsFile = 'groups'+$taskSuffix+'.csv'
+$taskCategoriesFile = 'categories'+$taskSuffix+'.csv'
+$taskMetadataFile = 'grouping-source'+$taskSuffix+'.json'
+$taskReportName = 'REPORT-GROUPED'
+if ($WithoutCE) {
+    $taskClassesFile = 'classes-without-ce'+$taskSuffix+'.csv'
+    $taskGroupsFile = 'groups-without-ce'+$taskSuffix+'.csv'
+    $taskCategoriesFile = 'categories-without-ce'+$taskSuffix+'.csv'
+    $taskMetadataFile = 'grouping-source.no-ce'+$taskSuffix+'.json'
+    $taskReportName = 'REPORT-NO-CE'
+}
 $taskLabels = @{}
 if ($taskEnglish) {
     $taskTranslations = Get-Content -LiteralPath (Join-Path $taskProject 'catalog\strings.json') -Raw | ConvertFrom-Json
@@ -24,6 +41,21 @@ if ($Dataset -eq 'MAP') {
     $taskExpectedClasses = $taskSource.BuildingClasses
     $taskInputHash = $taskSource.CESourceSHA256
     $taskCountLabel = 'Объектов Building/House'
+    if ($WithoutCE) {
+        $taskAuditPath = Join-Path $ReportDirectory 'ce-comparison.csv'
+        $taskAudit = @(Import-Csv -LiteralPath $taskAuditPath)
+        $taskAbsent = [Collections.Generic.Dictionary[string,int]]::new([StringComparer]::OrdinalIgnoreCase)
+        foreach ($taskEntry in $taskAudit) {
+            if ([int]$taskEntry.CECount -eq 0 -and [int]$taskEntry.MapCount -gt 0) { $taskAbsent.Add($taskEntry.Classname,[int]$taskEntry.MapCount) }
+        }
+        $taskRows = @($taskRows | Where-Object { $taskAbsent.ContainsKey($_.Classname) })
+        foreach ($taskRow in $taskRows) {
+            if ([int]$taskRow.CEGroupCount -ne 0 -or [int]$taskRow.Count -ne $taskAbsent[$taskRow.Classname]) { throw ('Map ranking and CE comparison disagree for '+$taskRow.Classname) }
+        }
+        $taskExpectedTotal = [int](($taskAbsent.Values | Measure-Object -Sum).Sum)
+        $taskExpectedClasses = $taskAbsent.Count
+        if ($taskRows.Count -ne $taskExpectedClasses -or $taskExpectedClasses -ne $taskSource.MapClassesWithoutAnyCE) { throw 'The no-CE class subset does not match the validated comparison.' }
+    }
 } else {
     $taskSource = Get-Content -LiteralPath (Join-Path $ReportDirectory 'source.json') -Raw | ConvertFrom-Json
     $taskRows = @(Import-Csv -LiteralPath (Join-Path $ReportDirectory 'classnames.csv'))
@@ -123,6 +155,9 @@ $taskOutputRows = @($taskClassified | ForEach-Object {
         GroupKey=$_.GroupKey; Model=$_.Model
     }
 })
+if ($WithoutCE) {
+    foreach ($taskRow in $taskOutputRows) { $taskRow | Add-Member -NotePropertyName CECount -NotePropertyValue 0 }
+}
 $taskCategories = @($taskClassified | Group-Object -Property Category | ForEach-Object {
     [pscustomobject][ordered]@{
         Category=$_.Name; Label=$_.Group[0].CategoryLabel; Classes=$_.Count;
@@ -134,11 +169,11 @@ $taskTotal = [int](($taskOutputRows | Measure-Object -Property Count -Sum).Sum)
 $taskGroupTotal = [int](($taskGroups | Measure-Object -Property Count -Sum).Sum)
 $taskCategoryTotal = [int](($taskCategories | Measure-Object -Property Count -Sum).Sum)
 if ($taskTotal -ne $taskExpectedTotal -or $taskGroupTotal -ne $taskTotal -or $taskCategoryTotal -ne $taskTotal -or $taskOutputRows.Count -ne $taskExpectedClasses) {
-    throw 'Grouped counts do not conserve the original CE instances/classnames.'
+    throw 'Grouped counts do not conserve the selected source instances/classnames.'
 }
-$taskOutputRows | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('classnames-grouped'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
-$taskGroups | Select-Object GroupKey,GroupLabel,Classes,Count | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('groups'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
-$taskCategories | Select-Object Category,Label,Classes,Count,Groups | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('categories'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
+$taskOutputRows | Export-Csv -LiteralPath (Join-Path $ReportDirectory $taskClassesFile) -NoTypeInformation -Encoding UTF8
+$taskGroups | Select-Object GroupKey,GroupLabel,Classes,Count | Export-Csv -LiteralPath (Join-Path $ReportDirectory $taskGroupsFile) -NoTypeInformation -Encoding UTF8
+$taskCategories | Select-Object Category,Label,Classes,Count,Groups | Export-Csv -LiteralPath (Join-Path $ReportDirectory $taskCategoriesFile) -NoTypeInformation -Encoding UTF8
 $taskMetadata = [ordered]@{
     Status='GROUPED_REPORT_COMPLETE'; Dataset=$Dataset; Language=$Language; World=$taskWorld; MapName=$taskWorldDefinition.Name; GroupEntries=$taskTotal; Classes=$taskOutputRows.Count;
     Categories=$taskCategories.Count; LeafGroups=$taskGroups.Count; CountConservationPassed=$true;
@@ -148,11 +183,20 @@ $taskMetadata = [ordered]@{
     UnclassifiedClasses=@($taskClassified | Where-Object Category -eq 'UNCATEGORIZED').Count;
     GeneratedAt=(Get-Date -Format o)
 }
-$taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $ReportDirectory ('grouping-source'+$taskSuffix+'.json')) -Encoding UTF8
+if ($WithoutCE) {
+    $taskMetadata['Filter'] = 'MapCount > 0 and CECount == 0 in ce-comparison.csv; classes with partial placement mismatches are excluded'
+    $taskMetadata['ComparisonSource'] = 'ce-comparison.csv'
+    $taskMetadata['ComparisonSHA256'] = (Get-FileHash -LiteralPath $taskAuditPath).Hash
+    $taskMetadata['NativeInstanceMultisetSHA256'] = $taskSource.InstanceMultisetSHA256
+    $taskMetadata['PrototypeDefinitionsChecked'] = $false
+    $taskMetadata['LootSuitabilityAssessed'] = $false
+}
+$taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $ReportDirectory $taskMetadataFile) -Encoding UTF8
 if ($taskEnglish) {
     $taskEnglishMarkdown = [Collections.Generic.List[string]]::new()
     $taskTitle = '# '+$taskWorldDefinition.Name+': CE placement frequency by building group'
     if ($Dataset -eq 'MAP') { $taskTitle = '# '+$taskWorldDefinition.Name+': map objects by building group' }
+    if ($WithoutCE) { $taskTitle = '# '+$taskWorldDefinition.Name+': map classes without CE placements' }
     $taskEnglishMarkdown.Add($taskTitle)
     $taskEnglishMarkdown.Add('')
     $taskEnglishMarkdown.Add(('**{0} {4} · {1} exact classnames · {2} categories · {3} groups.**' -f $taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskOutputRows.Count,$taskCategories.Count,$taskGroups.Count,$taskCountLabel))
@@ -169,17 +213,23 @@ if ($taskEnglish) {
         }
     } else {
         $taskEnglishMarkdown.Add('Counts come from an independent scan of the loaded terrain, verified by two matching grid passes. Building/House is a broad engine family which includes buildings, lamps, gates and stream segments. Unnamed models are counted separately and excluded from this ranking. See the [map scan and CE comparison (Russian)](REPORT.ru.md) for scope and limitations.')
+        if ($WithoutCE) {
+            $taskEnglishMarkdown.Add('')
+            $taskEnglishMarkdown.Add('This list includes only classes found on the map with **zero entries in the captured `mapgrouppos.xml`** (`MapCount > 0`, `CECount = 0`). It is a list to review for possible loot-layout work, not a finding that loot is missing by mistake. Classes with only some unmatched placements are excluded from this class-level list.')
+            $taskEnglishMarkdown.Add('')
+            $taskEnglishMarkdown.Add('This filter does not check whether a prototype already exists in `mapgroupproto.xml`, whether the model has a suitable loot surface, or whether the object is intended to hold loot. All groups remain visible, including gates, lamps and stream segments. Before creating a layout, inspect the model and the existing prototype definitions. [Full per-class comparison](ce-comparison.csv) · [Map positions without a matching CE placement](map-without-ce.csv).')
+        }
     }
     $taskEnglishMarkdown.Add('')
     $taskEnglishMarkdown.Add('Groups follow the same hierarchy and order as Proxy Placement Tool: category → subcategory → family → exact classname. Group labels use the editor''s English translations and are determined from model paths. Classnames are sorted by descending count within each final group. Colour and damage variants remain separate.')
     $taskEnglishMarkdown.Add('')
     $taskFlatName = 'classnames.csv'
     if ($Dataset -eq 'MAP') { $taskFlatName = 'buildings.csv' }
-    $taskEnglishMarkdown.Add(('Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall ranking]({0}), [validation metadata](grouping-source.en.json).' -f $taskFlatName))
+    $taskEnglishMarkdown.Add(('Downloads: [grouped CSV]({0}), [group totals]({1}), [category totals]({2}), [overall map/CE ranking]({3}), [validation metadata]({4}).' -f $taskClassesFile,$taskGroupsFile,$taskCategoriesFile,$taskFlatName,$taskMetadataFile))
     $taskEnglishMarkdown.Add('')
     $taskEnglishMarkdown.Add(('Validation: all {0} classnames appear in exactly one final group; the total remains {1}. The grouping rules pass {2} existing editor reference checks. Model sources and checksums are recorded in the [catalog snapshot]({3}).' -f $taskOutputRows.Count,$taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskCatalog.EditorReferenceChecks,$taskCatalogLink))
     $taskEnglishMarkdown.Add('')
-    $taskEnglishMarkdown.Add('[Russian version](REPORT-GROUPED.ru.md).')
+    $taskEnglishMarkdown.Add(('[Russian version]({0}.ru.md).' -f $taskReportName))
     $taskEnglishMarkdown.Add('')
     $taskEnglishMarkdown.Add('## Category totals')
     $taskEnglishMarkdown.Add('')
@@ -209,12 +259,13 @@ if ($taskEnglish) {
         }
     }
     $taskEnglishText = ($taskEnglishMarkdown -join "`n").TrimEnd()+"`n"
-    [IO.File]::WriteAllText((Join-Path $ReportDirectory 'REPORT-GROUPED.en.md'),$taskEnglishText,[Text.UTF8Encoding]::new($false))
+    [IO.File]::WriteAllText((Join-Path $ReportDirectory ($taskReportName+'.en.md')),$taskEnglishText,[Text.UTF8Encoding]::new($false))
     [pscustomobject]$taskMetadata
     return
 }
 $taskMarkdown = [Collections.Generic.List[string]]::new()
-if ($Dataset -eq 'MAP') { $taskMarkdown.Add(('# {0}: объекты карты по группам редактора' -f $taskWorldDefinition.Name)) }
+if ($WithoutCE) { $taskMarkdown.Add(('# {0}: классы карты без размещений CE' -f $taskWorldDefinition.Name)) }
+elseif ($Dataset -eq 'MAP') { $taskMarkdown.Add(('# {0}: объекты карты по группам редактора' -f $taskWorldDefinition.Name)) }
 else { $taskMarkdown.Add(('# {0}: частотность CE по группам редактора' -f $taskWorldDefinition.Name)) }
 $taskMarkdown.Add('')
 $taskMarkdown.Add(('**{0} {4} · {1} точных classnames · {2} категорий · {3} конечных групп.**' -f $taskTotal,$taskOutputRows.Count,$taskCategories.Count,$taskGroups.Count,$taskCountLabel.ToLowerInvariant()))
@@ -223,13 +274,23 @@ $taskMarkdown.Add('Иерархия, порядок разделов и русс
 $taskMarkdown.Add('')
 if ($Dataset -eq 'MAP') {
     $taskMarkdown.Add('Источник количества — независимый обход загруженной карты, два совпавших прохода. Охват: объекты Building/House с доступным classname, включая здания, фонари, ворота и элементы ручьёв. Это широкое семейство движка. Безымянные модели считаются отдельно и в этот рейтинг не включены. Подробное сравнение с CE и ограничения: [основной отчёт](REPORT.ru.md).')
+    if ($WithoutCE) {
+        $taskMarkdown.Add('')
+        $taskMarkdown.Add('В этом списке только классы, найденные на карте и имеющие **ноль записей в захваченном `mapgrouppos.xml`**: `MapCount > 0`, `CECount = 0`. Это список для оценки возможных новых раскладок, а не утверждение об ошибке разработчиков. Классы, у которых отсутствует лишь часть размещений CE, в этот список не входят.')
+        $taskMarkdown.Add('')
+        $taskMarkdown.Add('Наличие описания класса в `mapgroupproto.xml` и пригодность модели для лута этим фильтром не проверяются. Все группы сохранены, включая фонари, ворота и ручьи. Перед подготовкой раскладки осмотрите модель и проверьте существующий прототип. [Полное сравнение по классам](ce-comparison.csv) · [Координаты объектов без соответствующей позиции CE](map-without-ce.csv).')
+    }
 } else {
     $taskMarkdown.Add('Источник количества — только `mapgrouppos.xml`. Охват — зарегистрированные статические группы CE. Это не полный подсчёт всех зданий карты. Некоторые группы включают остовы, контейнеры, теплицы и другие лут-объекты; состав сохранён, как в редакторе.')
 }
 $taskMarkdown.Add('')
 $taskFlatName = 'classnames.csv'
 if ($Dataset -eq 'MAP') { $taskFlatName = 'buildings.csv' }
-$taskMarkdown.Add(('Файлы: [CSV по группам](classnames-grouped.csv), [итоги конечных групп](groups.csv), [итоги категорий](categories.csv), [общий рейтинг]({0}), [проверка группировки](grouping-source.json).' -f $taskFlatName))
+$taskMarkdown.Add(('Файлы: [CSV по группам]({0}), [итоги конечных групп]({1}), [итоги категорий]({2}), [общий рейтинг]({3}), [проверка группировки]({4}).' -f $taskClassesFile,$taskGroupsFile,$taskCategoriesFile,$taskFlatName,$taskMetadataFile))
+if ($WithoutCE) {
+    $taskMarkdown.Add('')
+    $taskMarkdown.Add('[English version](REPORT-NO-CE.en.md).')
+}
 $taskMarkdown.Add('')
 $taskMarkdown.Add(('Проверка: все {0} classnames распределены по одному разу, сумма количества до и после группировки — {1}. Синтаксический адаптер правил проверен на {2} существующих примерах из кода редактора. Источники моделей и их контрольные суммы записаны в `{3}`.' -f $taskOutputRows.Count,$taskTotal,$taskCatalog.EditorReferenceChecks,$taskCatalogLink))
 $taskMarkdown.Add('')
@@ -268,5 +329,5 @@ foreach ($taskCategory in $taskCategories) {
         }
     }
 }
-[IO.File]::WriteAllLines((Join-Path $ReportDirectory 'REPORT-GROUPED.ru.md'),$taskMarkdown,[Text.UTF8Encoding]::new($false))
+[IO.File]::WriteAllLines((Join-Path $ReportDirectory ($taskReportName+'.ru.md')),$taskMarkdown,[Text.UTF8Encoding]::new($false))
 [pscustomobject]$taskMetadata

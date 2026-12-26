@@ -16,6 +16,8 @@ DayZ **1.30.164484.93**. Подсчитано **18 461** объектов Build
 
 Аудит по классам: [ce-comparison.csv](ce-comparison.csv). Координаты объектов карты без CE: [map-without-ce.csv](map-without-ce.csv). Координаты CE без объекта карты: [ce-unmatched.csv](ce-unmatched.csv).
 
+Отдельный список классов с нулём размещений CE: [по группам](REPORT-NO-CE.ru.md), [English](REPORT-NO-CE.en.md), [CSV](classes-without-ce.csv). Это классы, целиком отсутствующие в mapgrouppos.xml, с количеством найденных экземпляров.
+
 Полный рейтинг: [buildings.csv](buildings.csv). Список CE: [ce-groups.csv](ce-groups.csv). Данные проверки: [validation.json](validation.json). Полный дамп координат создаётся локально в профиле запуска, `MapBuildingStats/pass1/instances.csv`; он не включён в публикацию.
 
 | Место | Classname | Экземпляры | Доля, % | CE-группы |

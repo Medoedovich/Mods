@@ -56,6 +56,9 @@ foreach ($taskDatasetDirectory in (Get-ChildItem -LiteralPath (Join-Path $Destin
         if (!$taskCatalogs.ContainsKey($taskGrouping.World)) {throw ('Missing grouping catalog for '+$taskGrouping.World)}
         $taskGrouping.ClassifierSourceSHA256 = $taskClassifierHash
         $taskGrouping.GroupCatalogSHA256 = $taskCatalogs[$taskGrouping.World]
+        if ($taskGrouping.PSObject.Properties['ComparisonSource']) {
+            $taskGrouping.ComparisonSHA256 = (Get-FileHash -LiteralPath (Join-Path $taskDatasetPath $taskGrouping.ComparisonSource)).Hash
+        }
         Save-Json $taskGroupingPath $taskGrouping
     }
 }

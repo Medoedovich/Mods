@@ -19,4 +19,6 @@ Nasdara's source contains one exact duplicate placement record; it remains inclu
 
 A separate [ChernarusPlus native map scan and CE comparison (Russian)](map-chernarusplus/REPORT.ru.md) is available. Livonia, Sakhal and Nasdara have CE reports only at this stage.
 
+For ChernarusPlus, there is also a [grouped list of map classes with no CE placements](map-chernarusplus/REPORT-NO-CE.en.md): **155 classes, 6,782 objects**, with a [grouped CSV](map-chernarusplus/classes-without-ce.en.csv). The filter selects classes with zero entries in mapgrouppos.xml; it does not establish whether a prototype exists or whether the model is suitable for additional loot.
+
 [Project and usage](../README.md) · [License and attribution](../LICENSE.md)

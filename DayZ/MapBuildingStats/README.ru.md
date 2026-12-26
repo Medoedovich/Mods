@@ -12,6 +12,7 @@
 - [Независимый обход и сравнение с CE](reports/map-chernarusplus/REPORT.ru.md): **18 461 объект Building/House, 424 класса**.
 - [Объекты карты по группам редактора](reports/map-chernarusplus/REPORT-GROUPED.ru.md): 12 категорий, 70 конечных групп.
 - [Сравнение по классам](reports/map-chernarusplus/ce-comparison.csv), [координаты объектов без CE](reports/map-chernarusplus/map-without-ce.csv), [безымянные модели](reports/map-chernarusplus/unnamed-structures.csv).
+- [Отдельно классы без размещений CE, по группам](reports/map-chernarusplus/REPORT-NO-CE.ru.md): **155 классов, 6782 объекта**; [English](reports/map-chernarusplus/REPORT-NO-CE.en.md), [CSV](reports/map-chernarusplus/classes-without-ce.csv).
 
 Два прохода по всей площади ChernarusPlus, с ячейками 512 и 384 м и обратным порядком обхода, дали одинаковый набор класса, модели и координат с сохранением повторов. Проверено в DayZDiag **1.30.164484.93**, 26 декабря 2026 года.
 
@@ -55,6 +56,8 @@
 ```
 
 Получатся `buildings.csv`, `ce-comparison.csv`, `map-without-ce.csv`, `ce-unmatched.csv`, `unnamed-structures.csv` и `validation.json`. Название `buildings.csv` обозначает широкое семейство движка Building/House. Координаты всех объектов остаются в профиле запуска, `instances.csv`; опубликованы только координаты расхождений.
+
+Также формируется отдельный список классов, для которых `MapCount > 0`, `CECount = 0`, с группами редактора, числом экземпляров и CSV. Для пересборки только этого списка без повторного обхода: `tools/New-GroupedCEReport.ps1 -Dataset MAP -WithoutCE`; английская версия — добавить `-Language English`. Фильтр не проверяет наличие прототипа в mapgroupproto.xml или пригодность поверхности для лута.
 
 Для группировки нового обхода по его актуальным путям моделей:
 
