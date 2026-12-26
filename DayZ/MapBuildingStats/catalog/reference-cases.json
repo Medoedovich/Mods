@@ -1,0 +1,217 @@
+[
+  {
+    "Method": "Category",
+    "Input": "\\DZ\\Structures\\Industrial\\Garages\\garage_row_small.p3d",
+    "Expected": "INDUSTRIAL"
+  },
+  {
+    "Method": "Category",
+    "Input": "dz/structures_bliss/underground/prison.p3d",
+    "Expected": "UNDERGROUND"
+  },
+  {
+    "Method": "FamilyMask",
+    "Input": "dz/structures_sakhal/residential/house.p3d",
+    "Expected": "4"
+  },
+  {
+    "Method": "FamilyMask",
+    "Input": "dz/structures_takistan/military/tower.p3d",
+    "Expected": "8"
+  },
+  {
+    "Method": "FamilyMask",
+    "Input": "custom/map/house.p3d",
+    "Expected": "0"
+  },
+  {
+    "Method": "Category",
+    "Input": "custom/map/house.p3d",
+    "Expected": "UNCATEGORIZED"
+  },
+  {
+    "Method": "WreckSubcategory",
+    "Input": "dz/structures_takistan/wrecks/tracked/tank.p3d",
+    "Expected": "VEHICLES"
+  },
+  {
+    "Method": "WreckSubcategory",
+    "Input": "dz/structures_sakhal/wrecks/Static_Mi8_Civilian.p3d",
+    "Expected": "AIRCRAFT"
+  },
+  {
+    "Method": "WreckSubcategory",
+    "Input": "dz/structures/wrecks/unknown.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "VehicleSubcategory",
+    "Input": "dz/structures/wrecks/vehicles/Wreck_Trailer_Flat.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "VehicleSubcategory",
+    "Input": "dz/structures_takistan/wrecks/tracked/Wreck_T62_Hull_TK.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "\\DZ\\Structures\\Specific\\Castles\\castle_donjon.p3d",
+    "Expected": "CASTLES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures/specific/churches/chapel.p3d",
+    "Expected": "CHURCHES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_bliss/specific/cultural/church4_red.p3d",
+    "Expected": "CHURCHES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_bliss/specific/cultural/statue_enoch1.p3d",
+    "Expected": "MONUMENTS"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_bliss/specific/cultural/misc_calvary1.p3d",
+    "Expected": "CEMETERIES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_sakhal/specific/airport/airport_small_main.p3d",
+    "Expected": "AIRFIELDS"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_sakhal/specific/volcano/mobilelaboratory.p3d",
+    "Expected": "RESEARCH"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_takistan/specific/mosques/mosque_big_main.p3d",
+    "Expected": "MOSQUES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_takistan/specific/minarets/minaret1.p3d",
+    "Expected": "MOSQUES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_takistan/specific/mausolea/mausoleum_small1.p3d",
+    "Expected": "CEMETERIES"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures/specific/skilift/skilift_tower_start.p3d",
+    "Expected": "CABLEWAYS"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures/specific/cableway/cableway_base.p3d",
+    "Expected": "CABLEWAYS"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures/specific/custom/new_building.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures_bliss/specific/cultural/new_asset.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "SpecificSubcategory",
+    "Input": "dz/structures/industrial/castles/test.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "\\DZ\\Structures\\Industrial\\Containers\\container_1aoh.p3d",
+    "Expected": "CONTAINERS"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures/industrial/cementworks/cementworks_millb.p3d",
+    "Expected": "CEMENTWORKS"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures/industrial/farms/barn_brick1.p3d",
+    "Expected": "BARNS"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures/industrial/farms/farm_cowsheda.p3d",
+    "Expected": "FARMS"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures_sakhal/industrial/powerplant/powerplant_building.p3d",
+    "Expected": "POWER"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures_takistan/industrial/oilrefinery/distillationtower.p3d",
+    "Expected": "OIL"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures_takistan/industrial/irrigation/irrigationtunnel.p3d",
+    "Expected": "IRRIGATION"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures/residential/houses/house_1w05_yellow.p3d",
+    "Expected": "HOUSE_1W"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures_sakhal/residential/houses/house_1w14_dam_snow.p3d",
+    "Expected": "HOUSE_1W"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures_takistan/residential/houses/house_2c2_dam3.p3d",
+    "Expected": "HOUSE_2C"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures/residential/houseblocks/houseblock_2f_corner.p3d",
+    "Expected": "BLOCK_2F"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures/residential/medical/city_hospital_ghost1.p3d",
+    "Expected": "HOSPITALS"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures/residential/stores/city_stand_news1.p3d",
+    "Expected": "KIOSKS"
+  },
+  {
+    "Method": "IndustrialSubcategory",
+    "Input": "dz/structures/industrial/newfamily/building.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures/residential/houses/newhouse.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "dz/structures/residential/houseblocks/newblock.p3d",
+    "Expected": "OTHER"
+  },
+  {
+    "Method": "ResidentialFamily",
+    "Input": "",
+    "Expected": ""
+  }
+]

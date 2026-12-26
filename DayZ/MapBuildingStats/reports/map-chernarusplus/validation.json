@@ -1,0 +1,40 @@
+{
+  "Status": "TWO_GRID_SCAN_VERIFIED",
+  "World": "chernarusplus",
+  "GameVersion": "1.30.164484.93",
+  "WorldSize": 15360,
+  "Bounds": "0 <= X,Z <= WorldSize",
+  "CellSizes": [
+    512,
+    384
+  ],
+  "CompletedCells": [
+    900,
+    1600
+  ],
+  "InstanceMultisetSHA256": "4A80B28C8B50FB40AFF586C059720C853D0C857FF1D16447219B51ACCBDC3374",
+  "MatchingInstanceMultisets": true,
+  "BuildingInstances": 18461,
+  "BuildingClasses": 424,
+  "UnnamedStructureInstances": 317947,
+  "UnnamedStructureModels": 1463,
+  "CEGroupInstances": 11679,
+  "CEGroupClasses": 269,
+  "CEMatchedWithinOneMetre": 11679,
+  "CEUnmatchedInstances": 0,
+  "CESourceSHA256": "3EEAAD9786A73C339F61F6E6AD203F0732E36B88F27333978CC8B4BEECE9CEC4",
+  "MapInstancesWithoutCE": 6782,
+  "MapClassesWithoutAnyCE": 155,
+  "ClassesWithPartialCEMismatch": 0,
+  "Scope": "Engine-queryable Building/House objects with origins inside terrain bounds; unnamed structure models reported separately",
+  "FullWRPEnumerationProven": false,
+  "ElapsedSeconds": [
+    55.1519775390625,
+    83.427978515625
+  ],
+  "RunDirectory": "(local run; profiles and logs are not distributed)",
+  "GeneratedAt": "2026-12-26T14:09:07.9472144+03:00",
+  "CollectorSourceSHA256": "AE74EAD099A3757437FD15B3C954F6DE62EE52BBEC141B596A8D72CB16CB8FC3",
+  "Packaging": "UNPACKED_MISSION",
+  "PBOBuilt": false
+}

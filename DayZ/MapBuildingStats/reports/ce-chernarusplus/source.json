@@ -1,0 +1,25 @@
+{
+  "SchemaVersion": 1,
+  "Status": "CE_XML_COUNT_COMPLETE",
+  "World": "chernarusplus",
+  "Scope": "Registered static Central Economy group entries in the supplied mapgrouppos.xml; not a census of all terrain buildings",
+  "SourceUrl": "https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.chernarusplus/mapgrouppos.xml",
+  "InputFile": "inputs/chernarusplus-mapgrouppos.xml",
+  "SourceSHA256": "3EEAAD9786A73C339F61F6E6AD203F0732E36B88F27333978CC8B4BEECE9CEC4",
+  "SourceBytes": 1538112,
+  "GroupEntries": 11679,
+  "ExactClassnames": 269,
+  "ExactDuplicatePlacementEntries": 0,
+  "DuplicatesRemoved": false,
+  "GameVersion": "Not established from this XML",
+  "NativeScanPerformed": false,
+  "CountConservationPassed": true,
+  "GeneratedAt": "2026-12-26T14:07:49.5103573+03:00",
+  "Grouping": {
+    "Report": "REPORT-GROUPED.ru.md",
+    "CSV": "classnames-grouped.csv",
+    "LeafGroups": 60,
+    "Categories": 6,
+    "CountConservationPassed": true
+  }
+}

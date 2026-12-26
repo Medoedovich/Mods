@@ -1,0 +1,512 @@
+[
+  [
+    "CATEGORY_RESIDENTIAL",
+    "Residential",
+    "Жилые здания"
+  ],
+  [
+    "RESIDENTIAL_SUB_SHEDS",
+    "Sheds",
+    "Сараи"
+  ],
+  [
+    "RESIDENTIAL_SUB_OFFICE",
+    "Office",
+    "Офисы"
+  ],
+  [
+    "RESIDENTIAL_SUB_MISC",
+    "Misc",
+    "Разное"
+  ],
+  [
+    "RESIDENTIAL_SUB_HOUSE",
+    "House",
+    "Дома"
+  ],
+  [
+    "RESIDENTIAL_SUB_CITY",
+    "City",
+    "Городские здания"
+  ],
+  [
+    "RESIDENTIAL_SUB_TENEMENTS",
+    "Tenements",
+    "Многоквартирные дома"
+  ],
+  [
+    "RESIDENTIAL_SUB_STORES",
+    "Stores",
+    "Магазины"
+  ],
+  [
+    "RESIDENTIAL_SUB_MEDICAL",
+    "Medical",
+    "Медицинские здания"
+  ],
+  [
+    "RESIDENTIAL_SUB_POLICE",
+    "Police",
+    "Полицейские участки"
+  ],
+  [
+    "RESIDENTIAL_SUB_SCHOOLS",
+    "Schools",
+    "Школы"
+  ],
+  [
+    "RESIDENTIAL_SUB_FIREDEP",
+    "FireDep",
+    "Пожарные части"
+  ],
+  [
+    "RESIDENTIAL_SUB_BUS",
+    "Bus",
+    "Автостанции и остановки"
+  ],
+  [
+    "RESIDENTIAL_SUB_SLUMS",
+    "Slums",
+    "Трущобы"
+  ],
+  [
+    "RESIDENTIAL_SUB_PLATFORMS",
+    "Platforms",
+    "Платформы"
+  ],
+  [
+    "RESIDENTIAL_SUB_TERRACES",
+    "Terraces",
+    "Террасы"
+  ],
+  [
+    "RESIDENTIAL_SUB_OTHER",
+    "Other residential objects",
+    "Прочие жилые объекты"
+  ],
+  [
+    "CATEGORY_INDUSTRIAL",
+    "Industrial",
+    "Промышленные объекты"
+  ],
+  [
+    "INDUSTRIAL_SUB_CONTAINERS",
+    "Containers",
+    "Контейнеры"
+  ],
+  [
+    "INDUSTRIAL_SUB_BARNS",
+    "Barns",
+    "Амбары"
+  ],
+  [
+    "INDUSTRIAL_SUB_FARMS",
+    "Farm buildings",
+    "Фермерские постройки"
+  ],
+  [
+    "INDUSTRIAL_SUB_CEMENTWORKS",
+    "Cement works",
+    "Цементный завод"
+  ],
+  [
+    "INDUSTRIAL_SUB_COALPLANT",
+    "Coal plants",
+    "Угольные предприятия"
+  ],
+  [
+    "INDUSTRIAL_SUB_FACTORIES",
+    "Factories",
+    "Фабрики"
+  ],
+  [
+    "INDUSTRIAL_SUB_WORKSHOPS",
+    "Workshops and repair",
+    "Мастерские и ремонт"
+  ],
+  [
+    "INDUSTRIAL_SUB_GARAGES",
+    "Garages",
+    "Гаражи"
+  ],
+  [
+    "INDUSTRIAL_SUB_BUILDINGS",
+    "Industrial buildings",
+    "Промышленные здания"
+  ],
+  [
+    "INDUSTRIAL_SUB_CONSTRUCTION",
+    "Construction sites",
+    "Стройки"
+  ],
+  [
+    "INDUSTRIAL_SUB_SHEDS",
+    "Sheds and hangars",
+    "Сараи и навесы"
+  ],
+  [
+    "INDUSTRIAL_SUB_SAWMILLS",
+    "Sawmills",
+    "Лесопилки"
+  ],
+  [
+    "INDUSTRIAL_SUB_MINES",
+    "Mines",
+    "Шахты"
+  ],
+  [
+    "INDUSTRIAL_SUB_QUARRIES",
+    "Quarries",
+    "Карьеры"
+  ],
+  [
+    "INDUSTRIAL_SUB_OIL",
+    "Oil facilities",
+    "Нефтяные объекты"
+  ],
+  [
+    "INDUSTRIAL_SUB_POWER",
+    "Power facilities",
+    "Энергетика"
+  ],
+  [
+    "INDUSTRIAL_SUB_HARBOUR",
+    "Harbours and piers",
+    "Порты и причалы"
+  ],
+  [
+    "INDUSTRIAL_SUB_STOCKYARDS",
+    "Stockyards",
+    "Складские площадки"
+  ],
+  [
+    "INDUSTRIAL_SUB_DAMS",
+    "Dams",
+    "Дамбы и плотины"
+  ],
+  [
+    "INDUSTRIAL_SUB_IRRIGATION",
+    "Irrigation",
+    "Ирригация"
+  ],
+  [
+    "INDUSTRIAL_SUB_WATERTOWERS",
+    "Water towers",
+    "Водонапорные башни"
+  ],
+  [
+    "INDUSTRIAL_SUB_TANKS",
+    "Storage tanks",
+    "Резервуары"
+  ],
+  [
+    "INDUSTRIAL_SUB_PIPES",
+    "Pipes",
+    "Трубопроводы"
+  ],
+  [
+    "INDUSTRIAL_SUB_SMOKESTACKS",
+    "Smokestacks",
+    "Дымовые трубы"
+  ],
+  [
+    "INDUSTRIAL_SUB_MISC",
+    "Miscellaneous",
+    "Разное"
+  ],
+  [
+    "INDUSTRIAL_SUB_OTHER",
+    "Other industrial objects",
+    "Прочие промышленные объекты"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_HOUSE",
+    "House",
+    "Дом"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_PUBS",
+    "Pubs",
+    "Пабы"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_HOSPITALS",
+    "Hospitals",
+    "Больницы"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_POLICE",
+    "Police stations",
+    "Полицейские участки"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_SCHOOLS",
+    "Schools",
+    "Школы"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_FIRESTATIONS",
+    "Fire stations",
+    "Пожарные части"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_STORES",
+    "Stores",
+    "Магазины"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_KIOSKS",
+    "Kiosks",
+    "Киоски"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_OTHER_CITY",
+    "Other city buildings",
+    "Прочие городские здания"
+  ],
+  [
+    "RESIDENTIAL_FAMILY_OTHER_HOUSE",
+    "Other houses",
+    "Прочие дома"
+  ],
+  [
+    "CATEGORY_MILITARY",
+    "Military",
+    "Военные объекты"
+  ],
+  [
+    "CATEGORY_UNDERGROUND",
+    "Underground",
+    "Подземные объекты"
+  ],
+  [
+    "CATEGORY_WRECKS",
+    "Wrecks",
+    "Остовы"
+  ],
+  [
+    "WRECK_SUB_VEHICLES",
+    "Ground vehicles",
+    "Наземная техника"
+  ],
+  [
+    "WRECK_SUB_AIRCRAFT",
+    "Aircraft",
+    "Авиация"
+  ],
+  [
+    "WRECK_SUB_SHIPS",
+    "Ships and boats",
+    "Суда и лодки"
+  ],
+  [
+    "WRECK_SUB_TRAINS",
+    "Rail vehicles",
+    "Железнодорожная техника"
+  ],
+  [
+    "WRECK_SUB_OTHER",
+    "Other wrecks",
+    "Прочие остовы"
+  ],
+  [
+    "VEHICLE_TYPE_TRUCK",
+    "Truck",
+    "Грузовики"
+  ],
+  [
+    "VEHICLE_TYPE_SEDAN",
+    "Sedan",
+    "Седаны"
+  ],
+  [
+    "VEHICLE_TYPE_OFFROAD",
+    "Offroad",
+    "Внедорожники"
+  ],
+  [
+    "VEHICLE_TYPE_HATCHBACK",
+    "Hatchback",
+    "Хэтчбеки"
+  ],
+  [
+    "VEHICLE_TYPE_OTHER",
+    "Other ground vehicles",
+    "Прочая наземная техника"
+  ],
+  [
+    "CATEGORY_FURNITURE",
+    "Furniture",
+    "Мебель"
+  ],
+  [
+    "CATEGORY_ROADS",
+    "Roads",
+    "Дороги и мосты"
+  ],
+  [
+    "CATEGORY_RAIL",
+    "Rail",
+    "Железная дорога"
+  ],
+  [
+    "CATEGORY_WALLS",
+    "Walls",
+    "Стены и ограждения"
+  ],
+  [
+    "CATEGORY_SIGNS",
+    "Signs",
+    "Знаки и указатели"
+  ],
+  [
+    "CATEGORY_RUINS",
+    "Ruins",
+    "Руины"
+  ],
+  [
+    "CATEGORY_SPECIFIC",
+    "Specific",
+    "Специальные объекты"
+  ],
+  [
+    "SPECIFIC_SUB_CASTLES",
+    "Castles and palaces",
+    "Замки и дворцы"
+  ],
+  [
+    "SPECIFIC_SUB_CHURCHES",
+    "Churches and chapels",
+    "Церкви и часовни"
+  ],
+  [
+    "SPECIFIC_SUB_MOSQUES",
+    "Mosques and minarets",
+    "Мечети и минареты"
+  ],
+  [
+    "SPECIFIC_SUB_CEMETERIES",
+    "Cemeteries and crosses",
+    "Кладбища и кресты"
+  ],
+  [
+    "SPECIFIC_SUB_MONUMENTS",
+    "Monuments and statues",
+    "Памятники и статуи"
+  ],
+  [
+    "SPECIFIC_SUB_AIRFIELDS",
+    "Airfields",
+    "Аэродромы"
+  ],
+  [
+    "SPECIFIC_SUB_CABLEWAYS",
+    "Cableways and ski lifts",
+    "Канатные дороги и подъёмники"
+  ],
+  [
+    "SPECIFIC_SUB_CAMPS",
+    "Camps",
+    "Лагеря и турбазы"
+  ],
+  [
+    "SPECIFIC_SUB_HOTELS",
+    "Hotels and villas",
+    "Гостиницы и виллы"
+  ],
+  [
+    "SPECIFIC_SUB_FUELSTATIONS",
+    "Fuel stations",
+    "Автозаправки"
+  ],
+  [
+    "SPECIFIC_SUB_PRISONS",
+    "Prisons",
+    "Тюрьмы"
+  ],
+  [
+    "SPECIFIC_SUB_RADIO",
+    "Radio and TV facilities",
+    "Радио- и телецентры"
+  ],
+  [
+    "SPECIFIC_SUB_AMUSEMENT",
+    "Amusement parks",
+    "Парки аттракционов"
+  ],
+  [
+    "SPECIFIC_SUB_SPORTS",
+    "Sports facilities",
+    "Спортивные объекты"
+  ],
+  [
+    "SPECIFIC_SUB_MARKETS",
+    "Markets",
+    "Рынки"
+  ],
+  [
+    "SPECIFIC_SUB_BORDERS",
+    "Border crossings",
+    "Пограничные переходы"
+  ],
+  [
+    "SPECIFIC_SUB_RESEARCH",
+    "Research facilities",
+    "Научные объекты"
+  ],
+  [
+    "SPECIFIC_SUB_FOREST",
+    "Forest objects",
+    "Лесные объекты"
+  ],
+  [
+    "SPECIFIC_SUB_REMAINS",
+    "Human remains",
+    "Останки"
+  ],
+  [
+    "SPECIFIC_SUB_MAPS",
+    "Map displays",
+    "Карты и схемы"
+  ],
+  [
+    "SPECIFIC_SUB_OTHER",
+    "Other specific objects",
+    "Прочие специальные объекты"
+  ],
+  [
+    "CATEGORY_PROPS",
+    "Props",
+    "Декорации"
+  ],
+  [
+    "CATEGORY_BUILDING_PARTS",
+    "Building parts",
+    "Части зданий"
+  ],
+  [
+    "CATEGORY_VEGETATION",
+    "Vegetation",
+    "Растительность"
+  ],
+  [
+    "CATEGORY_ROCKS",
+    "Rocks",
+    "Камни"
+  ],
+  [
+    "CATEGORY_WATER",
+    "Water",
+    "Водные объекты"
+  ],
+  [
+    "CATEGORY_TERRAIN",
+    "Terrain",
+    "Объекты ландшафта"
+  ],
+  [
+    "CATEGORY_UNCATEGORIZED",
+    "Uncategorized",
+    "Без категории"
+  ]
+]
