@@ -1,0 +1,28 @@
+{
+  "SchemaVersion": 1,
+  "Status": "CE_XML_COUNT_COMPLETE",
+  "World": "nasdara",
+  "MapName": "Nasdara",
+  "Scope": "Registered static Central Economy group entries in the supplied mapgrouppos.xml; not a census of all terrain buildings",
+  "SourceUrl": "https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.nasdara/mapgrouppos.xml",
+  "InputFile": "inputs/nasdara-mapgrouppos.xml",
+  "SourceSHA256": "D1920E9C16AB89E91DE350F826016F564D189F0D49B323D279871D0D6235E774",
+  "SourceBytes": 1851342,
+  "GroupEntries": 13937,
+  "ExactClassnames": 312,
+  "ExactDuplicatePlacementEntries": 1,
+  "DuplicatesRemoved": false,
+  "GameVersion": "Not established from this XML",
+  "NativeScanPerformed": false,
+  "CountConservationPassed": true,
+  "GeneratedAt": "2026-12-26T14:31:28.5024482+03:00",
+  "Grouping": {
+    "Report": "REPORT-GROUPED.ru.md",
+    "CSV": "classnames-grouped.csv",
+    "EnglishReport": "REPORT-GROUPED.en.md",
+    "EnglishCSV": "classnames-grouped.en.csv",
+    "LeafGroups": 55,
+    "Categories": 6,
+    "CountConservationPassed": true
+  }
+}

@@ -4,8 +4,6 @@ $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $taskProject = Split-Path -Parent $PSScriptRoot
 if (!$ReportDirectory) { $ReportDirectory = Join-Path $taskProject 'reports\ce-chernarusplus' }
-if (!$CatalogFile) { $CatalogFile = Join-Path $taskProject 'inputs\chernarusplus-catalog-groups.json' }
-$taskCatalog = Get-Content -LiteralPath $CatalogFile -Raw | ConvertFrom-Json
 $taskEnglish = $Language -eq 'English'
 $taskSuffix = ''
 if ($taskEnglish) { $taskSuffix = '.en' }
@@ -37,7 +35,12 @@ if ($taskEnglish) {
     $taskCountLabel = 'CE placements'
     if ($Dataset -eq 'MAP') { $taskCountLabel = 'Building/House objects' }
 }
-if ($taskCatalog.World -ne 'chernarusplus') { throw 'Expected a ChernarusPlus grouping catalog.' }
+$taskWorld = $taskSource.World
+$taskWorldDefinition = & (Join-Path $PSScriptRoot 'Get-WorldDefinition.ps1') -World $taskWorld
+if (!$CatalogFile) { $CatalogFile = Join-Path $taskProject ('inputs\'+$taskWorld+'-catalog-groups.json') }
+$taskCatalog = Get-Content -LiteralPath $CatalogFile -Raw | ConvertFrom-Json
+if ($taskCatalog.World -ne $taskWorld) { throw 'The report and grouping catalog describe different worlds.' }
+$taskCatalogLink = '../../inputs/'+$taskWorld+'-catalog-groups.json'
 $taskByClass = [Collections.Generic.Dictionary[string,object]]::new([StringComparer]::Ordinal)
 foreach ($taskDefinition in $taskCatalog.Classes) { $taskByClass.Add($taskDefinition.Classname,$taskDefinition) }
 function Get-OrderIndex([object[]]$Values,[string]$Value) {
@@ -137,7 +140,7 @@ $taskOutputRows | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('classnam
 $taskGroups | Select-Object GroupKey,GroupLabel,Classes,Count | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('groups'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
 $taskCategories | Select-Object Category,Label,Classes,Count,Groups | Export-Csv -LiteralPath (Join-Path $ReportDirectory ('categories'+$taskSuffix+'.csv')) -NoTypeInformation -Encoding UTF8
 $taskMetadata = [ordered]@{
-    Status='GROUPED_REPORT_COMPLETE'; Dataset=$Dataset; Language=$Language; World='chernarusplus'; GroupEntries=$taskTotal; Classes=$taskOutputRows.Count;
+    Status='GROUPED_REPORT_COMPLETE'; Dataset=$Dataset; Language=$Language; World=$taskWorld; MapName=$taskWorldDefinition.Name; GroupEntries=$taskTotal; Classes=$taskOutputRows.Count;
     Categories=$taskCategories.Count; LeafGroups=$taskGroups.Count; CountConservationPassed=$true;
     Classifier=$taskCatalog.Classifier; ClassifierSource=$taskCatalog.ClassifierSource; ClassifierSourceSHA256=$taskCatalog.ClassifierSourceSHA256;
     EditorReferenceChecks=$taskCatalog.EditorReferenceChecks; GroupCatalogSHA256=(Get-FileHash -LiteralPath $CatalogFile).Hash;
@@ -148,18 +151,22 @@ $taskMetadata = [ordered]@{
 $taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $ReportDirectory ('grouping-source'+$taskSuffix+'.json')) -Encoding UTF8
 if ($taskEnglish) {
     $taskEnglishMarkdown = [Collections.Generic.List[string]]::new()
-    $taskTitle = '# ChernarusPlus: CE placement frequency by building group'
-    if ($Dataset -eq 'MAP') { $taskTitle = '# ChernarusPlus: map objects by building group' }
+    $taskTitle = '# '+$taskWorldDefinition.Name+': CE placement frequency by building group'
+    if ($Dataset -eq 'MAP') { $taskTitle = '# '+$taskWorldDefinition.Name+': map objects by building group' }
     $taskEnglishMarkdown.Add($taskTitle)
     $taskEnglishMarkdown.Add('')
     $taskEnglishMarkdown.Add(('**{0} {4} · {1} exact classnames · {2} categories · {3} groups.**' -f $taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskOutputRows.Count,$taskCategories.Count,$taskGroups.Count,$taskCountLabel))
     $taskEnglishMarkdown.Add('')
     if ($Dataset -eq 'CE') {
-        $taskEnglishMarkdown.Add('Use this ranking to prioritise loot-layout work on ChernarusPlus. Each count is the number of registered static Central Economy group placements for an exact classname in `mapgrouppos.xml`.')
+        $taskEnglishMarkdown.Add(('Use this ranking to prioritise loot-layout work on {0}. Each count is the number of registered static Central Economy group placements for an exact classname in `mapgrouppos.xml`.' -f $taskWorldDefinition.Name))
         $taskEnglishMarkdown.Add('')
         $taskEnglishMarkdown.Add('**Scope:** this is a CE placement list, not a census of every building on the terrain. It includes sheds, containers, wrecks, greenhouses and other loot objects. A classname absent from this XML may still exist on the map. Counts do not represent loot-point counts or the number of items spawned.')
         $taskEnglishMarkdown.Add('')
         $taskEnglishMarkdown.Add(('Source: [Bohemia Interactive''s official mapgrouppos.xml]({0}). The game version is not established by this XML alone.' -f $taskSource.SourceUrl))
+        if ($taskSource.ExactDuplicatePlacementEntries -gt 0) {
+            $taskEnglishMarkdown.Add('')
+            $taskEnglishMarkdown.Add(('The source contains **{0} duplicate placement record(s)** with identical name/position/rotation attributes. They are retained in the totals; counts reflect XML entries rather than deduplicated objects.' -f $taskSource.ExactDuplicatePlacementEntries))
+        }
     } else {
         $taskEnglishMarkdown.Add('Counts come from an independent scan of the loaded terrain, verified by two matching grid passes. Building/House is a broad engine family which includes buildings, lamps, gates and stream segments. Unnamed models are counted separately and excluded from this ranking. See the [map scan and CE comparison (Russian)](REPORT.ru.md) for scope and limitations.')
     }
@@ -170,7 +177,7 @@ if ($taskEnglish) {
     if ($Dataset -eq 'MAP') { $taskFlatName = 'buildings.csv' }
     $taskEnglishMarkdown.Add(('Downloads: [grouped CSV](classnames-grouped.en.csv), [group totals](groups.en.csv), [category totals](categories.en.csv), [overall ranking]({0}), [validation metadata](grouping-source.en.json).' -f $taskFlatName))
     $taskEnglishMarkdown.Add('')
-    $taskEnglishMarkdown.Add(('Validation: all {0} classnames appear in exactly one final group; the total remains {1}. The grouping rules pass {2} existing editor reference checks. Model sources and checksums are recorded in the [catalog snapshot](../../inputs/chernarusplus-catalog-groups.json).' -f $taskOutputRows.Count,$taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskCatalog.EditorReferenceChecks))
+    $taskEnglishMarkdown.Add(('Validation: all {0} classnames appear in exactly one final group; the total remains {1}. The grouping rules pass {2} existing editor reference checks. Model sources and checksums are recorded in the [catalog snapshot]({3}).' -f $taskOutputRows.Count,$taskTotal.ToString('N0',[Globalization.CultureInfo]::InvariantCulture),$taskCatalog.EditorReferenceChecks,$taskCatalogLink))
     $taskEnglishMarkdown.Add('')
     $taskEnglishMarkdown.Add('[Russian version](REPORT-GROUPED.ru.md).')
     $taskEnglishMarkdown.Add('')
@@ -207,8 +214,8 @@ if ($taskEnglish) {
     return
 }
 $taskMarkdown = [Collections.Generic.List[string]]::new()
-if ($Dataset -eq 'MAP') { $taskMarkdown.Add('# ChernarusPlus: объекты карты по группам редактора') }
-else { $taskMarkdown.Add('# ChernarusPlus: частотность CE по группам редактора') }
+if ($Dataset -eq 'MAP') { $taskMarkdown.Add(('# {0}: объекты карты по группам редактора' -f $taskWorldDefinition.Name)) }
+else { $taskMarkdown.Add(('# {0}: частотность CE по группам редактора' -f $taskWorldDefinition.Name)) }
 $taskMarkdown.Add('')
 $taskMarkdown.Add(('**{0} {4} · {1} точных classnames · {2} категорий · {3} конечных групп.**' -f $taskTotal,$taskOutputRows.Count,$taskCategories.Count,$taskGroups.Count,$taskCountLabel.ToLowerInvariant()))
 $taskMarkdown.Add('')
@@ -224,7 +231,7 @@ $taskFlatName = 'classnames.csv'
 if ($Dataset -eq 'MAP') { $taskFlatName = 'buildings.csv' }
 $taskMarkdown.Add(('Файлы: [CSV по группам](classnames-grouped.csv), [итоги конечных групп](groups.csv), [итоги категорий](categories.csv), [общий рейтинг]({0}), [проверка группировки](grouping-source.json).' -f $taskFlatName))
 $taskMarkdown.Add('')
-$taskMarkdown.Add(('Проверка: все {0} classnames распределены по одному разу, сумма количества до и после группировки — {1}. Синтаксический адаптер правил проверен на {2} существующих примерах из кода редактора. Источники моделей и их контрольные суммы записаны в `../../inputs/chernarusplus-catalog-groups.json`.' -f $taskOutputRows.Count,$taskTotal,$taskCatalog.EditorReferenceChecks))
+$taskMarkdown.Add(('Проверка: все {0} classnames распределены по одному разу, сумма количества до и после группировки — {1}. Синтаксический адаптер правил проверен на {2} существующих примерах из кода редактора. Источники моделей и их контрольные суммы записаны в `{3}`.' -f $taskOutputRows.Count,$taskTotal,$taskCatalog.EditorReferenceChecks,$taskCatalogLink))
 $taskMarkdown.Add('')
 $taskMarkdown.Add('## Итоги по категориям')
 $taskMarkdown.Add('')

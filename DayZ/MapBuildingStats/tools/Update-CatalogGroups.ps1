@@ -3,13 +3,16 @@ param(
     [string]$ProxyToolDirectory = '',
     [string]$ConfigRoot = 'D:\DayZModding\DZ',
     [string]$InputFile = '',
-    [string]$NativeScanFile = ''
+    [string]$NativeScanFile = '',
+    [ValidateSet('chernarusplus','enoch','sakhal','nasdara')][string]$World='chernarusplus'
 )
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $taskProject = Split-Path -Parent $PSScriptRoot
+$taskWorldDefinition = & (Join-Path $PSScriptRoot 'Get-WorldDefinition.ps1') -World $World
+$World = $taskWorldDefinition.World
 if (!$InputFile) {
-    $InputFile = Join-Path $taskProject 'inputs\chernarusplus-mapgrouppos.xml'
+    $InputFile = Join-Path $taskProject ('inputs\'+$World+'-mapgrouppos.xml')
     if ($NativeScanFile) { $InputFile = Join-Path (Split-Path -Parent $NativeScanFile) 'installed-mapgrouppos.xml' }
 }
 $taskBundled = !$ProxyToolDirectory
@@ -117,6 +120,7 @@ public static class ConfigModels {
 }
 '@
 Add-Type -TypeDefinition ($taskHelpers+"`n"+$taskCode+"`n}")
+[MBSGrouping.IOTL]::Text.Clear()
 $taskLocale = [IO.File]::ReadAllText($taskLocaleFile) | ConvertFrom-Json
 foreach ($taskText in $taskLocale) { [MBSGrouping.IOTL]::Text.Add([string]$taskText[0],[string]$taskText[2]) }
 
@@ -158,7 +162,7 @@ $taskClasses = @($taskCE.SelectNodes('/map/group') | ForEach-Object {$_.GetAttri
 $taskNativeModels = @{}
 if ($NativeScanFile) {
     $taskNativeScan = Get-Content -LiteralPath $NativeScanFile -Raw | ConvertFrom-Json
-    if ($taskNativeScan.Status -ne 'COMPLETE' -or $taskNativeScan.WorldName -ne 'chernarusplus') { throw 'Expected a completed ChernarusPlus native scan.' }
+    if ($taskNativeScan.Status -ne 'COMPLETE' -or $taskNativeScan.WorldName -ne $World) { throw ('Expected a completed native scan of '+$taskWorldDefinition.Name) }
     foreach ($taskBuilding in $taskNativeScan.Buildings) { $taskNativeModels[$taskBuilding.Classname] = $taskBuilding.Model }
     $taskClasses = @(@($taskClasses)+@($taskNativeModels.Keys) | Sort-Object -Unique -CaseSensitive)
 }
@@ -228,7 +232,7 @@ if ($taskBundled) {
     }
 }
 $taskSnapshot = [ordered]@{
-    SchemaVersion=1; World='chernarusplus'; Classifier='Proxy Placement Tool IOTCatalogAsset (same rules executed through syntax adapter)';
+    SchemaVersion=1; World=$World; MapName=$taskWorldDefinition.Name; Classifier='Proxy Placement Tool IOTCatalogAsset (same rules executed through syntax adapter)';
     ClassifierSource=$taskCatalogFile; ClassifierSourceSHA256=(Get-FileHash -LiteralPath $taskCatalogFile).Hash;
     LocalizationSource=$taskLocaleFile; LocalizationSHA256=(Get-FileHash -LiteralPath $taskLocaleFile).Hash;
     EditorReferenceChecks=$taskChecks; CEInputSHA256=(Get-FileHash -LiteralPath $InputFile).Hash;
@@ -237,6 +241,6 @@ $taskSnapshot = [ordered]@{
     Order=$taskOrdering;
     GeneratedAt=(Get-Date -Format o); Classes=$taskRows
 }
-$taskDestination = Join-Path $taskProject 'inputs\chernarusplus-catalog-groups.json'
+$taskDestination = Join-Path $taskProject ('inputs\'+$World+'-catalog-groups.json')
 $taskSnapshot | ConvertTo-Json -Depth 7 | Set-Content -LiteralPath $taskDestination -Encoding UTF8
-[pscustomobject]@{Status='CATALOG_GROUPS_COMPLETE';Classes=$taskRows.Count;LeafGroups=@($taskRows.GroupKey | Sort-Object -Unique).Count;EditorReferenceChecks=$taskChecks;Output=$taskDestination} | ConvertTo-Json
+[pscustomobject]@{Status='CATALOG_GROUPS_COMPLETE';World=$World;Classes=$taskRows.Count;LeafGroups=@($taskRows.GroupKey | Sort-Object -Unique).Count;EditorReferenceChecks=$taskChecks;Output=$taskDestination} | ConvertTo-Json

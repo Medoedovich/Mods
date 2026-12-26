@@ -1,0 +1,21 @@
+{
+  "Status": "GROUPED_REPORT_COMPLETE",
+  "Dataset": "CE",
+  "Language": "English",
+  "World": "enoch",
+  "MapName": "Livonia",
+  "GroupEntries": 5753,
+  "Classes": 240,
+  "Categories": 8,
+  "LeafGroups": 46,
+  "CountConservationPassed": true,
+  "Classifier": "Proxy Placement Tool IOTCatalogAsset (same rules executed through syntax adapter)",
+  "ClassifierSource": "catalog/IOTCatalogAsset.c",
+  "ClassifierSourceSHA256": "3C9A985CCC3257E8DB05B5431C3DFAFCBA0EB9C42056DADD7908A09E3A12C1D5",
+  "EditorReferenceChecks": 43,
+  "GroupCatalogSHA256": "89F75C0F2D59012B2EF74940D60DAF23C42C0F23E02E6A907A5E42F29CC34281",
+  "CEInputSHA256": "FE43DF7ADDF71F8C67EEA9DF63F6195A1A230D1EC1F8FE34A739B9C5DEE302D6",
+  "ModelSource": "CfgVehicles model paths, preferring the native scan when supplied, with locally extracted configs as fallback; model paths establish grouping, not counts",
+  "UnclassifiedClasses": 0,
+  "GeneratedAt": "2026-12-26T14:31:26.4741058+03:00"
+}

@@ -2,15 +2,19 @@
 param(
     [string]$InputFile = '',
     [string]$OutputDirectory = '',
-    [string]$SourceUrl = 'https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.chernarusplus/mapgrouppos.xml',
-    [string]$CatalogFile = ''
+    [string]$SourceUrl = '',
+    [string]$CatalogFile = '',
+    [ValidateSet('chernarusplus','enoch','sakhal','nasdara')][string]$World='chernarusplus'
 )
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $taskProject = Split-Path -Parent $PSScriptRoot
-if (!$CatalogFile) { $CatalogFile = Join-Path $taskProject 'inputs\chernarusplus-catalog-groups.json' }
-if (!$InputFile) { $InputFile = Join-Path $taskProject 'inputs\chernarusplus-mapgrouppos.xml' }
-if (!$OutputDirectory) { $OutputDirectory = Join-Path $taskProject 'reports\ce-chernarusplus' }
+$taskWorldDefinition = & (Join-Path $PSScriptRoot 'Get-WorldDefinition.ps1') -World $World
+$World = $taskWorldDefinition.World
+if (!$SourceUrl) { $SourceUrl = 'https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.'+$World+'/mapgrouppos.xml' }
+if (!$CatalogFile) { $CatalogFile = Join-Path $taskProject ('inputs\'+$World+'-catalog-groups.json') }
+if (!$InputFile) { $InputFile = Join-Path $taskProject ('inputs\'+$World+'-mapgrouppos.xml') }
+if (!$OutputDirectory) { $OutputDirectory = Join-Path $taskProject ('reports\ce-'+$World) }
 $InputFile = (Resolve-Path -LiteralPath $InputFile).Path
 $OutputDirectory = [IO.Path]::GetFullPath($OutputDirectory)
 $taskSettings = [Xml.XmlReaderSettings]::new()
@@ -49,7 +53,7 @@ $taskRows = @($taskCounts.GetEnumerator() | Sort-Object @{Expression='Value';Des
 if ($taskRunning -ne $taskGroups.Count) { throw 'Count conservation check failed.' }
 $taskHash = (Get-FileHash -LiteralPath $InputFile -Algorithm SHA256).Hash
 $taskMetadata = [ordered]@{
-    SchemaVersion=1; Status='CE_XML_COUNT_COMPLETE'; World='chernarusplus';
+    SchemaVersion=1; Status='CE_XML_COUNT_COMPLETE'; World=$World; MapName=$taskWorldDefinition.Name;
     Scope='Registered static Central Economy group entries in the supplied mapgrouppos.xml; not a census of all terrain buildings';
     SourceUrl=$SourceUrl; InputFile=$InputFile; SourceSHA256=$taskHash;
     SourceBytes=(Get-Item -LiteralPath $InputFile).Length;
@@ -69,7 +73,7 @@ if (Test-Path -LiteralPath $CatalogFile) {
     $taskMetadata | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $OutputDirectory 'source.json') -Encoding UTF8
 }
 $taskMarkdown = [Collections.Generic.List[string]]::new()
-$taskMarkdown.Add('# ChernarusPlus: частотность зарегистрированных групп CE')
+$taskMarkdown.Add(('# {0}: частотность зарегистрированных групп CE' -f $taskWorldDefinition.Name))
 $taskMarkdown.Add('')
 $taskMarkdown.Add(('**{0} записей, {1} точных classnames.** Источник: [официальный mapgrouppos.xml]({2}).' -f $taskGroups.Count,$taskCounts.Count,$SourceUrl))
 $taskMarkdown.Add('')

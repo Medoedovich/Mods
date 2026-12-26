@@ -7,7 +7,7 @@ Game mods and development projects by [Medoedovich](https://github.com/Medoedovi
 | Arma Reforger | [Conflict Analyzer](Arma%20Reforger/Conflict-Analyzer/) | Workbench helper for analyzing Conflict worlds. |
 | DayZ | [Test Range](DayZ/TestRange/) | A minimal terrain and offline mission for mod development. |
 | DayZ | [Proxy Placement Tool](DayZ/ProxyPlacementTool/) | Offline DayZDiag editor for placing items relative to buildings and wrecks and exporting CE dispatch XML. |
-| DayZ | [Map Building Stats](DayZ/MapBuildingStats/) | ChernarusPlus object census, grouped loot-layout priorities and Central Economy consistency reports. |
+| DayZ | [Map Building Stats](DayZ/MapBuildingStats/) | Grouped CE rankings for ChernarusPlus, Livonia, Sakhal and Nasdara, plus a ChernarusPlus native object census. |
 
 Projects are grouped by game. Source, build instructions, ready-to-run files and licensing are documented inside each project.
 

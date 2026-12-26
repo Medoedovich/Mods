@@ -20,34 +20,42 @@ function Save-Json([string]$Path,[object]$Data) {
     $taskJson = ($Data | ConvertTo-Json -Depth 10).Replace("`r`n","`n")+"`n"
     [IO.File]::WriteAllText($Path,$taskJson,[Text.UTF8Encoding]::new($false))
 }
-$taskCatalogPath = Join-Path $Destination 'inputs\chernarusplus-catalog-groups.json'
-$taskCatalog = Get-Content -LiteralPath $taskCatalogPath -Raw | ConvertFrom-Json
-$taskCatalog.ClassifierSource = 'catalog/IOTCatalogAsset.c'
-$taskCatalog.LocalizationSource = 'catalog/strings.json'
-$taskCatalog.ClassifierSourceSHA256 = (Get-FileHash -LiteralPath (Join-Path $Destination 'catalog\IOTCatalogAsset.c')).Hash
-$taskCatalog.LocalizationSHA256 = (Get-FileHash -LiteralPath (Join-Path $Destination 'catalog\strings.json')).Hash
-foreach ($taskConfig in $taskCatalog.ConfigSources) {
-    $taskConfig.Path = 'DZ/'+($taskConfig.Path -replace '^.*[\\/]DZ[\\/]','').Replace('\','/')
-}
-foreach ($taskClass in $taskCatalog.Classes) {
-    if ($taskClass.ModelSource -match '^[A-Za-z]:[\\/]') {
-        $taskClass.ModelSource = 'DZ/'+($taskClass.ModelSource -replace '^.*[\\/]DZ[\\/]','').Replace('\','/')
+$taskCatalogs = @{}
+$taskClassifierHash = (Get-FileHash -LiteralPath (Join-Path $Destination 'catalog\IOTCatalogAsset.c')).Hash
+$taskLocaleHash = (Get-FileHash -LiteralPath (Join-Path $Destination 'catalog\strings.json')).Hash
+foreach ($taskCatalogFile in (Get-ChildItem -LiteralPath (Join-Path $Destination 'inputs') -Filter '*-catalog-groups.json' -File)) {
+    $taskCatalogPath = $taskCatalogFile.FullName
+    $taskCatalog = Get-Content -LiteralPath $taskCatalogPath -Raw | ConvertFrom-Json
+    $taskCatalog.ClassifierSource = 'catalog/IOTCatalogAsset.c'
+    $taskCatalog.LocalizationSource = 'catalog/strings.json'
+    $taskCatalog.ClassifierSourceSHA256 = $taskClassifierHash
+    $taskCatalog.LocalizationSHA256 = $taskLocaleHash
+    foreach ($taskConfig in $taskCatalog.ConfigSources) {
+        $taskConfig.Path = 'DZ/'+($taskConfig.Path -replace '^.*[\\/]DZ[\\/]','').Replace('\','/')
     }
+    foreach ($taskClass in $taskCatalog.Classes) {
+        if ($taskClass.ModelSource -match '^[A-Za-z]:[\\/]') {
+            $taskClass.ModelSource = 'DZ/'+($taskClass.ModelSource -replace '^.*[\\/]DZ[\\/]','').Replace('\','/')
+        }
+    }
+    Save-Json $taskCatalogPath $taskCatalog
+    $taskCatalogs.Add($taskCatalog.World,(Get-FileHash -LiteralPath $taskCatalogPath).Hash)
 }
-Save-Json $taskCatalogPath $taskCatalog
-$taskCatalogHash = (Get-FileHash -LiteralPath $taskCatalogPath).Hash
-$taskCEPath = Join-Path $Destination 'reports\ce-chernarusplus\source.json'
-$taskCE = Get-Content -LiteralPath $taskCEPath -Raw | ConvertFrom-Json
-$taskCE.InputFile = 'inputs/chernarusplus-mapgrouppos.xml'
-Save-Json $taskCEPath $taskCE
-foreach ($taskDataset in 'ce-chernarusplus','map-chernarusplus') {
-    $taskDatasetPath = Join-Path $Destination ('reports\'+$taskDataset)
+foreach ($taskDatasetDirectory in (Get-ChildItem -LiteralPath (Join-Path $Destination 'reports') -Directory)) {
+    $taskDatasetPath = $taskDatasetDirectory.FullName
+    $taskCEPath = Join-Path $taskDatasetPath 'source.json'
+    if (Test-Path -LiteralPath $taskCEPath) {
+        $taskCE = Get-Content -LiteralPath $taskCEPath -Raw | ConvertFrom-Json
+        $taskCE.InputFile = 'inputs/'+$taskCE.World+'-mapgrouppos.xml'
+        Save-Json $taskCEPath $taskCE
+    }
     foreach ($taskGroupingFile in @(Get-ChildItem -LiteralPath $taskDatasetPath -Filter 'grouping-source*.json' -File -ErrorAction SilentlyContinue)) {
         $taskGroupingPath = $taskGroupingFile.FullName
         $taskGrouping = Get-Content -LiteralPath $taskGroupingPath -Raw | ConvertFrom-Json
         $taskGrouping.ClassifierSource = 'catalog/IOTCatalogAsset.c'
-        $taskGrouping.ClassifierSourceSHA256 = $taskCatalog.ClassifierSourceSHA256
-        $taskGrouping.GroupCatalogSHA256 = $taskCatalogHash
+        if (!$taskCatalogs.ContainsKey($taskGrouping.World)) {throw ('Missing grouping catalog for '+$taskGrouping.World)}
+        $taskGrouping.ClassifierSourceSHA256 = $taskClassifierHash
+        $taskGrouping.GroupCatalogSHA256 = $taskCatalogs[$taskGrouping.World]
         Save-Json $taskGroupingPath $taskGrouping
     }
 }

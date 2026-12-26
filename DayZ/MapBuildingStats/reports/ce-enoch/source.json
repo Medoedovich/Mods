@@ -1,0 +1,28 @@
+{
+  "SchemaVersion": 1,
+  "Status": "CE_XML_COUNT_COMPLETE",
+  "World": "enoch",
+  "MapName": "Livonia",
+  "Scope": "Registered static Central Economy group entries in the supplied mapgrouppos.xml; not a census of all terrain buildings",
+  "SourceUrl": "https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.enoch/mapgrouppos.xml",
+  "InputFile": "inputs/enoch-mapgrouppos.xml",
+  "SourceSHA256": "FE43DF7ADDF71F8C67EEA9DF63F6195A1A230D1EC1F8FE34A739B9C5DEE302D6",
+  "SourceBytes": 767038,
+  "GroupEntries": 5753,
+  "ExactClassnames": 240,
+  "ExactDuplicatePlacementEntries": 0,
+  "DuplicatesRemoved": false,
+  "GameVersion": "Not established from this XML",
+  "NativeScanPerformed": false,
+  "CountConservationPassed": true,
+  "GeneratedAt": "2026-12-26T14:31:25.719782+03:00",
+  "Grouping": {
+    "Report": "REPORT-GROUPED.ru.md",
+    "CSV": "classnames-grouped.csv",
+    "EnglishReport": "REPORT-GROUPED.en.md",
+    "EnglishCSV": "classnames-grouped.en.csv",
+    "LeafGroups": 46,
+    "Categories": 8,
+    "CountConservationPassed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "Status": "GROUPED_REPORT_COMPLETE",
+  "Dataset": "CE",
+  "Language": "Russian",
+  "World": "sakhal",
+  "MapName": "Sakhal",
+  "GroupEntries": 8332,
+  "Classes": 304,
+  "Categories": 6,
+  "LeafGroups": 53,
+  "CountConservationPassed": true,
+  "Classifier": "Proxy Placement Tool IOTCatalogAsset (same rules executed through syntax adapter)",
+  "ClassifierSource": "catalog/IOTCatalogAsset.c",
+  "ClassifierSourceSHA256": "3C9A985CCC3257E8DB05B5431C3DFAFCBA0EB9C42056DADD7908A09E3A12C1D5",
+  "EditorReferenceChecks": 43,
+  "GroupCatalogSHA256": "0757A4C272D9D258565652FC9F7F260916B77EA4F6E3B1DFD75CFFE187ACA233",
+  "CEInputSHA256": "803F609567FEB26CED99DC4C24338D022A2405C88F280071D9F66643B2EEFD20",
+  "ModelSource": "CfgVehicles model paths, preferring the native scan when supplied, with locally extracted configs as fallback; model paths establish grouping, not counts",
+  "UnclassifiedClasses": 0,
+  "GeneratedAt": "2026-12-26T14:31:27.1936279+03:00"
+}
