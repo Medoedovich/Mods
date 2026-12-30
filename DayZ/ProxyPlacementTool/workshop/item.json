@@ -153,5 +153,15 @@
     },
     "RetainedDistVersion": "1.0.0",
     "Record": "publication-1.0.0.json"
+  },
+  "githubPublication": {
+    "date": "2026-12-30",
+    "repository": "Medoedovich/Mods",
+    "branch": "main",
+    "releaseCommit": "a4220f34e1b5a0ff586d37091c76d299facc699f",
+    "verifiedBlobs": 177,
+    "verifiedPackageFiles": 17,
+    "verification": "Successful non-force push followed by a fresh fetch; remote project tree and all release blobs match; all 17 package blobs match the Workshop-verified files",
+    "record": "../docs/github-1.1.0-publication.json"
   }
 }

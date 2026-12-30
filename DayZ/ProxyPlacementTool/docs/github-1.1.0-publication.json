@@ -1,0 +1,727 @@
+{
+  "status": "GITHUB_1_1_0_RELEASE_CONTENT_VERIFIED",
+  "date": "2026-12-30",
+  "repository": "Medoedovich/Mods",
+  "branch": "main",
+  "releaseCommit": "a4220f34e1b5a0ff586d37091c76d299facc699f",
+  "verifiedRemoteHead": "a4220f34e1b5a0ff586d37091c76d299facc699f",
+  "projectTree": "2c4d0fefca22495718ca2cbab2309d24d21df607",
+  "verifiedBlobs": 177,
+  "verifiedPackageFiles": 17,
+  "verificationScope": "Release content commit before the publication-metadata follow-up commit",
+  "verification": "Successful non-force push followed by a fresh fetch; remote project tree and all release blobs match; all 17 package blobs match the Workshop-verified files",
+  "sourceSnapshotFilesVerified": 24,
+  "githubReleaseCreated": false,
+  "discordAnnouncementSent": false,
+  "discordDraftPrepared": true,
+  "blobs": [
+    {
+      "sha": "2c2739b060dc823e5a6ba639a4947cd0fe63a184",
+      "path": "DayZ/ProxyPlacementTool/.gitattributes"
+    },
+    {
+      "sha": "ff5711581cd94e0a11274c260c03a590f1907084",
+      "path": "DayZ/ProxyPlacementTool/.gitignore"
+    },
+    {
+      "sha": "f5848d3c3e68bc126f0f9833dc21401da1dce53d",
+      "path": "DayZ/ProxyPlacementTool/CHANGELOG.md"
+    },
+    {
+      "sha": "8d87472a099182bde1c6971754b0e91d8a19ff83",
+      "path": "DayZ/ProxyPlacementTool/FEATURES.md"
+    },
+    {
+      "sha": "49d3973cfd89e31b037cb32313edb91dbbd22b46",
+      "path": "DayZ/ProxyPlacementTool/PUBLICATION.md"
+    },
+    {
+      "sha": "afb10f023c54f35313ddca1686a9dbc4b557fec0",
+      "path": "DayZ/ProxyPlacementTool/README-RU.md"
+    },
+    {
+      "sha": "07d1d626357b4340930fdc5d03372c26dbf3d5f2",
+      "path": "DayZ/ProxyPlacementTool/README.md"
+    },
+    {
+      "sha": "917826138b74ed97f215bd28cd70e3e90472b16d",
+      "path": "DayZ/ProxyPlacementTool/TODO.md"
+    },
+    {
+      "sha": "3af42ca72b70700ffa4cbcd974cad99b4fd5fa64",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/CHANGELOG.md"
+    },
+    {
+      "sha": "327267b69991869edfd3d51eab472862be564cdc",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/cfglimitsdefinition.xml"
+    },
+    {
+      "sha": "a3f9cf9639313127bb5d4a0123d9589696b06c2a",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/cfglimitsdefinitionuser.xml"
+    },
+    {
+      "sha": "99d25dd79d23d166a12e5c2a1887593f0eb70bf2",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/db/economy.xml"
+    },
+    {
+      "sha": "31d0891948da12eda61957ef63645bd86b6b445a",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/db/events.xml"
+    },
+    {
+      "sha": "c32148c1426131e0bc963a1a4ee5f16857ec94b2",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/db/globals.xml"
+    },
+    {
+      "sha": "55206a5619b575598562d8d43ce7228417b100be",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/db/types.xml"
+    },
+    {
+      "sha": "00570423dc08bb432bae7d16e2ae76f90046abb7",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/init.c"
+    },
+    {
+      "sha": "2760a7b793dacecbfdb8f19246d1d1a4746d41f9",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/mapgrouppos.xml"
+    },
+    {
+      "sha": "c4d0a805edf43a0dc4043a555116ecdd265cb120",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Missions/editor.dayztestrange/mapgroupproto.xml"
+    },
+    {
+      "sha": "edc76380b6f3e85c65115134f361fda9059b4517",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/README.en.md"
+    },
+    {
+      "sha": "2f350f2e31c256cb07f2d7c4381d50fc092b990b",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/README.ru.md"
+    },
+    {
+      "sha": "95da5b79fc8bf4e63618264dc7f7d6340929b45b",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Start-Editor.cmd"
+    },
+    {
+      "sha": "52c312c7fb5f9d831c2a94613e21b6d07555a022",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/Start-Editor.ps1"
+    },
+    {
+      "sha": "44a94e5d9fc276047575ace7ede833f62dafb4a2",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/addons/iot_proxy_tool.pbo"
+    },
+    {
+      "sha": "11b39d693135c14e1f8b3536a4d9368149a08b96",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/mod.cpp"
+    },
+    {
+      "sha": "cf2bfc9fa694f1a48720c25041f7c039edc40982",
+      "path": "DayZ/ProxyPlacementTool/dist/@ProxyPlacementTool/release-manifest.json"
+    },
+    {
+      "sha": "5445f7bfd89bd799297d833a9281884cd1e903ba",
+      "path": "DayZ/ProxyPlacementTool/docs/ANCHOR-DRAG.md"
+    },
+    {
+      "sha": "c147b189e0fce951e8618594e579b90b28278694",
+      "path": "DayZ/ProxyPlacementTool/docs/ANCHOR-LOOT.md"
+    },
+    {
+      "sha": "d45ab0a9eaedc7bef6b83422045f9ee8f97237b5",
+      "path": "DayZ/ProxyPlacementTool/docs/BUILD.md"
+    },
+    {
+      "sha": "19e7fbefe83daf438d0f54a403e6187f3fbe3b02",
+      "path": "DayZ/ProxyPlacementTool/docs/CAMERA-CONTROLS.md"
+    },
+    {
+      "sha": "a33a54b3eb456ee759cb896831b9c09c87ffbc83",
+      "path": "DayZ/ProxyPlacementTool/docs/COMPACT-PROPERTIES.md"
+    },
+    {
+      "sha": "95c845788d6135893f464c3c32942e84ada6f625",
+      "path": "DayZ/ProxyPlacementTool/docs/EDITOR-THEME.md"
+    },
+    {
+      "sha": "0f58e26219baca412c9739f88d19f5c9360c0027",
+      "path": "DayZ/ProxyPlacementTool/docs/ERROR-NOTIFICATIONS.md"
+    },
+    {
+      "sha": "5a52927bef8ee180a2f53ba5b825ae7fadc5bfc5",
+      "path": "DayZ/ProxyPlacementTool/docs/ICON-TOOLBAR.md"
+    },
+    {
+      "sha": "c13d0685a5d88f204f52978895961dbc129bba61",
+      "path": "DayZ/ProxyPlacementTool/docs/ITEM-CATALOG.md"
+    },
+    {
+      "sha": "8032aa995a4e64dcb6aaea70a7ffaba3d99ffba5",
+      "path": "DayZ/ProxyPlacementTool/docs/ITEM-DRAG.md"
+    },
+    {
+      "sha": "67ae0e29937e7d9027fd3c447822c33efccd8a96",
+      "path": "DayZ/ProxyPlacementTool/docs/ITEM-HOVER.md"
+    },
+    {
+      "sha": "2f87a20e942bc30b973c54acc3d64723929f4f5a",
+      "path": "DayZ/ProxyPlacementTool/docs/ITEM-MAPS.md"
+    },
+    {
+      "sha": "ad0e4a79b3c1853d348c1b6b141146256fb90b52",
+      "path": "DayZ/ProxyPlacementTool/docs/ITEM-OPERATIONS.md"
+    },
+    {
+      "sha": "1ebfa104ac49b0189d202818f1abecd5a1d1e38c",
+      "path": "DayZ/ProxyPlacementTool/docs/ITEM-PREVIEW.md"
+    },
+    {
+      "sha": "d96a2a0244e4c1dc6b4700d5986a4f69c6b8d48a",
+      "path": "DayZ/ProxyPlacementTool/docs/LOOT-SOURCES.md"
+    },
+    {
+      "sha": "d0c7b7ffe1ce2d4d259e71969a2d7b429ca88533",
+      "path": "DayZ/ProxyPlacementTool/docs/LOOT-VOLUMES.md"
+    },
+    {
+      "sha": "22454644777e0b8f0e549ec281e87692079fa650",
+      "path": "DayZ/ProxyPlacementTool/docs/MAP-CATALOG.md"
+    },
+    {
+      "sha": "68391151f1ea644427620857a2cd20d34cea6742",
+      "path": "DayZ/ProxyPlacementTool/docs/MODE-SWITCH-VALIDATION.json"
+    },
+    {
+      "sha": "d10e21b8dac7c154383b5d39b0e7444dff6e636e",
+      "path": "DayZ/ProxyPlacementTool/docs/NOTIFICATIONS.md"
+    },
+    {
+      "sha": "f870eabf0512b94459644a08ff1dd02ffd86c464",
+      "path": "DayZ/ProxyPlacementTool/docs/PROJECTS.md"
+    },
+    {
+      "sha": "06ad322249494b42fd4d95fc0f27d9e95e557842",
+      "path": "DayZ/ProxyPlacementTool/docs/SCENE-MOVEMENT.md"
+    },
+    {
+      "sha": "e01f1ec083c9b03849a250177018918e32934e6d",
+      "path": "DayZ/ProxyPlacementTool/docs/SCENE-OBJECTS.md"
+    },
+    {
+      "sha": "53a6aa9a7b507d091cd348cfc8e429ef2c2c2f54",
+      "path": "DayZ/ProxyPlacementTool/docs/TOOLBAR.md"
+    },
+    {
+      "sha": "8b634dfa50b9fa1fcf987ae4562069dc2f5837c7",
+      "path": "DayZ/ProxyPlacementTool/docs/UNDO-REDO.md"
+    },
+    {
+      "sha": "d791f544772081e7aaae8aebf7c3860f05c57e8f",
+      "path": "DayZ/ProxyPlacementTool/docs/UNSAVED-PROJECTS.md"
+    },
+    {
+      "sha": "520d7e6ac2dfd2f377ba3fe8cc745814a38decc0",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION-0.1.0.md"
+    },
+    {
+      "sha": "4f2f98f4140854cf5f22b0f973772fe0d98185eb",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION-0.2.0.md"
+    },
+    {
+      "sha": "7458facd10a0fc834f6b2c2e7ade86465996517b",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION-0.3.0.md"
+    },
+    {
+      "sha": "83ecdee54506618c4d801af6491f350bb3c387b4",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION-0.4.0.md"
+    },
+    {
+      "sha": "483dc921f7297ee087addeee456194daad0eadfa",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION-1.0.0.md"
+    },
+    {
+      "sha": "999d9fa58a848bc1ba770aa10c97b4e2694d07db",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION-1.1.0.md"
+    },
+    {
+      "sha": "efdbd1fc1a12d283170d5ec5d7655de3e6a147b7",
+      "path": "DayZ/ProxyPlacementTool/docs/VALIDATION.md"
+    },
+    {
+      "sha": "dc076dcd07c1b896e09cdd064295802ff7a90b80",
+      "path": "DayZ/ProxyPlacementTool/docs/WORLD-VIEWPORT.md"
+    },
+    {
+      "sha": "c0b88f01701abcebf48b0a36c16740751fd23db6",
+      "path": "DayZ/ProxyPlacementTool/docs/anchor-loot-validation.json"
+    },
+    {
+      "sha": "770c46b391b529d7dd7e02c6df53c0379ce4d6a1",
+      "path": "DayZ/ProxyPlacementTool/docs/building-families-validation.json"
+    },
+    {
+      "sha": "4dd1a6e8646e12c8aaacfefa6b03026e35372ca0",
+      "path": "DayZ/ProxyPlacementTool/docs/catalog-subdivision-audit.json"
+    },
+    {
+      "sha": "968bf090faef0d9a5ce640e7bd0ecd1a5332601f",
+      "path": "DayZ/ProxyPlacementTool/docs/ce-interaction-validation.json"
+    },
+    {
+      "sha": "9e5718e522d40576a93a952dd7bd2aa1dd9d4973",
+      "path": "DayZ/ProxyPlacementTool/docs/ctrl-s-author-validation.json"
+    },
+    {
+      "sha": "d080d61fb8a4ce3049be8813befaa7c927744e50",
+      "path": "DayZ/ProxyPlacementTool/docs/ctrl-s-unchanged-save-path.json"
+    },
+    {
+      "sha": "3cf536fd8541f4b9a4ddeb0ff34ae6176b4f4e67",
+      "path": "DayZ/ProxyPlacementTool/docs/editor-regression-validation-english.json"
+    },
+    {
+      "sha": "144b241591810f3874227d699c527f7c30303ddf",
+      "path": "DayZ/ProxyPlacementTool/docs/editor-regression-validation.json"
+    },
+    {
+      "sha": "f48fc7c14b6b6a12d2485e9d967d3c56d37ec91c",
+      "path": "DayZ/ProxyPlacementTool/docs/editor-theme-validation.json"
+    },
+    {
+      "sha": "7b644227e727857ee68a5634f60948de583b8fda",
+      "path": "DayZ/ProxyPlacementTool/docs/installed-loot-read-validation.json"
+    },
+    {
+      "sha": "c68bdd270a967f363dcd9d100945c48f87c203ef",
+      "path": "DayZ/ProxyPlacementTool/docs/loot-volume-sources.json"
+    },
+    {
+      "sha": "29d80eb7a57a4cca4e933bd5fce6dc022dbb10d5",
+      "path": "DayZ/ProxyPlacementTool/docs/map-catalog-sources.json"
+    },
+    {
+      "sha": "b0cd4220ee3b186fe043c644116c995d2de7524b",
+      "path": "DayZ/ProxyPlacementTool/docs/project-double-click-validation.json"
+    },
+    {
+      "sha": "36882d8e423eb1da74f0f6f691c79dcc6f4505cb",
+      "path": "DayZ/ProxyPlacementTool/docs/project-selection-validation.json"
+    },
+    {
+      "sha": "fc346b6345f8286b0d13130bdffde77083d6b1ff",
+      "path": "DayZ/ProxyPlacementTool/docs/quack-startup-validation.json"
+    },
+    {
+      "sha": "700c4d690d11061f9dc0e7bd097061d5653314fa",
+      "path": "DayZ/ProxyPlacementTool/docs/release-1.0.0-english.json"
+    },
+    {
+      "sha": "035849d78a82559f6a5609d9acc1c33abf88ba6f",
+      "path": "DayZ/ProxyPlacementTool/docs/release-1.0.0-preparation.json"
+    },
+    {
+      "sha": "53ee57e58f94927c5e6d988b1d4e03634a6d59b8",
+      "path": "DayZ/ProxyPlacementTool/docs/release-1.0.0-russian.json"
+    },
+    {
+      "sha": "b29dca3c192a694669f8f28c23aa709db351b122",
+      "path": "DayZ/ProxyPlacementTool/docs/release-1.1.0-english.json"
+    },
+    {
+      "sha": "d9357b11079abf99ee3f91239e88eeedce1c4cd0",
+      "path": "DayZ/ProxyPlacementTool/docs/release-1.1.0-preparation.json"
+    },
+    {
+      "sha": "5de9f7f7d6256c0b049744d3af096d16256c613d",
+      "path": "DayZ/ProxyPlacementTool/docs/release-1.1.0-russian.json"
+    },
+    {
+      "sha": "601ce95e8079cd1ab9723b4884a7afbdb1d46f23",
+      "path": "DayZ/ProxyPlacementTool/docs/runtime-loot-source-validation.json"
+    },
+    {
+      "sha": "bd900358c041d30ecb4d7ce44474abe59fb3d877",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/01-editor-overview.png"
+    },
+    {
+      "sha": "bef30bba5dfd9dfc25e89fc8b6b86937f3415cfa",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/02-angled-placement.png"
+    },
+    {
+      "sha": "b3012425eb810507b7b6d67089b86ab971b6d367",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/03-character-check.png"
+    },
+    {
+      "sha": "cdb94245751b28c6336b755a027a24038bddb471",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/README.md"
+    },
+    {
+      "sha": "70ec7304c9fd3b41b42e08ee7caad27348713aeb",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/workshop/01-editor-overview.jpg"
+    },
+    {
+      "sha": "e8a17b48352de14a1ad1f153a31d26c932455e62",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/workshop/02-angled-placement.jpg"
+    },
+    {
+      "sha": "80f3a4222b03cfb43a9b69cfc33968cd2e37eba3",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.3.0-alpha/workshop/03-character-check.jpg"
+    },
+    {
+      "sha": "258bfdb6fa347a072db87be0712e8b590c1ad2be",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.4.0-alpha/01-editor-overview.png"
+    },
+    {
+      "sha": "267aa67e73d832980cc53e50f47b99051f107df5",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.4.0-alpha/02-angled-placement.png"
+    },
+    {
+      "sha": "38faa00991ac359ae1af27060a441eadf27b63c6",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.4.0-alpha/README.md"
+    },
+    {
+      "sha": "7ba6ffa396ed9eee6e21667afa0a749e1ee72f01",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.4.0-alpha/workshop/01-editor-overview.jpg"
+    },
+    {
+      "sha": "e80807218e913133305e63f91d2428787ddf4be5",
+      "path": "DayZ/ProxyPlacementTool/docs/screenshots/0.4.0-alpha/workshop/02-angled-placement.jpg"
+    },
+    {
+      "sha": "063588c49a912a777056cdf0a376cca0492d8888",
+      "path": "DayZ/ProxyPlacementTool/docs/specific-subgroups-validation.json"
+    },
+    {
+      "sha": "fdd68a47355a963210078e17d8245613c32a50ff",
+      "path": "DayZ/ProxyPlacementTool/docs/workshop-1.0.0-delivery-validation.json"
+    },
+    {
+      "sha": "a1ab68dd1a3b97b1dfe17864306f2d9a0b92a61f",
+      "path": "DayZ/ProxyPlacementTool/docs/workshop-1.0.0-publication.json"
+    },
+    {
+      "sha": "51f57c412db46146f6caa75ee9533f10b9f5f7d4",
+      "path": "DayZ/ProxyPlacementTool/docs/workshop-1.1.0-delivery-validation.json"
+    },
+    {
+      "sha": "4c03964c71bc172dee6b215fb9611dc153d0e16d",
+      "path": "DayZ/ProxyPlacementTool/docs/workshop-1.1.0-upload-confirmation.json"
+    },
+    {
+      "sha": "daf944771010673d89728cde8667cadf37e249fb",
+      "path": "DayZ/ProxyPlacementTool/docs/workshop-1.1.0-upload-diagnosis.json"
+    },
+    {
+      "sha": "9c33f30959d672350d3a25c0a07054fd743b9d43",
+      "path": "DayZ/ProxyPlacementTool/examples/Land_Village_Pub/pub-demo/README-RU.md"
+    },
+    {
+      "sha": "96ad32bd1becea7e7c5a0007f0dd977bb81bd501",
+      "path": "DayZ/ProxyPlacementTool/examples/Land_Village_Pub/pub-demo/README.md"
+    },
+    {
+      "sha": "4ccfa8d69904f1b96566293a81cd783e36e4cb6e",
+      "path": "DayZ/ProxyPlacementTool/examples/Land_Village_Pub/pub-demo/dispatch.xml"
+    },
+    {
+      "sha": "d9750e8ff2adb628f6d61599a34ca78e6d826b2c",
+      "path": "DayZ/ProxyPlacementTool/examples/README-RU.md"
+    },
+    {
+      "sha": "2368a6787d314753225a5cfa5d1a99cfdbf8563c",
+      "path": "DayZ/ProxyPlacementTool/examples/README.md"
+    },
+    {
+      "sha": "3af42ca72b70700ffa4cbcd974cad99b4fd5fa64",
+      "path": "DayZ/ProxyPlacementTool/package/CHANGELOG.md"
+    },
+    {
+      "sha": "327267b69991869edfd3d51eab472862be564cdc",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/cfglimitsdefinition.xml"
+    },
+    {
+      "sha": "a3f9cf9639313127bb5d4a0123d9589696b06c2a",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/cfglimitsdefinitionuser.xml"
+    },
+    {
+      "sha": "99d25dd79d23d166a12e5c2a1887593f0eb70bf2",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/db/economy.xml"
+    },
+    {
+      "sha": "31d0891948da12eda61957ef63645bd86b6b445a",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/db/events.xml"
+    },
+    {
+      "sha": "c32148c1426131e0bc963a1a4ee5f16857ec94b2",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/db/globals.xml"
+    },
+    {
+      "sha": "55206a5619b575598562d8d43ce7228417b100be",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/db/types.xml"
+    },
+    {
+      "sha": "00570423dc08bb432bae7d16e2ae76f90046abb7",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/init.c"
+    },
+    {
+      "sha": "2760a7b793dacecbfdb8f19246d1d1a4746d41f9",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/mapgrouppos.xml"
+    },
+    {
+      "sha": "c4d0a805edf43a0dc4043a555116ecdd265cb120",
+      "path": "DayZ/ProxyPlacementTool/package/Missions/editor.dayztestrange/mapgroupproto.xml"
+    },
+    {
+      "sha": "edc76380b6f3e85c65115134f361fda9059b4517",
+      "path": "DayZ/ProxyPlacementTool/package/README.en.md"
+    },
+    {
+      "sha": "2f350f2e31c256cb07f2d7c4381d50fc092b990b",
+      "path": "DayZ/ProxyPlacementTool/package/README.ru.md"
+    },
+    {
+      "sha": "95da5b79fc8bf4e63618264dc7f7d6340929b45b",
+      "path": "DayZ/ProxyPlacementTool/package/Start-Editor.cmd"
+    },
+    {
+      "sha": "52c312c7fb5f9d831c2a94613e21b6d07555a022",
+      "path": "DayZ/ProxyPlacementTool/package/Start-Editor.ps1"
+    },
+    {
+      "sha": "11b39d693135c14e1f8b3536a4d9368149a08b96",
+      "path": "DayZ/ProxyPlacementTool/package/mod.cpp"
+    },
+    {
+      "sha": "0d155e7782581d73dcdeafda23981d7bee5250eb",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/config.cpp"
+    },
+    {
+      "sha": "e3c0230aeb450eb006972b950a3e6775730170e1",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/data/loot_volumes.txt"
+    },
+    {
+      "sha": "19ad043d009c2396a2ea252381e43540721581b5",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/anchor_replace.layout"
+    },
+    {
+      "sha": "4c97e0bf8207bfd8431df5c2256448004b61d01b",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/camera_speed.layout"
+    },
+    {
+      "sha": "d120a961ebe237caee9453a038038f976ba2dd8d",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/catalog_drag.layout"
+    },
+    {
+      "sha": "54eff5ad651571d1e922c31f9160011819b44048",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/editor.styles"
+    },
+    {
+      "sha": "5cde15ee61d1734d151db74f28544f56416c02aa",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/editor_backdrop.edds"
+    },
+    {
+      "sha": "83829dde12a3b8a85ab705c9c1cf7c8b1d82106e",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/editor_matte.layout"
+    },
+    {
+      "sha": "7072ef59d195635a4596b0a985fa2ac4db4d20ea",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/editor_toolbar.layout"
+    },
+    {
+      "sha": "30e8b5c6068ccc5909f9fb544340cda851923a8b",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/editor_viewport.layout"
+    },
+    {
+      "sha": "c872e3b9d2904486a40a53a2e4cbbf9148abd4c7",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/error_notification.layout"
+    },
+    {
+      "sha": "6fc941e7c9e5e5746c32b50311b2e81158cc712c",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/item_catalog_row.layout"
+    },
+    {
+      "sha": "6ec16d7093304e15412c64e45705e053d7d70c9d",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/item_hover_preview.layout"
+    },
+    {
+      "sha": "6d1922bb47cf4d5baae8dc69bdcd54521e87ed1e",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/player_mode.layout"
+    },
+    {
+      "sha": "d9c9090fb56285b4c28600b6fc47dd6363ce6e52",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/project_dialog.layout"
+    },
+    {
+      "sha": "a0fd12948a0d26180ee7820fa2003c3af7e3af5a",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/proxy_tool.layout"
+    },
+    {
+      "sha": "a85742b6983f1d8497f5f293f85e95dcc7983307",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/quack.layout"
+    },
+    {
+      "sha": "bff220eb96628cb71a0658d3b0df30ce3cd74f1e",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/scene_browser.layout"
+    },
+    {
+      "sha": "5df1c305478193db1cccdd1b81c258e14a507e8e",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/scene_items.layout"
+    },
+    {
+      "sha": "bcb4c7a07984d3488848ec967ca093835c4e8c87",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/toolbar_hint.layout"
+    },
+    {
+      "sha": "5849cd746f4fa1ea584442800ae0759048b79fef",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/gui/unsaved_project.layout"
+    },
+    {
+      "sha": "be7cd4a2f56fff08a1c806e10cdc8dc3e1710315",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/scripts/5_Mission/IOTMapCatalog.c"
+    },
+    {
+      "sha": "cf39c12e140772d3ef4350fef45c0216befcfe63",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/scripts/5_Mission/IOTProxyTool.c"
+    },
+    {
+      "sha": "3d617ba77e2fe5b86f6b35701b608e0e3fcd9cb3",
+      "path": "DayZ/ProxyPlacementTool/src/iot/proxytool/stringtable.csv"
+    },
+    {
+      "sha": "d537e9f6f9e375090f2d782dc6eae989422b91f9",
+      "path": "DayZ/ProxyPlacementTool/tools/Build.ps1"
+    },
+    {
+      "sha": "9260eca91edb4f8339c623c03b8e901ad522cf06",
+      "path": "DayZ/ProxyPlacementTool/tools/Update-LootVolumes.ps1"
+    },
+    {
+      "sha": "b617390401135a7bc00304442cd8b1f55f34232c",
+      "path": "DayZ/ProxyPlacementTool/tools/Update-MapCatalog.ps1"
+    },
+    {
+      "sha": "b03a5f12a585cd4cb4db84ce680257c77d93e3c7",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/cover-prompt-v2.txt"
+    },
+    {
+      "sha": "d5b267d65044ce0398ab5ad04912b6122796c62b",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/cover-prompt.txt"
+    },
+    {
+      "sha": "7b738f209d079ed738c1313ae6073818648c56f9",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/cover-v1.png"
+    },
+    {
+      "sha": "547478c19506f0927670d0bbbc986d68a9bef276",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/cover-v2.png"
+    },
+    {
+      "sha": "8faa839ffcced3f8c0e486e96ab7eecd835aeaf1",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/preview-1.0.0-v2.jpg"
+    },
+    {
+      "sha": "a0f88797c14cbe1fc1f163daa2c6080b83dcb935",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/preview-1.0.0.jpg"
+    },
+    {
+      "sha": "203f5c7a00a6e2643e4831290f9889691890512f",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/preview-record-v2.json"
+    },
+    {
+      "sha": "b4114891d3db76e33825a3cd15b7724f6ed3e1fa",
+      "path": "DayZ/ProxyPlacementTool/workshop/1.0.0/preview-record.json"
+    },
+    {
+      "sha": "2a474c35750fc2389af57c94917a3720d12900a4",
+      "path": "DayZ/ProxyPlacementTool/workshop/PUBLISHING-1.1.0.ru.md"
+    },
+    {
+      "sha": "29f5ccb4ff9c0b4f19d9220bda9d0c96c0c887cd",
+      "path": "DayZ/ProxyPlacementTool/workshop/changenote-0.2.0.bbcode.txt"
+    },
+    {
+      "sha": "714c57790e3a87b4cdcb1f7c019144e94973db23",
+      "path": "DayZ/ProxyPlacementTool/workshop/changenote-0.3.0.bbcode.txt"
+    },
+    {
+      "sha": "2d7ccf3c3a4346dd46042ca96a84652fb160daf8",
+      "path": "DayZ/ProxyPlacementTool/workshop/changenote-0.4.0.bbcode.txt"
+    },
+    {
+      "sha": "959ebcdfd80b67b19452bb5d562b8d4bb62de890",
+      "path": "DayZ/ProxyPlacementTool/workshop/changenote-1.0.0.bbcode.txt"
+    },
+    {
+      "sha": "4eaeb99d1287bcd0bc685496b8623bcfb07dc85b",
+      "path": "DayZ/ProxyPlacementTool/workshop/changenote-1.1.0.bbcode.txt"
+    },
+    {
+      "sha": "6391971d5eb5f1d4927b608a8df2b947cd05cc11",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-0.2.0-combined.bbcode.txt"
+    },
+    {
+      "sha": "310d0ced4d82b72a9069c1056e6a8cd485c21f0c",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-0.2.0-en.bbcode.txt"
+    },
+    {
+      "sha": "0032886988df97515c4a37afbc1f6978a0205397",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-0.2.0-ru.bbcode.txt"
+    },
+    {
+      "sha": "5899e647bba8e70f086b29435408b62f45531977",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-1.0.0-draft.bbcode.txt"
+    },
+    {
+      "sha": "6391971d5eb5f1d4927b608a8df2b947cd05cc11",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-combined.bbcode.txt"
+    },
+    {
+      "sha": "310d0ced4d82b72a9069c1056e6a8cd485c21f0c",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-en.bbcode.txt"
+    },
+    {
+      "sha": "f1c206752ac7afda6217425f1ad66bc3817e6e32",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-next.bbcode.txt"
+    },
+    {
+      "sha": "0032886988df97515c4a37afbc1f6978a0205397",
+      "path": "DayZ/ProxyPlacementTool/workshop/description-ru.bbcode.txt"
+    },
+    {
+      "sha": "99faba0de80e23da56dcff9b0030b0f3ab22c472",
+      "path": "DayZ/ProxyPlacementTool/workshop/discord-update-0.4.0.en.md"
+    },
+    {
+      "sha": "7db14608d708e90c475dfd820def16b04bbf8ee9",
+      "path": "DayZ/ProxyPlacementTool/workshop/discord-update-1.0.0.en.md"
+    },
+    {
+      "sha": "9d05d000f33f5b7938e83a5c1e7ca2998654d734",
+      "path": "DayZ/ProxyPlacementTool/workshop/discord-update-1.1.0.en.md"
+    },
+    {
+      "sha": "52a822ce51f3d71549fa469cf84d171f37004146",
+      "path": "DayZ/ProxyPlacementTool/workshop/item.json"
+    },
+    {
+      "sha": "4e68c2aa1a7061bd06a7b907b10a4a605f802127",
+      "path": "DayZ/ProxyPlacementTool/workshop/preview.jpg"
+    },
+    {
+      "sha": "a1ab68dd1a3b97b1dfe17864306f2d9a0b92a61f",
+      "path": "DayZ/ProxyPlacementTool/workshop/publication-1.0.0.json"
+    },
+    {
+      "sha": "e713625835dcc75f121c0b11013b942658fefad4",
+      "path": "DayZ/ProxyPlacementTool/workshop/publication-1.1.0.json"
+    },
+    {
+      "sha": "27e3e9102b2ea752b4509af40d0ba14e2bc1deda",
+      "path": "DayZ/ProxyPlacementTool/workshop/update-0.2.0-draft.json"
+    },
+    {
+      "sha": "a8aa7c7d772bba585f1884c0e07e007a6e6335e0",
+      "path": "DayZ/ProxyPlacementTool/workshop/update-0.3.0-candidate.json"
+    },
+    {
+      "sha": "c6caafebcb7380ac0f88e238cedb9da1f796411c",
+      "path": "DayZ/ProxyPlacementTool/workshop/update-1.0.0-candidate.json"
+    }
+  ]
+}

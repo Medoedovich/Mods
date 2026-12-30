@@ -41,7 +41,7 @@
   "providedChangeNotes": "changenote-1.1.0.bbcode.txt",
   "descriptionIndependentlyVerified": false,
   "previewIndependentlyVerified": false,
-  "githubPublicationPerformed": false,
+  "githubPublicationPerformed": true,
   "discordAnnouncementConfirmed": false,
   "discordAnnouncementStatus": "DRAFT_PREPARED_NOT_POSTED",
   "previousVerifiedRelease": "publication-1.0.0.json",
@@ -55,5 +55,15 @@
   "duplicateDeletionConfirmedBySteamLog": true,
   "previousDistBackup": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\backups\\published-dist-1.0.0-20261230-160552-111\\@ProxyPlacementTool",
   "discordDraft": "discord-update-1.1.0.en.md",
-  "discordDraftSha256": "ECAA9CC6146F912D94B42CF20910A7CFCC0C2AC286C4B58D57D9567625854103"
+  "discordDraftSha256": "ECAA9CC6146F912D94B42CF20910A7CFCC0C2AC286C4B58D57D9567625854103",
+  "githubPublication": {
+    "date": "2026-12-30",
+    "repository": "Medoedovich/Mods",
+    "branch": "main",
+    "releaseCommit": "a4220f34e1b5a0ff586d37091c76d299facc699f",
+    "verifiedBlobs": 177,
+    "verifiedPackageFiles": 17,
+    "verification": "Successful non-force push followed by a fresh fetch; remote project tree and all release blobs match; all 17 package blobs match the Workshop-verified files",
+    "record": "../docs/github-1.1.0-publication.json"
+  }
 }
