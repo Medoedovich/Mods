@@ -1,0 +1,176 @@
+{
+  "Status": "FILES_MATCH_PREPARED_PACKAGE",
+  "Version": "1.1.0",
+  "ModCppVersion": "1.1.0",
+  "ExpectedVersion": "1.1.0",
+  "WorkshopId": "3839146464",
+  "InstalledFolder": "D:\\SteamLibrary\\steamapps\\workshop\\content\\221100\\3839146464",
+  "ExpectedPackage": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\GitHubPublish\\Mods\\DayZ\\ProxyPlacementTool\\build\\20261230-152613-634\\@ProxyPlacementTool",
+  "ExpectedPackageFiles": 17,
+  "VerifiedPackageFiles": 17,
+  "DifferingFiles": [],
+  "Files": [
+    {
+      "Path": "CHANGELOG.md",
+      "Bytes": 17225,
+      "SHA256": "A32C86B52985FBB3FD6B30DAA744C404A011D192E2EF2D40683F6F7DB2BAA5BD",
+      "ExpectedBytes": 17225,
+      "ExpectedSHA256": "A32C86B52985FBB3FD6B30DAA744C404A011D192E2EF2D40683F6F7DB2BAA5BD",
+      "Match": true
+    },
+    {
+      "Path": "mod.cpp",
+      "Bytes": 293,
+      "SHA256": "7E3436AFE1DF404580D8EA7A7C216D5F417412EAF312BDB34A0A598BC152D47A",
+      "ExpectedBytes": 293,
+      "ExpectedSHA256": "7E3436AFE1DF404580D8EA7A7C216D5F417412EAF312BDB34A0A598BC152D47A",
+      "Match": true
+    },
+    {
+      "Path": "README.en.md",
+      "Bytes": 9396,
+      "SHA256": "7E53AEF1F29486C9A06509084337D82E8E540F81E1009202831A83220DDEF3CB",
+      "ExpectedBytes": 9396,
+      "ExpectedSHA256": "7E53AEF1F29486C9A06509084337D82E8E540F81E1009202831A83220DDEF3CB",
+      "Match": true
+    },
+    {
+      "Path": "README.ru.md",
+      "Bytes": 16626,
+      "SHA256": "91BC36F09520041AB9DCB59E6B460C36051FDB6821220EE455CAFA6A9FA6C589",
+      "ExpectedBytes": 16626,
+      "ExpectedSHA256": "91BC36F09520041AB9DCB59E6B460C36051FDB6821220EE455CAFA6A9FA6C589",
+      "Match": true
+    },
+    {
+      "Path": "Start-Editor.cmd",
+      "Bytes": 124,
+      "SHA256": "1F87B881BBB2FBF5E65559B446532948A5101515BCA75609EA98458D34FA321F",
+      "ExpectedBytes": 124,
+      "ExpectedSHA256": "1F87B881BBB2FBF5E65559B446532948A5101515BCA75609EA98458D34FA321F",
+      "Match": true
+    },
+    {
+      "Path": "Start-Editor.ps1",
+      "Bytes": 7334,
+      "SHA256": "28D7CFC0CCED92D91C31CA54A16CE58D3A5517358B9DA4390C9BB454759268D2",
+      "ExpectedBytes": 7334,
+      "ExpectedSHA256": "28D7CFC0CCED92D91C31CA54A16CE58D3A5517358B9DA4390C9BB454759268D2",
+      "Match": true
+    },
+    {
+      "Path": "addons/iot_proxy_tool.pbo",
+      "Bytes": 4193791,
+      "SHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+      "ExpectedBytes": 4193791,
+      "ExpectedSHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/cfglimitsdefinition.xml",
+      "Bytes": 1283,
+      "SHA256": "BE989A40C63793BFA169E5F2B8AB1BD5DCE345E48ABC73BA6F5B751B324D0B88",
+      "ExpectedBytes": 1283,
+      "ExpectedSHA256": "BE989A40C63793BFA169E5F2B8AB1BD5DCE345E48ABC73BA6F5B751B324D0B88",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/cfglimitsdefinitionuser.xml",
+      "Bytes": 892,
+      "SHA256": "961E38A4D028C17EBC49FE8A21B56A632F4B90F5B282B253ED62083ECF362E0A",
+      "ExpectedBytes": 892,
+      "ExpectedSHA256": "961E38A4D028C17EBC49FE8A21B56A632F4B90F5B282B253ED62083ECF362E0A",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/init.c",
+      "Bytes": 892,
+      "SHA256": "3615480C54109BB668C1259BD43C87D0EE535F9F61C4EC674D0463B2AF3C530C",
+      "ExpectedBytes": 892,
+      "ExpectedSHA256": "3615480C54109BB668C1259BD43C87D0EE535F9F61C4EC674D0463B2AF3C530C",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/mapgrouppos.xml",
+      "Bytes": 47,
+      "SHA256": "BF5AB390692608083F9B8D9EBC1BAA0CAEED08DCE59DA1F2E43DEDFD598A46AB",
+      "ExpectedBytes": 47,
+      "ExpectedSHA256": "BF5AB390692608083F9B8D9EBC1BAA0CAEED08DCE59DA1F2E43DEDFD598A46AB",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/mapgroupproto.xml",
+      "Bytes": 53,
+      "SHA256": "EA8BF04AEE308DF3ECF52FA9D66475000D2FA1FE838AD7A03CDA8E65A3BA1CE5",
+      "ExpectedBytes": 53,
+      "ExpectedSHA256": "EA8BF04AEE308DF3ECF52FA9D66475000D2FA1FE838AD7A03CDA8E65A3BA1CE5",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/db/economy.xml",
+      "Bytes": 476,
+      "SHA256": "C904E1EB7E0B4BC1A62D7B9BC73B9154AA1149CFBA9C8CC14FA4A91B650666B7",
+      "ExpectedBytes": 476,
+      "ExpectedSHA256": "C904E1EB7E0B4BC1A62D7B9BC73B9154AA1149CFBA9C8CC14FA4A91B650666B7",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/db/events.xml",
+      "Bytes": 50,
+      "SHA256": "6924CEFCA009AAD2440C03053AF47F95C70AE90D52D2532B365DC2F2691A96FE",
+      "ExpectedBytes": 50,
+      "ExpectedSHA256": "6924CEFCA009AAD2440C03053AF47F95C70AE90D52D2532B365DC2F2691A96FE",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/db/globals.xml",
+      "Bytes": 1738,
+      "SHA256": "6E8643D841ADCC53198853010BDDFD1844F49037F3CE7571A9C8F79843D37415",
+      "ExpectedBytes": 1738,
+      "ExpectedSHA256": "6E8643D841ADCC53198853010BDDFD1844F49037F3CE7571A9C8F79843D37415",
+      "Match": true
+    },
+    {
+      "Path": "Missions/editor.dayztestrange/db/types.xml",
+      "Bytes": 49,
+      "SHA256": "17715D6637713EE59FFBF40CBA5A02D0F72EDAAB7880C78B32B8588C7B457D9E",
+      "ExpectedBytes": 49,
+      "ExpectedSHA256": "17715D6637713EE59FFBF40CBA5A02D0F72EDAAB7880C78B32B8588C7B457D9E",
+      "Match": true
+    },
+    {
+      "Path": "release-manifest.json",
+      "Bytes": 3002,
+      "SHA256": "58FC35335E4B1EF481A245736797ECB37B1B2B6BE8F47564465D426FE7D1582C",
+      "ExpectedBytes": 3002,
+      "ExpectedSHA256": "58FC35335E4B1EF481A245736797ECB37B1B2B6BE8F47564465D426FE7D1582C",
+      "Match": true
+    }
+  ],
+  "PboSHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+  "PboMatchesPrepared": true,
+  "PboInventoryMatches": true,
+  "ContentManifestId": "5128281062625025238",
+  "LatestManifestInLocalSteamMetadata": "5128281062625025238",
+  "HostFilesystemChecked": true,
+  "RuntimeRetested": false,
+  "PreparedRuntimeValidation": [
+    {
+      "Language": "Russian",
+      "Checks": 689,
+      "FeatureAssertions": 299,
+      "LocalizationKeys": 415,
+      "XmlExports": 6,
+      "Report": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\RELEASE-110-VALIDATION-Russian.json"
+    },
+    {
+      "Language": "English",
+      "Checks": 689,
+      "FeatureAssertions": 299,
+      "LocalizationKeys": 415,
+      "XmlExports": 6,
+      "Report": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\RELEASE-110-VALIDATION-English.json"
+    }
+  ],
+  "ValidatedAt": "2026-12-30T16:04:32.1778358+03:00"
+}

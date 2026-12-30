@@ -424,6 +424,11 @@ class IOTL
         keys.Insert("LOOT_FROM_GAME");
         keys.Insert("LOOT_FROM_SNAPSHOT");
         keys.Insert("LOOT_FALLBACK_WARNING");
+        keys.Insert("ANCHOR_LOOT_FILTER");
+        keys.Insert("ANCHOR_LOOT_NO_ANCHOR");
+        keys.Insert("ANCHOR_LOOT_UNAVAILABLE");
+        keys.Insert("ANCHOR_LOOT_EMPTY");
+        keys.Insert("EASTER_EGG_QUACK");
         return keys;
     }
 }
@@ -996,6 +1001,14 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
     protected bool m_StaticIconChecked;
     protected ref array<Widget> m_ItemRows = new array<Widget>;
     protected CheckBoxWidget m_ShowStatic;
+    protected CheckBoxWidget m_StandardLoot;
+    protected CanvasWidget m_LootIcon;
+    protected bool m_LootIconDrawn;
+    protected bool m_LootIconChecked;
+    protected bool m_StandardLootOnly;
+    protected string m_LootAnchor;
+    protected int m_LootMap = -1;
+    protected ref IOTAnchorLoot m_AnchorLoot = new IOTAnchorLoot;
     protected Widget m_HoverRoot;
     protected ItemPreviewWidget m_HoverView;
     protected MultilineTextWidget m_HoverClass;
@@ -1062,6 +1075,8 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
         m_HoverEmpty.SetText(IOTL.T("ITEM_PREVIEW_UNAVAILABLE"));
         m_HoverRoot.Show(false);
         m_ShowStatic = CheckBoxWidget.Cast(m_Root.FindAnyWidget("SceneShowStatic"));
+        m_StandardLoot = CheckBoxWidget.Cast(m_Root.FindAnyWidget("SceneStandardLoot"));
+        m_LootIcon = CanvasWidget.Cast(m_Root.FindAnyWidget("SceneStandardLootIcon"));
         float panelWidth,panelHeight;
         m_Root.GetScreenSize(panelWidth,panelHeight);
         m_PanelScale = panelWidth/360;
@@ -1103,23 +1118,37 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
         }
 
         bool checked = m_ShowStatic.IsChecked();
-        if (m_StaticIconDrawn && checked == m_StaticIconChecked) return;
-        m_StaticIconDrawn = true;
-        m_StaticIconChecked = checked;
+        if (!m_StaticIconDrawn || checked != m_StaticIconChecked)
+        {
+            m_StaticIconDrawn = true;
+            m_StaticIconChecked = checked;
+            DrawCheckbox(m_StaticIcon,checked);
+        }
+        checked = m_StandardLoot.IsChecked();
+        if (!m_LootIconDrawn || checked != m_LootIconChecked)
+        {
+            m_LootIconDrawn = true;
+            m_LootIconChecked = checked;
+            DrawCheckbox(m_LootIcon,checked);
+        }
+    }
+
+    protected void DrawCheckbox(CanvasWidget icon, bool checked)
+    {
         float iconWidth,iconHeight;
-        m_StaticIcon.GetScreenSize(iconWidth,iconHeight);
+        icon.GetScreenSize(iconWidth,iconHeight);
         float scale = Math.Min(iconWidth,iconHeight)/16;
         float stroke = Math.Max(1,scale);
         int color = ARGB(255,200,204,205);
-        m_StaticIcon.Clear();
-        m_StaticIcon.DrawLine(1*scale,1*scale,15*scale,1*scale,stroke,color);
-        m_StaticIcon.DrawLine(15*scale,1*scale,15*scale,15*scale,stroke,color);
-        m_StaticIcon.DrawLine(15*scale,15*scale,1*scale,15*scale,stroke,color);
-        m_StaticIcon.DrawLine(1*scale,15*scale,1*scale,1*scale,stroke,color);
+        icon.Clear();
+        icon.DrawLine(1*scale,1*scale,15*scale,1*scale,stroke,color);
+        icon.DrawLine(15*scale,1*scale,15*scale,15*scale,stroke,color);
+        icon.DrawLine(15*scale,15*scale,1*scale,15*scale,stroke,color);
+        icon.DrawLine(1*scale,15*scale,1*scale,1*scale,stroke,color);
         if (checked)
         {
-            m_StaticIcon.DrawLine(4*scale,8*scale,7*scale,11*scale,2*stroke,IOTEditorTheme.Accent());
-            m_StaticIcon.DrawLine(7*scale,11*scale,12*scale,5*scale,2*stroke,IOTEditorTheme.Accent());
+            icon.DrawLine(4*scale,8*scale,7*scale,11*scale,2*stroke,IOTEditorTheme.Accent());
+            icon.DrawLine(7*scale,11*scale,12*scale,5*scale,2*stroke,IOTEditorTheme.Accent());
         }
     }
 
@@ -1832,6 +1861,7 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
         LayoutCatalog(items);
         m_Updating = true;
         m_ShowStatic.Show(!items);
+        m_StandardLoot.Show(items);
         if (items) m_SearchPlaceholder.SetText(IOTL.T("SEARCH_ITEMS_PLACEHOLDER"));
         else m_SearchPlaceholder.SetText(IOTL.T("CLASSNAME"));
         m_Search.SetText("");
@@ -1874,6 +1904,36 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
 
     bool ShowStaticObjects() { return m_ShowStaticObjects; }
     bool StaticControlVisible() { return m_ShowStatic.IsVisible(); }
+
+    void RefreshAnchorLoot(string classname, int mapIndex, bool force = false)
+    {
+        if (!force && classname == m_LootAnchor && mapIndex == m_LootMap) return;
+        m_LootAnchor = classname;
+        m_LootMap = mapIndex;
+        if (!m_StandardLootOnly) return;
+        m_AnchorLoot.Build(classname,mapIndex,m_ItemMaps);
+        HideHoverPreview();
+        m_SelectedKey = "";
+        m_SelectedClass = "";
+        m_ItemScroll.VScrollToPos(0);
+        if (m_ItemsMode) Filter();
+    }
+
+    void SetStandardLoot(bool enabled)
+    {
+        if (enabled == m_StandardLootOnly) return;
+        m_StandardLootOnly = enabled;
+        m_StandardLoot.SetChecked(enabled);
+        RefreshAnchorLoot(m_Tool.AnchorClassname(),m_Tool.AnchorLootMap(),true);
+        m_SelectedKey = "";
+        m_SelectedClass = "";
+        m_ItemScroll.VScrollToPos(0);
+        if (m_ItemsMode) Filter();
+    }
+
+    bool StandardLootOnly() { return m_StandardLootOnly; }
+    bool StandardLootControlVisible() { return m_StandardLoot.IsVisible(); }
+    IOTAnchorLoot StandardLoot() { return m_AnchorLoot; }
 
     protected bool FolderOpen(string key)
     {
@@ -1971,7 +2031,7 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
         foreach (string key, IOTCatalogGroup group : m_ItemGroups)
         {
             array<string> found = new array<string>;
-            foreach (string name : group.Classes) { if (MatchesQuery(name,query)) found.Insert(name); }
+            foreach (string name : group.Classes) { if ((!m_StandardLootOnly || m_AnchorLoot.Contains(name)) && MatchesQuery(name,query)) found.Insert(name); }
             matches.Insert(key,found);
             array<string> parts = new array<string>;
             key.Split("/",parts);
@@ -1984,6 +2044,12 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
             m_MatchCount += found.Count();
         }
         AddFolder("items",IOTL.T("ITEMS"),m_MatchCount,"");
+        if (m_StandardLootOnly && m_MatchCount == 0)
+        {
+            string message = m_AnchorLoot.Error();
+            if (message == "") message = IOTL.T("ANCHOR_LOOT_EMPTY");
+            AddRow("anchor-loot-empty",message);
+        }
         if (!FolderOpen("items")) return;
         array<string> branches = IOTItemMaps.Branches();
         array<string> categories = IOTItemCatalog.Categories();
@@ -2271,6 +2337,7 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
         int itemRow = m_ItemRows.Find(w);
         if (itemRow >= 0 && itemRow < m_Rows.Count()) return ActivateRow(m_Rows[itemRow].Key);
         if (w == m_ShowStatic) { SetShowStaticObjects(m_ShowStatic.IsChecked()); return true; }
+        if (w == m_StandardLoot) { SetStandardLoot(m_StandardLoot.IsChecked()); return true; }
         if (w == m_Results)
         {
             int row = m_Results.GetSelectedRow();
@@ -2328,6 +2395,7 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
     {
         if (m_Updating || m_Tool.AnchorReplacementPending()) return false;
         if (w == m_ShowStatic) { SetShowStaticObjects(m_ShowStatic.IsChecked()); return true; }
+        if (w == m_StandardLoot) { SetStandardLoot(m_StandardLoot.IsChecked()); return true; }
         if (w == m_Search) { Filter(); return true; }
         if (w == m_Results) { SelectRow(m_Results.GetSelectedRow()); return true; }
         return false;
@@ -2342,6 +2410,7 @@ class IOTSceneBrowser : ScriptedWidgetEventHandler
 
     override bool OnKeyDown(Widget w, int x, int y, int key)
     {
+        if (m_Tool.HandleSaveKey(key)) return true;
         if (m_Tool.AnchorReplacementPending()) return true;
         int itemRow = m_ItemRows.Find(w);
         if (itemRow >= 0)
@@ -2565,6 +2634,11 @@ class IOTSceneItems : ScriptedWidgetEventHandler
         if (w != m_List || m_Updating) return false;
         if (!ActivateRow(row)) m_Tool.RefreshObjects();
         return true;
+    }
+
+    override bool OnKeyDown(Widget w, int x, int y, int key)
+    {
+        return m_Tool.HandleSaveKey(key);
     }
 
     override bool OnClick(Widget w, int x, int y, int button)
@@ -3154,6 +3228,7 @@ class IOTToolbarChrome
         if (index < 0) return "";
         array<string> keys = {"PROJECT_SAVE","PROJECT_OPEN","UNDO","REDO","MOVE","ROTATE","PLACE_ON_SURFACE","DELETE_ITEM","FOCUS_ANCHOR","CHARACTER","LOOT_VOLUMES","CAMERA_HELP","XML_SELECTION","EXPORT_ANCHOR"};
         string text = IOTL.T(keys[index]);
+        if (action == "ProjectSave") text = text+" / Ctrl+S";
         if (action == "Redo") text = text+" / Ctrl+Shift+Z";
         return text;
     }
@@ -3325,6 +3400,105 @@ class IOTToolbarChrome
     }
 }
 
+// Optional developer surprise. Pointer-transparent and independent of scene data.
+class IOTQuackToast
+{
+    protected Widget m_Root;
+    protected CanvasWidget m_Duck;
+    protected TextWidget m_Text;
+    protected int m_Until;
+    protected int m_Started;
+    protected float m_Scale = -1;
+
+    void IOTQuackToast()
+    {
+        m_Root = GetGame().GetWorkspace().CreateWidgets("iot\\proxytool\\gui\\quack.layout");
+        m_Duck = CanvasWidget.Cast(m_Root.FindAnyWidget("QuackDuck"));
+        m_Text = TextWidget.Cast(m_Root.FindAnyWidget("QuackText"));
+        m_Text.SetText(IOTL.T("EASTER_EGG_QUACK"));
+        m_Text.SetShadow(1,ARGB(255,0,0,0),0.8,1,1);
+        m_Root.SetSort(2850);
+        m_Root.Show(false);
+    }
+
+    void ~IOTQuackToast() { if (m_Root) m_Root.Unlink(); }
+
+    protected void Ellipse(float x, float y, float rx, float ry, float scale, int color)
+    {
+        for (int line = -ry; line <= ry; line++)
+        {
+            float span = rx*Math.Sqrt(Math.Max(0,1 - line*line/(ry*ry)));
+            m_Duck.DrawLine((x - span)*scale,(y+line)*scale,(x+span)*scale,(y+line)*scale,1.5*scale,color);
+        }
+    }
+
+    protected void DrawDuck(float scale)
+    {
+        m_Duck.Clear();
+        int yellow = ARGB(255,255,209,59);
+        int orange = ARGB(255,245,143,42);
+        Ellipse(38,54,28,19,scale,yellow);
+        Ellipse(51,29,14,14,scale,yellow);
+        IOTToolbarIcons.Poly(m_Duck,{"16 49 0","4 37 0","23 42 0"},scale,yellow);
+        for (int beak = -5; beak <= 5; beak++)
+            m_Duck.DrawLine(63*scale,(31+beak)*scale,(78 - Math.AbsInt(beak)*2)*scale,(31+beak)*scale,1.5*scale,orange);
+        IOTToolbarIcons.Arc(m_Duck,"35 53 0",13,8,0,180,scale,orange);
+        Ellipse(55,26,2,2,scale,ARGB(255,35,31,20));
+    }
+
+    protected void Position(Widget sidebar, float scale)
+    {
+        scale = Math.Clamp(scale,0.5,2);
+        float sideX,sideY,sideWidth,sideHeight;
+        sidebar.GetScreenPos(sideX,sideY);
+        sidebar.GetScreenSize(sideWidth,sideHeight);
+        scale = Math.Min(scale,Math.Max(0.1,sideWidth/314));
+        int width,height;
+        GetScreenSize(width,height);
+        float right = Math.Min(width,sideX+sideWidth) - 12*scale;
+        float left = Math.Max(0,right - 290*scale);
+        float top = Math.Max(0,height - 108*scale);
+        m_Root.SetScreenSize(290*scale,96*scale);
+        m_Root.SetScreenPos(left,top);
+        m_Duck.SetScreenSize(80*scale,80*scale);
+        m_Duck.SetScreenPos(left+8*scale,top+8*scale);
+        m_Text.SetScreenPos(left+100*scale,top+34*scale);
+        m_Text.SetScreenSize(180*scale,32*scale);
+        m_Text.SetTextExactSize(Math.Max(1,Math.Round(20*scale)));
+        if (Math.AbsFloat(scale - m_Scale) > 0.001) { DrawDuck(scale); m_Scale = scale; }
+    }
+
+    void Show(Widget sidebar, float scale)
+    {
+        Position(sidebar,scale);
+        m_Started = GetGame().GetTime();
+        m_Until = m_Started+5000;
+        m_Root.Show(true);
+        float x,y,w,h,sideX,sideY,sideW,sideH;
+        m_Root.GetScreenPos(x,y); m_Root.GetScreenSize(w,h);
+        sidebar.GetScreenPos(sideX,sideY); sidebar.GetScreenSize(sideW,sideH);
+        int screenW,screenH;
+        GetScreenSize(screenW,screenH);
+        PrintToRPT("[PROXY QUACK] shown duration_ms=5000 dock=bottom_right x="+x.ToString()+" y="+y.ToString()+" width="+w.ToString()+" height="+h.ToString()+" sidebar_x="+sideX.ToString()+" sidebar_width="+sideW.ToString()+" screen_height="+screenH.ToString());
+    }
+
+    void Update(Widget sidebar, float scale, bool enabled)
+    {
+        if (!m_Root.IsVisible()) return;
+        if (!enabled || GetGame().GetTime() >= m_Until)
+        {
+            m_Root.Show(false);
+            PrintToRPT("[PROXY QUACK] hidden elapsed_ms="+(GetGame().GetTime() - m_Started).ToString());
+            return;
+        }
+        Position(sidebar,scale);
+    }
+
+    bool Visible() { return m_Root.IsVisible(); }
+    Widget Root() { return m_Root; }
+    int Duration() { return m_Until - m_Started; }
+}
+
 // Runtime CE reference reader. Only ordinary container points are interpreted.
 class IOTLootPoint
 {
@@ -3334,9 +3508,39 @@ class IOTLootPoint
     string ContainerName;
 }
 
-class IOTLootGroup
+class IOTLootRules
+{
+    ref array<string> Categories = new array<string>;
+    ref array<string> Usages = new array<string>;
+    ref array<string> Tags = new array<string>;
+    ref array<string> Values = new array<string>;
+    bool Supported = true;
+
+    void Add(string kind, map<string,string> attributes)
+    {
+        string value = attributes.Get("name");
+        value.ToLower();
+        // User-defined aliases need cfglimitsdefinitionuser.xml expansion.
+        // Never silently treat an unresolved restriction as unrestricted.
+        if (value == "" || attributes.Contains("user")) { Supported = false; return; }
+        if (kind == "category") Categories.Insert(value);
+        if (kind == "usage") Usages.Insert(value);
+        if (kind == "tag") Tags.Insert(value);
+        if (kind == "value") Values.Insert(value);
+    }
+}
+
+class IOTLootContainer : IOTLootRules
+{
+    int PointCount;
+    bool Enabled = true;
+}
+
+class IOTLootGroup : IOTLootRules
 {
     ref array<ref IOTLootPoint> Points = new array<ref IOTLootPoint>;
+    ref array<ref IOTLootContainer> Containers = new array<ref IOTLootContainer>;
+    bool Enabled = true;
 }
 
 class IOTLootDataset
@@ -3636,6 +3840,7 @@ class IOTLootXmlStream
     protected ref IOTLootDataset m_Result = new IOTLootDataset;
     protected ref array<string> m_Stack = new array<string>;
     protected ref IOTLootGroup m_Group;
+    protected ref IOTLootContainer m_Container;
     protected string m_ContainerName;
     protected string m_Buffer;
     protected string m_SkipUntil;
@@ -3657,7 +3862,7 @@ class IOTLootXmlStream
         {
             string closeName = IOTLootXml.Trim(tag.Substring(1,tag.Length() - 1));
             if (m_Stack.Count() == 0 || m_Stack[m_Stack.Count() - 1] != closeName) { Fail("Mismatched close tag: "+closeName); return; }
-            if (closeName == "container" && m_Stack.Count() == 3) m_ContainerName = "";
+            if (closeName == "container" && m_Stack.Count() == 3) { m_ContainerName = ""; m_Container = null; }
             if (closeName == "group" && m_Stack.Count() == 2) m_Group = null;
             m_Stack.Remove(m_Stack.Count() - 1);
             if (m_Stack.Count() == 0) m_Closed = true;
@@ -3681,6 +3886,7 @@ class IOTLootXmlStream
             classname.ToLower();
             if (classname == "" || m_Result.Groups.Contains(classname)) { Fail("Missing or duplicate group"); return; }
             m_Group = new IOTLootGroup;
+            if (attributes.Contains("lootmax")) m_Group.Enabled = attributes.Get("lootmax").ToInt() > 0;
             m_Result.Groups.Insert(classname,m_Group);
             if (empty) m_Group = null;
         }
@@ -3688,12 +3894,21 @@ class IOTLootXmlStream
         {
             m_ContainerName = attributes.Get("name");
             if (m_ContainerName == "") { Fail("Unnamed container"); return; }
-            if (empty) m_ContainerName = "";
+            m_Container = new IOTLootContainer;
+            if (attributes.Contains("lootmax")) m_Container.Enabled = attributes.Get("lootmax").ToInt() > 0;
+            m_Group.Containers.Insert(m_Container);
+            if (empty) { m_ContainerName = ""; m_Container = null; }
         }
         else if (m_Stack.Count() == 3 && parent == "container" && name == "point")
         {
             if (!m_Group || !IOTLootXml.Point(attributes,m_ContainerName,m_Group)) { Fail("Invalid point: "+tag); return; }
             m_Result.PointCount++;
+            m_Container.PointCount++;
+        }
+        else if (name == "category" || name == "usage" || name == "tag" || name == "value")
+        {
+            if (m_Group && m_Stack.Count() == 2 && parent == "group") m_Group.Add(name,attributes);
+            if (m_Container && m_Stack.Count() == 3 && parent == "container") m_Container.Add(name,attributes);
         }
         if (!empty) m_Stack.Insert(name);
         else if (m_Stack.Count() == 0) m_Closed = true;
@@ -3774,9 +3989,18 @@ class IOTLootXmlStream
 
 // Catalog membership, not a CE simulation: only positive nominal values count.
 // Read installed data on startup so game updates do not require a new snapshot.
+class IOTLootType : IOTLootRules
+{
+    bool Enabled;
+    bool Crafted;
+    bool Deloot;
+}
+
 class IOTItemTypesXml
 {
     ref map<string,bool> Enabled = new map<string,bool>;
+    ref map<string,ref IOTLootType> Types = new map<string,ref IOTLootType>;
+    protected ref IOTLootType m_Type;
     string Error;
     protected ref map<string,bool> m_Seen = new map<string,bool>;
     protected ref array<string> m_Stack = new array<string>;
@@ -3814,6 +4038,7 @@ class IOTItemTypesXml
                 float nominal;
                 if (!IOTLootXml.Number(m_Nominal,nominal) || nominal < 0 || nominal != Math.Floor(nominal)) { Error = "Invalid nominal"; return; }
                 if (nominal > 0) Enabled.Insert(m_Classname,true);
+                m_Type.Enabled = nominal > 0;
             }
             if (closeName == "type" && m_Stack.Count() == 2 && !m_NominalSeen) { Error = "Missing nominal"; return; }
             m_Stack.Remove(m_Stack.Count() - 1);
@@ -3837,6 +4062,8 @@ class IOTItemTypesXml
             m_Classname.ToLower();
             if (m_Classname == "" || m_Seen.Contains(m_Classname)) { Error = "Missing or duplicate type"; return; }
             m_Seen.Insert(m_Classname,true);
+            m_Type = new IOTLootType;
+            Types.Insert(m_Classname,m_Type);
             m_NominalSeen = false;
         }
         else if (m_Stack.Count() == 2 && name == "nominal")
@@ -3845,6 +4072,12 @@ class IOTItemTypesXml
             m_NominalSeen = true;
             m_Nominal = "";
         }
+        else if (m_Stack.Count() == 2 && name == "flags")
+        {
+            m_Type.Crafted = attributes.Get("crafted") == "1";
+            m_Type.Deloot = attributes.Get("deloot") == "1";
+        }
+        else if (m_Stack.Count() == 2 && (name == "category" || name == "usage" || name == "tag" || name == "value")) m_Type.Add(name,attributes);
         else if (m_Stack.Count() >= 3) { Error = "Unexpected nested type data"; return; }
         if (!empty) m_Stack.Insert(name);
         else if (m_Stack.Count() == 0) m_Closed = true;
@@ -3900,7 +4133,7 @@ class IOTItemTypesXml
     bool Finish()
     {
         if (Error == "" && (m_Buffer != "" || m_SkipUntil != "" || !m_Root || !m_Closed || m_Stack.Count() != 0)) Error = "Incomplete types XML";
-        if (Error != "") Enabled.Clear();
+        if (Error != "") { Enabled.Clear(); Types.Clear(); }
         return Error == "";
     }
 }
@@ -3908,6 +4141,7 @@ class IOTItemTypesXml
 class IOTItemMaps
 {
     protected ref map<string,int> m_Masks = new map<string,int>;
+    protected ref map<int,ref IOTItemTypesXml> m_Types = new map<int,ref IOTItemTypesXml>;
     protected int m_ReadableMaps;
 
     static array<string> Branches()
@@ -3943,6 +4177,7 @@ class IOTItemMaps
     void Load(string root = "DZ\\worlds")
     {
         m_Masks.Clear();
+        m_Types.Clear();
         m_ReadableMaps = 0;
         for (int mapIndex = 1; mapIndex <= 4; mapIndex++)
         {
@@ -3962,6 +4197,7 @@ class IOTItemMaps
             }
             CloseFile(file);
             if (!reader.Finish()) { PrintToRPT("[PROXY ITEM MAP SOURCE] Invalid: "+path+" error="+reader.Error); continue; }
+            m_Types.Insert(mapIndex,reader);
             int bit = 1 << (mapIndex - 1);
             m_ReadableMaps = m_ReadableMaps | bit;
             foreach (string classname, bool enabled : reader.Enabled) m_Masks.Set(classname,m_Masks.Get(classname) | bit);
@@ -3970,8 +4206,82 @@ class IOTItemMaps
     }
 
     int ReadableMaps() { return m_ReadableMaps; }
+    IOTItemTypesXml Types(int mapIndex) { return m_Types.Get(mapIndex); }
     int Mask(string classname) { classname.ToLower(); return m_Masks.Get(classname); }
     string ForClass(string classname) { return Branch(Mask(classname),m_ReadableMaps); }
+}
+
+// Vanilla CE candidates for an anchor, not a simulation of its final spawns.
+// Test Range has no source-map tier at the editor position: allow Tier1..4,
+// excluding Unique-only pools, crafted items and dynamic-event loot.
+class IOTAnchorLoot
+{
+    protected ref map<string,bool> m_Classes = new map<string,bool>;
+    protected string m_Error;
+    protected int m_MapIndex;
+
+    static bool Overlap(array<string> item, array<string> rule)
+    {
+        if (item.Count() == 0 || rule.Count() == 0) return true;
+        foreach (string value : item) if (rule.Find(value) >= 0) return true;
+        return false;
+    }
+
+    static bool TierAllows(array<string> values, string tier) { return values.Count() == 0 || values.Find(tier) >= 0; }
+
+    static bool Matches(IOTLootType item, IOTLootGroup group)
+    {
+        if (!item || !item.Enabled || item.Crafted || item.Deloot || !item.Supported || item.Categories.Count() == 0) return false;
+        if (!group || !group.Enabled || !group.Supported) return false;
+        if (!Overlap(item.Categories,group.Categories) || !Overlap(item.Usages,group.Usages) || !Overlap(item.Tags,group.Tags)) return false;
+        foreach (IOTLootContainer container : group.Containers)
+        {
+            if (!container.Enabled || !container.Supported || container.PointCount == 0) continue;
+            if (!Overlap(item.Categories,container.Categories) || !Overlap(item.Usages,container.Usages) || !Overlap(item.Tags,container.Tags)) continue;
+            for (int level = 1; level <= 4; level++)
+            {
+                string tier = "tier"+level.ToString();
+                if (TierAllows(item.Values,tier) && TierAllows(group.Values,tier) && TierAllows(container.Values,tier)) return true;
+            }
+        }
+        return false;
+    }
+
+    void Build(string classname, int preferredMap, IOTItemMaps maps, string root = "DZ\\worlds")
+    {
+        m_Classes.Clear();
+        m_MapIndex = 0;
+        m_Error = "";
+        if (classname == "") { m_Error = IOTL.T("ANCHOR_LOOT_NO_ANCHOR"); return; }
+        classname.ToLower();
+        int first = 1;
+        int last = 4;
+        if (preferredMap >= 1 && preferredMap <= 4) { first = preferredMap; last = preferredMap; }
+        for (int index = first; index <= last; index++)
+        {
+            IOTLootDataset data = IOTLootCache.Get(root+"\\"+IOTLootCache.WorldFolder(index)+"\\ce\\mapgroupproto.xml");
+            if (!data.Valid) continue;
+            IOTLootGroup group = data.Groups.Get(classname);
+            if (!group) continue;
+            m_MapIndex = index;
+            IOTItemTypesXml types = maps.Types(index);
+            if (!types || !group.Supported) break;
+            foreach (IOTLootContainer container : group.Containers) if (!container.Supported) { m_Error = IOTL.T("ANCHOR_LOOT_UNAVAILABLE"); return; }
+            foreach (string name, IOTLootType item : types.Types)
+            {
+                if (!item.Supported) { m_Classes.Clear(); m_Error = IOTL.T("ANCHOR_LOOT_UNAVAILABLE"); return; }
+                if (Matches(item,group)) m_Classes.Insert(name,true);
+            }
+            PrintToRPT("[PROXY ANCHOR LOOT] "+classname+" map="+index.ToString()+" candidates="+m_Classes.Count().ToString());
+            return;
+        }
+        m_Error = IOTL.T("ANCHOR_LOOT_UNAVAILABLE");
+    }
+
+    bool Contains(string classname) { classname.ToLower(); return m_Classes.Contains(classname); }
+    string Error() { return m_Error; }
+    int MapIndex() { return m_MapIndex; }
+    int Count() { return m_Classes.Count(); }
 }
 
 // Cartridge identities come from chamberableFrom / ammoItems, not CfgAmmo.caliber:
@@ -4533,8 +4843,15 @@ class IOTPendingProjectAction
     int LootMap;
 }
 
+//          _
+//      __(o)>   Secret loot: one tiny duck.
+//      \ <_. )  Alesya was here.
+//       `---'   Medoed, check your pockets :)
+//               The duck accepts payment in hugs.
 class IOTProxyTool : ScriptedWidgetEventHandler
 {
+    protected ref IOTQuackToast m_Quack;
+    protected bool m_QuackStartupPending = true;
     protected Object m_Anchor;
     protected ref IOTLootVolumes m_LootVolumes = new IOTLootVolumes;
     protected int m_LootMap;
@@ -4653,6 +4970,7 @@ class IOTProxyTool : ScriptedWidgetEventHandler
     protected bool m_ProjectSaving;
     protected string m_ProjectConfirm;
     protected string m_CurrentProject;
+    protected bool m_SaveKeyDown;
     protected ref array<ItemBase> m_ProjectFrozen = new array<ItemBase>;
     protected ref IOTProjectData m_ProjectBaseline;
     protected Widget m_UnsavedRoot;
@@ -4966,9 +5284,21 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         MultilineTextWidget.Cast(m_ProjectRoot.FindAnyWidget("ProjectInfo")).SetText(info);
     }
 
+    protected bool SelectProjectRow(int row)
+    {
+        if (!ProjectDialogOpen() || row < 0 || row >= m_ProjectNames.Count()) return false;
+        // A trailing native OnClick after OnDoubleClick may reselect this
+        // same row. Keep its confirmation; changing rows still resets it.
+        if (m_ProjectName.GetText() == m_ProjectNames[row] && m_ProjectConfirm == m_ProjectNames[row]) return true;
+        m_ProjectName.SetText(m_ProjectNames[row]);
+        ResetProjectConfirm();
+        return true;
+    }
+
     protected void ShowProjectDialog(bool saving)
     {
         if (m_PlayerMode || EditorModalPending() || !m_Pointer || m_CatalogPressed) return;
+        if (saving && !CommitProjectInput()) return;
         SetFocus(null);
         CancelWorldGesture();
         FinishHistory();
@@ -4978,7 +5308,9 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         m_ProjectNames = IOTProjectFiles.Names();
         m_ProjectList.ClearItems();
         foreach (string name : m_ProjectNames) m_ProjectList.AddItem(name,null,0);
-        m_ProjectName.SetText(m_CurrentProject);
+        string suggestedName = m_CurrentProject;
+        if (saving && suggestedName == "") suggestedName = AnchorClassname();
+        m_ProjectName.SetText(suggestedName);
         string title = "PROJECT_OPEN";
         if (saving) title = "PROJECT_SAVE";
         TextWidget.Cast(m_ProjectRoot.FindAnyWidget("ProjectTitle")).SetText(IOTL.T(title));
@@ -4988,6 +5320,40 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         SetFocus(m_ProjectName);
         UpdateGizmo();
     }
+
+    protected bool CommitProjectInput()
+    {
+        Widget focused = GetFocus();
+        for (int axis = 0; axis < 3; axis++)
+        {
+            if (focused == m_PosFields[axis]) return ApplyEditedField(m_PosFields[axis],false,axis,true);
+            if (focused == m_RotFields[axis]) return ApplyEditedField(m_RotFields[axis],true,axis,true);
+        }
+        return true;
+    }
+
+    bool QuickSaveProject()
+    {
+        if (m_PlayerMode || EditorModalPending() || !m_Pointer || m_CatalogPressed || !GetGame().IsAppActive() || GetGame().GetUIManager().GetMenu()) return false;
+        // Focus-loss callbacks may arrive after this key event. Commit now,
+        // before clearing focus or capturing the scene, and reject bad input.
+        if (!CommitProjectInput()) return false;
+        SetFocus(null);
+        CancelWorldGesture();
+        FinishHistory();
+        if (m_CurrentProject == "") { ShowProjectDialog(true); return ProjectDialogOpen(); }
+        return SaveProject(m_CurrentProject);
+    }
+
+    bool HandleSaveKey(int key)
+    {
+        if (key != KeyCode.KC_S || (!KeyState(KeyCode.KC_LCONTROL) && !KeyState(KeyCode.KC_RCONTROL)) || m_PlayerMode) return false;
+        // A held shortcut and duplicate UI/mission key delivery save only once.
+        if (!m_SaveKeyDown) { m_SaveKeyDown = true; QuickSaveProject(); }
+        return true;
+    }
+
+    void ReleaseSaveKey(int key) { if (key == KeyCode.KC_S) m_SaveKeyDown = false; }
 
     protected void CloseProjectDialog()
     {
@@ -5313,6 +5679,7 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         m_Toolbar.Show(false);
         m_ToolbarChrome = new IOTToolbarChrome(m_Toolbar);
         m_ErrorRoot = GetGame().GetWorkspace().CreateWidgets("iot\\proxytool\\gui\\error_notification.layout");
+        m_Quack = new IOTQuackToast;
         m_ErrorText = MultilineTextWidget.Cast(m_ErrorRoot.FindAnyWidget("ErrorText"));
         TextWidget.Cast(m_ErrorRoot.FindAnyWidget("ErrorTitle")).SetText(IOTL.T("ERROR_TITLE"));
         m_ErrorRoot.SetHandler(this);
@@ -5620,6 +5987,13 @@ class IOTProxyTool : ScriptedWidgetEventHandler
     }
 
     bool HasAnchor() { return m_Anchor != null; }
+    string AnchorClassname()
+    {
+        string classname;
+        if (m_Anchor) classname = m_Anchor.GetType();
+        return classname;
+    }
+    int AnchorLootMap() { return m_LootMap; }
 
     protected IOTSceneEntry RegisterAnchor(Object anchor)
     {
@@ -6780,9 +7154,28 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         MoveFlightCamera(timeslice,forward,side,vertical,yaw,pitch,boost);
     }
 
+    protected bool ShowQuack()
+    {
+        if (!m_Quack || m_PlayerMode || EditorModalPending() || m_CatalogPressed || !m_Pointer || !GetGame().IsAppActive() || GetGame().GetUIManager().GetMenu() || EditBoxWidget.Cast(GetFocus()) || m_LastError != "") return false;
+        m_Quack.Show(m_Root,m_PanelScale);
+        return true;
+    }
+
     void FrameUpdate(float timeslice)
     {
+        if (!KeyState(KeyCode.KC_S) || !GetGame().IsAppActive()) m_SaveKeyDown = false;
+        if (m_Browser) m_Browser.RefreshAnchorLoot(AnchorClassname(),m_LootMap);
         bool menuOpen = GetGame().GetUIManager().GetMenu() != null;
+        if (m_Quack)
+        {
+            bool quackEnabled = m_Booted && !m_PlayerMode && !menuOpen && GetGame().IsAppActive() && m_Root.IsVisible();
+            if (m_QuackStartupPending && quackEnabled)
+            {
+                m_QuackStartupPending = false;
+                m_Quack.Show(m_Root,m_PanelScale);
+            }
+            m_Quack.Update(m_Root,m_PanelScale,quackEnabled);
+        }
         UpdateGameMenuVisibility(menuOpen);
         if (m_Browser) m_Browser.UpdateTheme();
         m_LootVolumes.Update(m_Anchor,m_LootMap,m_Booted && !m_PlayerMode && GetGame().IsAppActive() && !menuOpen);
@@ -7462,6 +7855,16 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         return false;
     }
 
+    override bool OnDoubleClick(Widget w, int x, int y, int button)
+    {
+        if (button != MouseState.LEFT || w != m_ProjectList || !ProjectDialogOpen()) return false;
+        if (!SelectProjectRow(m_ProjectList.GetSelectedRow())) return false;
+        // The gesture activates Open, never Save/Overwrite. Use the same
+        // validation, replacement confirmation and unsaved-change guards.
+        if (!m_ProjectSaving) ProjectAction();
+        return true;
+    }
+
     override bool OnClick(Widget w, int x, int y, int button)
     {
         if (UnsavedDialogOpen())
@@ -7473,7 +7876,8 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         }
         if (ProjectDialogOpen())
         {
-            if (w.GetName() == "ProjectCancel") CloseProjectDialog();
+            if (w == m_ProjectList) SelectProjectRow(m_ProjectList.GetSelectedRow());
+            else if (w.GetName() == "ProjectCancel") CloseProjectDialog();
             else if (w.GetName() == "ProjectAction") ProjectAction();
             return true;
         }
@@ -7525,17 +7929,21 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         return false;
     }
 
+    override bool OnItemSelected(Widget w, int x, int y, int row, int column, int oldRow, int oldColumn)
+    {
+        if (m_UpdatingUI || w != m_ProjectList) return false;
+        // TextListboxWidget sends OnItemSelected for mouse and keyboard
+        // navigation. OnChange alone never reliably reports list selection.
+        return SelectProjectRow(row);
+    }
+
     override bool OnChange(Widget w, int x, int y, bool finished)
     {
         Widget widget = w;
         if (m_UpdatingUI) return false;
         if (ProjectDialogOpen())
         {
-            if (w == m_ProjectList)
-            {
-                int row = m_ProjectList.GetSelectedRow();
-                if (row >= 0 && row < m_ProjectNames.Count()) m_ProjectName.SetText(m_ProjectNames[row]);
-            }
+            if (w == m_ProjectList) return SelectProjectRow(m_ProjectList.GetSelectedRow());
             ResetProjectConfirm();
             return true;
         }
@@ -7581,8 +7989,14 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         return false;
     }
 
+    override bool OnKeyDown(Widget w, int x, int y, int key)
+    {
+        return HandleSaveKey(key);
+    }
+
     void HandleKey(int key)
     {
+        if (HandleSaveKey(key)) return;
         if (UnsavedDialogOpen())
         {
             if (key == KeyCode.KC_ESCAPE) CancelPendingProjectAction();
@@ -7613,6 +8027,9 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         if (key == KeyCode.KC_F10) { Export(); return; }
         if (key == KeyCode.KC_F11)
         {
+            bool control = KeyState(KeyCode.KC_LCONTROL) || KeyState(KeyCode.KC_RCONTROL);
+            bool alt = KeyState(KeyCode.KC_LMENU) || KeyState(KeyCode.KC_RMENU);
+            if (control && alt) { ShowQuack(); return; }
             m_ShowDebug = !m_ShowDebug;
             m_Debug.Show(m_ShowDebug);
             ResizePanel();
@@ -7704,6 +8121,7 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         if (!SelfTestBuildingFamilies()) return;
         if (!SelfTestItemTree()) return;
         if (!SelfTestItemMaps()) return;
+        if (!SelfTestAnchorLoot()) return;
         if (!SelfTestItemVisibility()) return;
         if (!SelfTestWeaponGroups()) return;
         if (!SelfTestClothingGroups()) return;
@@ -8163,6 +8581,54 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         if (!TestCheck(m_Browser.RowIndex(hammerKey) < 0 && m_Browser.RowIndex(hammerRoot+"/GEAR") >= 0 && m_Browser.FirstClass() == "", "collapsing tools hides all nested item leaves without choosing a spawn class")) return false;
         if (!TestCheck(IOTItemCatalog.ToolSubcategory("AddonHammer","\\DZ\\gear\\tools\\Hammer.p3d") == "CONSTRUCTION" && IOTItemCatalog.ToolSubcategory("AddonTool","dz/gear/tools/new_tool.p3d") == "OTHER", "tool model aliases retain modded tools and unknown tools have an explicit fallback")) return false;
         if (!TestCheck(IOTItemCatalog.Group("Hammer","custom/items/tool.p3d","CfgVehicles") == "OTHER" && IOTItemCatalog.Group("AK101","custom/weapons/rifle.p3d","CfgWeapons") == "WEAPONS/OTHER" && IOTItemCatalog.Group("HatchbackWheel","custom/items/wheel.p3d","CfgVehicles") == "VEHICLE_PARTS/WHEELS", "unknown item resources retain Other fallbacks and inherited wheel classification")) return false;
+        m_Browser.SetMode(false);
+        return true;
+    }
+
+    protected bool SelfTestAnchorLoot()
+    {
+        IOTItemTypesXml reader = new IOTItemTypesXml;
+        string xml = "<types><type name='Good'><nominal>5</nominal><category name='tools'/><usage name='Industrial'/><tag name='floor'/><value name='Tier1'/><flags crafted='0' deloot='0'/></type></types>";
+        for (int offset = 0; offset < xml.Length(); offset += 7) reader.Feed(xml.Substring(offset,Math.Min(7,xml.Length() - offset)));
+        IOTLootDataset data = IOTLootXml.Parse("<prototype><group name='Shed' lootmax='2'><usage name='Industrial'/><container name='Floor' lootmax='2'><category name='tools'/><tag name='floor'/><point pos='0 0 0' range='1' height='1'/></container></group></prototype>");
+        if (!TestCheck(reader.Finish() && data.Valid && IOTAnchorLoot.Matches(reader.Types.Get("good"),data.Groups.Get("shed")),"standard loot matches fragmented types metadata against its actual container")) return false;
+        IOTLootType item = reader.Types.Get("good");
+        IOTLootGroup group = data.Groups.Get("shed");
+        item.Crafted = true;
+        bool rejected = !IOTAnchorLoot.Matches(item,group);
+        item.Crafted = false; item.Deloot = true;
+        rejected = rejected && !IOTAnchorLoot.Matches(item,group);
+        item.Deloot = false; item.Enabled = false;
+        rejected = rejected && !IOTAnchorLoot.Matches(item,group);
+        item.Enabled = true; item.Values[0] = "unique";
+        rejected = rejected && !IOTAnchorLoot.Matches(item,group);
+        item.Values[0] = "tier1"; item.Categories.Clear();
+        rejected = rejected && !IOTAnchorLoot.Matches(item,group);
+        if (!TestCheck(rejected,"standard loot excludes crafted event zero-nominal Unique-only and unclassified items")) return false;
+        item.Categories.Insert("tools");
+        IOTLootDataset split = IOTLootXml.Parse("<prototype><group name='Split'><container name='Shelf'><category name='tools'/><tag name='shelves'/><point pos='0 0 0'/></container><container name='Floor'><category name='clothes'/><tag name='floor'/><point pos='1 0 0'/></container></group></prototype>");
+        if (!TestCheck(split.Valid && !IOTAnchorLoot.Matches(item,split.Groups.Get("split")),"standard loot cannot combine a category from one container with a tag from another")) return false;
+        group.Values.Insert("tier2");
+        if (!TestCheck(!IOTAnchorLoot.Matches(item,group),"item and prototype tiers require a shared ordinary tier")) return false;
+        group.Values.Clear(); group.Enabled = false;
+        if (!TestCheck(!IOTAnchorLoot.Matches(item,group),"zero-capacity prototypes do not suggest ordinary loot")) return false;
+        m_Browser.SetMode(true);
+        m_Browser.SetStandardLoot(true);
+        if (!TestCheck(m_Browser.StandardLootControlVisible() && m_Browser.MatchCount() == 0 && m_Browser.StandardLoot().Error() == IOTL.T("ANCHOR_LOOT_NO_ANCHOR"),"standard loot without an anchor displays a localized explanation and no candidates")) return false;
+        m_Browser.RefreshAnchorLoot("Land_Shed_M3",1,true);
+        m_Browser.Search("Hammer");
+        if (!TestCheck(m_Browser.StandardLoot().Error() == "" && m_Browser.StandardLoot().MapIndex() == 1 && m_Browser.StandardLoot().Contains("Hammer") && m_Browser.StandardLoot().Contains("Hatchet") && !m_Browser.StandardLoot().Contains("AK101") && !m_Browser.StandardLoot().Contains("SodaCan_Kvass") && !m_Browser.StandardLoot().Contains("RemoteDetonator") && m_Browser.ClassRow("Hammer") >= 0,"installed Chernarus shed rules retain tools and exclude weapons food and Unique-only event equipment")) return false;
+        m_Browser.Search("AK101");
+        if (!TestCheck(m_Browser.MatchCount() == 0 && m_Browser.FirstClass() == "","search cannot bypass the standard loot filter")) return false;
+        m_Browser.SetMode(false);
+        bool retained = m_Browser.StandardLootOnly() && !m_Browser.StandardLootControlVisible() && m_Browser.StaticControlVisible();
+        m_Browser.SetMode(true);
+        if (!TestCheck(retained && m_Browser.StandardLootControlVisible(),"standard loot checkbox survives tab changes and never filters the Objects catalog")) return false;
+        m_Browser.RefreshAnchorLoot("IOT_Missing_Anchor",3,true);
+        if (!TestCheck(m_Browser.MatchCount() == 0 && m_Browser.StandardLoot().Error() == IOTL.T("ANCHOR_LOOT_UNAVAILABLE"),"an unknown anchor on a chosen map never falls through to another map or the full catalog")) return false;
+        m_Browser.SetStandardLoot(false);
+        m_Browser.Search("");
+        if (!TestCheck(m_Browser.MatchCount() == m_Browser.CatalogCount(true),"disabling standard loot restores every catalog item including crafted and zero-nominal entries")) return false;
         m_Browser.SetMode(false);
         return true;
     }
@@ -8880,6 +9346,8 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         m_Browser.Search("");
         RefreshObjects();
         if (!SelfTestProjects()) return;
+        if (!SelfTestProjectDoubleClick()) return;
+        if (!SelfTestQuickSave()) return;
         if (!SelfTestUnsavedProjects()) return;
         SelfTestToolbarHoverStart();
     }
@@ -9013,6 +9481,108 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         return true;
     }
 
+    protected bool SelfTestProjectDoubleClick()
+    {
+        IOTProjectData original = CaptureProject();
+        string previous = m_CurrentProject;
+        string name = "__selftest_doubleclick_"+m_RunTag;
+        string error;
+        if (!IOTProjectFiles.Save(name,original,error)) return false;
+        MarkProjectClean();
+        Object before = m_Anchor;
+        ShowProjectDialog(false);
+        m_ProjectName.SetText("");
+        m_ProjectList.SelectRow(m_ProjectNames.Find(name));
+        bool ignored = !OnDoubleClick(m_ProjectList,0,0,MouseState.RIGHT) && !OnDoubleClick(m_ProjectName,0,0,MouseState.LEFT);
+        if (!TestCheck(ignored && m_ProjectConfirm == "" && m_Anchor == before,"project activation ignores non-left double clicks and unrelated widgets")) return false;
+        OnDoubleClick(m_ProjectList,0,0,MouseState.LEFT);
+        if (!TestCheck(ProjectDialogOpen() && m_ProjectName.GetText() == name && m_ProjectConfirm == name && m_Anchor == before,"left double click activates the selected project while retaining scene replacement confirmation")) return false;
+        OnClick(m_ProjectList,0,0,MouseState.LEFT);
+        if (!TestCheck(m_ProjectConfirm == name && ProjectDialogOpen() && m_Anchor == before,"a trailing native click after double click preserves replacement confirmation")) return false;
+        ProjectAction();
+        if (!TestCheck(!EditorModalPending() && m_CurrentProject == name && m_Anchor != before,"confirmed double-click opening uses the normal validated project loading flow")) return false;
+        before = m_Anchor;
+        ShowProjectDialog(true);
+        m_ProjectList.SelectRow(m_ProjectNames.Find(name));
+        OnDoubleClick(m_ProjectList,0,0,MouseState.LEFT);
+        if (!TestCheck(ProjectDialogOpen() && m_ProjectSaving && m_ProjectConfirm == "" && !FileExist(IOTProjectFiles.Path(name)+".bak") && m_Anchor == before,"double click in Save selects the name without saving overwriting or opening a project")) return false;
+        ProjectAction();
+        if (!TestCheck(m_ProjectConfirm == name && !FileExist(IOTProjectFiles.Path(name)+".bak"),"Save still requires explicit overwrite confirmation after a double click")) return false;
+        CloseProjectDialog();
+        IOTProjectData empty = CaptureProject();
+        empty.Anchor = null;
+        empty.Items.Clear();
+        if (!ApplyProject(empty)) return false;
+        MarkProjectClean();
+        ShowProjectDialog(false);
+        m_ProjectName.SetText("");
+        m_ProjectList.SelectRow(-1);
+        if (!TestCheck(!OnDoubleClick(m_ProjectList,0,0,MouseState.LEFT) && ProjectDialogOpen() && !m_Anchor,"double click without a selected project leaves an empty scene unchanged")) return false;
+        m_ProjectList.SelectRow(m_ProjectNames.Find(name));
+        OnDoubleClick(m_ProjectList,0,0,MouseState.LEFT);
+        if (!TestCheck(!EditorModalPending() && m_Anchor && m_Anchor.GetType() == original.Anchor.Classname && m_CreatedItems.Count() == original.Items.Count(),"left double click opens a project directly into a clean empty scene")) return false;
+        before = m_Anchor;
+        Nudge(false,0,1);
+        FinishHistory();
+        if (!TestCheck(HasUnsavedChanges(),"double-click unsaved-state fixture contains a real item edit")) return false;
+        ShowProjectDialog(false);
+        m_ProjectList.SelectRow(m_ProjectNames.Find(name));
+        OnDoubleClick(m_ProjectList,0,0,MouseState.LEFT);
+        ProjectAction();
+        if (!TestCheck(UnsavedDialogOpen() && m_Anchor == before && HasUnsavedChanges(),"double-click project opening preserves Save Discard Cancel protection for unsaved edits")) return false;
+        CancelPendingProjectAction();
+        if (!TestCheck(!EditorModalPending() && m_Anchor == before && HasUnsavedChanges(),"cancelling double-click project opening preserves the edited scene")) return false;
+        if (!ApplyProject(original)) return false;
+        m_CurrentProject = previous;
+        MarkProjectClean();
+        DeleteFile(IOTProjectFiles.Path(name));
+        return true;
+    }
+
+    protected bool SelfTestQuickSave()
+    {
+        string previous = m_CurrentProject;
+        m_CurrentProject = "";
+        if (!TestCheck(QuickSaveProject() && ProjectDialogOpen() && m_ProjectName.GetText() == AnchorClassname(),"first quick save suggests the anchor classname and opens a dialog without silently writing a file")) return false;
+        bool blocked = !QuickSaveProject();
+        CloseProjectDialog();
+        string name = "__selftest_quicksave_"+m_RunTag;
+        m_CurrentProject = name;
+        float speed = m_CameraMultiplier;
+        m_CameraMultiplier = 1.5;
+        if (!QuickSaveProject()) return false;
+        m_CameraMultiplier = 2.5;
+        bool rotated = m_RotateMode;
+        vector beforePosition = m_Item.GetPosition();
+        m_RotateMode = false;
+        UpdateGizmo();
+        SyncFields();
+        SetFocus(m_PosFields[0]);
+        vector edited = ProxyPosition();
+        m_PosFields[0].SetText((edited[0]+0.125).ToString());
+        if (!TestCheck(GetFocus() == m_PosFields[0],"quick-save numeric edit fixture holds actual widget focus")) return false;
+        bool saved = QuickSaveProject();
+        IOTProjectData disk;
+        IOTProjectData backup;
+        string error;
+        if (!TestCheck(blocked && saved && !ProjectDialogOpen() && !HasUnsavedChanges() && IOTProjectFiles.Load(name,disk,error) && disk.CameraSpeed == 2.5 && vector.Distance(beforePosition,m_Item.GetPosition()) > 0.1 && vector.Distance(disk.Items[0].Position,m_Item.GetPosition()) < 0.001 && JsonFileLoader<IOTProjectData>.LoadFile(IOTProjectFiles.Path(name)+".bak",backup,error) && backup.CameraSpeed == 1.5,"named quick save commits focused edits directly to the same project with a previous-state backup")) return false;
+        ShowProjectDialog(true);
+        bool named = m_ProjectName.GetText() == name;
+        CloseProjectDialog();
+        if (!TestCheck(named && IOTToolbarChrome.HintText("ProjectSave").Contains("Ctrl+S"),"saved project names are retained and the save tooltip advertises Ctrl+S")) return false;
+        m_CameraMultiplier = speed;
+        m_Item.SetPosition(beforePosition);
+        m_RotateMode = rotated;
+        SyncFields();
+        UpdateGizmo();
+        m_CurrentProject = previous;
+        MarkProjectClean();
+        DeleteFile(IOTProjectFiles.Path(name));
+        DeleteFile(IOTProjectFiles.Path(name)+".bak");
+        ClearError();
+        return true;
+    }
+
     protected bool SelfTestProjects()
     {
         IOTProjectData original = CaptureProject();
@@ -9040,19 +9610,38 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         if (!TestCheck(!LoadProject(missingName,true) && m_LastError == IOTL.F("PROJECT_NOT_FOUND",missingName+".json") && m_Anchor == oldAnchor, "project error notifications retain localized file errors without replacing the scene")) return false;
         if (!TestCheck(!LoadProject(name) && m_Anchor == oldAnchor && m_CreatedItems.Count() == count, "opening an existing scene requires explicit replacement confirmation")) return false;
         ClearError();
+        if (!IOTProjectFiles.Save(name+"_choice",expected,error)) return false;
         ShowProjectDialog(false);
-        m_ProjectName.SetText(name);
+        int savedRow = m_ProjectNames.Find(name);
+        int choiceRow = m_ProjectNames.Find(name+"_choice");
+        m_ProjectName.SetText("");
+        m_ProjectList.SelectRow(savedRow);
+        OnItemSelected(m_ProjectList,0,0,savedRow,0,-1,0);
+        if (!TestCheck(m_ProjectName.GetText() == name && m_ProjectConfirm == "" && m_Anchor == oldAnchor && m_CreatedItems.Count() == count,"project list selection fills the empty filename without opening or changing the scene")) return false;
+        m_ProjectName.SetText("typed_override");
+        OnClick(m_ProjectList,0,0,MouseState.LEFT);
+        if (!TestCheck(m_ProjectName.GetText() == name,"clicking an already selected project restores its filename after manual edits")) return false;
+        ProjectAction();
+        OnItemSelected(m_ProjectList,0,0,choiceRow,0,savedRow,0);
+        if (!TestCheck(m_ProjectName.GetText() == name+"_choice" && m_ProjectConfirm == "" && m_Anchor == oldAnchor,"keyboard-style project row changes reset the previous replacement confirmation")) return false;
+        bool invalidSelection = !OnItemSelected(m_ProjectList,0,0,-1,0,choiceRow,0) && m_ProjectName.GetText() == name+"_choice";
+        if (!TestCheck(invalidSelection && !OnItemSelected(m_ItemsList,0,0,0,0,-1,0),"invalid and unrelated list selections leave the project filename unchanged")) return false;
+        m_ProjectList.SelectRow(savedRow);
+        OnItemSelected(m_ProjectList,0,0,savedRow,0,choiceRow,0);
         ProjectAction();
         bool modal = ProjectDialogOpen() && m_ProjectConfirm == name && !WorldPoint(m_Viewport.Center()) && !StepHistory(false) && !BeginCameraHold(m_Viewport.Center());
         HandleKey(KeyCode.KC_F4);
         HandleKey(KeyCode.KC_ESCAPE);
         if (!TestCheck(modal && !ProjectDialogOpen() && !m_PlayerMode && m_Anchor == oldAnchor && m_CreatedItems.Count() == count, "project dialog blocks editor actions and Escape preserves the current scene")) return false;
         ShowProjectDialog(true);
-        m_ProjectName.SetText(name);
+        m_ProjectName.SetText("");
+        m_ProjectList.SelectRow(m_ProjectNames.Find(name));
+        OnItemSelected(m_ProjectList,0,0,m_ProjectNames.Find(name),0,-1,0);
         ProjectAction();
         bool overwrite = ProjectDialogOpen() && m_ProjectConfirm == name;
         CloseProjectDialog();
         if (!TestCheck(overwrite && IOTProjectFiles.Load(name,disk,error) && disk.CameraSpeed == 2, "save dialog requires confirmation before overwriting an existing project")) return false;
+        if (!TestCheck(m_ProjectName.GetText() == name,"Save dialog also accepts an existing project selected from its list")) return false;
         disk.Version = 999;
         IOTProjectFiles.Save(name+"_future",disk,error);
         if (!TestCheck(!LoadProject(name+"_future",true) && m_Anchor == oldAnchor && m_CreatedItems.Count() == count, "unsupported project versions leave the scene unchanged")) return false;
@@ -9074,7 +9663,13 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         if (!TestCheck(!IOTProjectFiles.Load(name+"_broken",missing,error) && !missing && error == IOTL.F("PROJECT_JSON_INVALID",name+"_broken.json"), "malformed project JSON returns localized text while parser details stay in the log")) return false;
         PlayerBase player = PlayerBase.Cast(GetGame().GetPlayer());
         EntityAI boots = player.FindAttachmentBySlotName("Feet");
-        if (!TestCheck(LoadProject(name,true) && m_Anchor != oldAnchor && m_CreatedItems.Count() == 3 && m_ActiveScene.Items.Count() == 3 && m_Undo.Count() == 0 && m_Redo.Count() == 0, "confirmed project opening replaces the scene and clears transform history")) return false;
+        ShowProjectDialog(false);
+        m_ProjectName.SetText("");
+        m_ProjectList.SelectRow(m_ProjectNames.Find(name));
+        OnItemSelected(m_ProjectList,0,0,m_ProjectNames.Find(name),0,-1,0);
+        ProjectAction();
+        ProjectAction();
+        if (!TestCheck(!ProjectDialogOpen() && !UnsavedDialogOpen() && m_Anchor != oldAnchor && m_CreatedItems.Count() == 3 && m_ActiveScene.Items.Count() == 3 && m_Undo.Count() == 0 && m_Redo.Count() == 0, "confirmed project opening replaces the scene and clears transform history")) return false;
         if (!TestCheck(m_NoticeKind == IOTNoticeKind.SUCCESS && m_NoticeMessage == IOTL.F("PROJECT_OPENED",name+".json"), "project opening reports success after replacing the scene")) return false;
         bool poses = vector.Distance(m_Anchor.GetPosition(),expected.Anchor.Position) < 0.001;
         for (int i = 0; i < 3; i++)
@@ -9096,7 +9691,7 @@ class IOTProxyTool : ScriptedWidgetEventHandler
         if (!TestCheck(ApplyProject(empty) && !m_Anchor && m_CreatedItems.Count() == 0 && m_CreatedTray.RowCount() == 1, "empty projects restore a character-only editor scene")) return false;
         if (!ApplyProject(original)) return false;
         m_CurrentProject = currentName;
-        array<string> suffixes = {"","_future","_world","_class","_stage","_broken"};
+        array<string> suffixes = {"","_choice","_future","_world","_class","_stage","_broken"};
         foreach (string suffix : suffixes)
         {
             string path = IOTProjectFiles.Path(name+suffix);
@@ -10362,6 +10957,7 @@ class IOTProxyMission : MissionGameplay
             }
             return;
         }
+        if (g_IOTProxyTool && g_IOTProxyTool.HandleSaveKey(key)) return;
         if (g_IOTProxyTool && g_IOTProxyTool.HandleHistoryKey(key)) return;
         if (g_IOTProxyTool && g_IOTProxyTool.EditorModalPending())
         {
@@ -10374,6 +10970,7 @@ class IOTProxyMission : MissionGameplay
 
     override void OnKeyRelease(int key)
     {
+        if (g_IOTProxyTool) g_IOTProxyTool.ReleaseSaveKey(key);
         if (key == KeyCode.KC_F4) m_ModeSwitchKeyDown = false;
         super.OnKeyRelease(key);
     }

@@ -1,0 +1,21 @@
+{
+  "Feature": "Project dialog row selection",
+  "Status": "VALIDATED_UNRELEASED",
+  "Language": "Russian",
+  "Checks": 112,
+  "ProjectChecks": 28,
+  "SourceFingerprint": "DA4A8B97A1453A118D28B849C048EE271E0A8A209D5280CC2891B6EF12A3EB7E",
+  "NativeLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\project-shortcuts\\20261227-142439-370-selftest\\profiles\\script_2026-12-27_14-24-40.log",
+  "Runtime": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\project-shortcuts\\20261227-142439-370-selftest",
+  "OriginalProjectSHA256": "77AFE50C6E17E267B221F72B6F257F8BDA5E92DEC889699E666991D964B8CC4F",
+  "OriginalUnchanged": true,
+  "PublicVersionProjectLoaded": true,
+  "Anchor": "Land_Shed_M3",
+  "Items": 4,
+  "Preserved": "Classnames, positions, orientations",
+  "WorkshopPublished": false,
+  "PBOBuilt": false,
+  "ClientRetained": true,
+  "PID": 14700,
+  "PublicVersionWorkaround": "Type Land_Shed_M3 in the filename field without .json."
+}

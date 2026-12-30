@@ -1,0 +1,18 @@
+{
+  "Version": "1.1.0",
+  "Status": "AUTHOR_CONFIRMED",
+  "ConfirmationDate": "2026-12-30",
+  "ConfirmationSource": "USER_MESSAGE",
+  "AuthorStatement": "Проверил, Ctrl + S работает отлично!",
+  "PboSHA256": "75C26C7D0963D37138CC384E6342D65DD12BFF56C8695479FCFD22FEA874AFB0",
+  "ReviewRuntime": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-150549-374-CtrlS-review",
+  "NativeLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-150549-374-CtrlS-review\\profiles\\script_2026-12-30_15-05-50.log",
+  "NativeEvidence": [
+    "15:14:01.633 SCRIPT    (W): iot/proxytool/scripts/5_Mission/iotproxytool.c:5288 | ProjectAction | [PROXY PROJECT] Saved $profile:ProxyPlacement/Projects/CtrlS_test.json",
+    "15:14:11.115 SCRIPT    (W): iot/proxytool/scripts/5_Mission/iotproxytool.c:5238 | QuickSaveProject | [PROXY PROJECT] Saved $profile:ProxyPlacement/Projects/CtrlS_test.json",
+    "15:14:25.523 SCRIPT    (W): iot/proxytool/scripts/5_Mission/iotproxytool.c:4951 | PerformProjectAction | [PROXY PROJECT] Opened $profile:ProxyPlacement/Projects/CtrlS_test.json",
+    "15:14:32.513 SCRIPT    (W): iot/proxytool/scripts/5_Mission/iotproxytool.c:4951 | PerformProjectAction | [PROXY PROJECT] Opened $profile:ProxyPlacement/Projects/CtrlS_test.json"
+  ],
+  "SavedItemDataDiffersFromBackup": true,
+  "Published": false
+}

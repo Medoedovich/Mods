@@ -1,0 +1,21 @@
+{
+  "Status": "STARTUP_QUACK_OBSERVED",
+  "Language": "Russian",
+  "Log": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\world-viewport\\20261230-152309-188-preview\\profiles\\script_2026-12-30_15-23-09.log",
+  "Runtime": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\world-viewport\\20261230-152309-188-preview",
+  "PID": 28684,
+  "StartupShows": 1,
+  "ElapsedMilliseconds": 5001,
+  "Placement": {
+    "y": 1296.0,
+    "sidebar_x": 2880.0,
+    "screen_height": 1440.0,
+    "sidebar_width": 533.333,
+    "height": 128.0,
+    "x": 3010.67,
+    "width": 386.667
+  },
+  "VisualReview": "AUTHOR_CHECK",
+  "ClientRetained": true,
+  "PBOBuilt": false
+}

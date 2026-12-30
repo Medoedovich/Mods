@@ -1,0 +1,53 @@
+{
+  "Status": "PACKAGED_RELEASE_CANDIDATE_VALIDATED",
+  "Version": "1.1.0",
+  "Package": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\GitHubPublish\\Mods\\DayZ\\ProxyPlacementTool\\build\\20261230-152613-634\\@ProxyPlacementTool",
+  "TestedInstallation": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\installed with spaces\\@ProxyPlacementTool",
+  "Runtime": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English",
+  "Language": "English",
+  "Log": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\script_2026-12-30_15-27-17.log",
+  "EngineLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\DayZDiag_x64_2026-12-30_15-27-17.RPT",
+  "PboSHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+  "Checks": 689,
+  "FeatureAssertions": 299,
+  "LocalizationKeys": 415,
+  "PackageFiles": 17,
+  "InstalledCopy": true,
+  "FilePatching": false,
+  "WindowsPowerShellLauncherPreflight": "PASSED",
+  "Exports": [
+    {
+      "File": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\ProxyPlacement\\HatchbackWheel.proxy.xml",
+      "Proxies": 1
+    },
+    {
+      "File": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\ProxyPlacement\\selection.xml",
+      "Proxies": 1
+    },
+    {
+      "File": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\ProxyPlacement\\Land_Garage_Row_Small\\2026-12-30_12-27-37UTC_scene_2.xml",
+      "Proxies": 2
+    },
+    {
+      "File": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\ProxyPlacement\\Land_Garage_Row_Small\\2026-12-30_12-27-37UTC_scene_3.xml",
+      "Proxies": 1
+    },
+    {
+      "File": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\ProxyPlacement\\Land_Garage_Row_Small\\2026-12-30_12-27-37UTC_scene_4.xml",
+      "Proxies": 3
+    },
+    {
+      "File": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\release-1.1.0\\20261230-152716-620-English\\profiles\\ProxyPlacement\\Land_Wreck_hb01_aban1_blue\\2026-12-30_12-27-37UTC_scene_1.xml",
+      "Proxies": 9
+    }
+  ],
+  "PID": 29376,
+  "ClientKeptOpen": true,
+  "ShutdownValidated": false,
+  "CompilationErrors": 0,
+  "VirtualMachineExceptions": 0,
+  "UnsupportedGuiKeywords": 0,
+  "VisualReview": "AUTHOR_CHECK",
+  "Published": false,
+  "ValidatedAt": "2026-12-30T15:27:51.4085274+03:00"
+}

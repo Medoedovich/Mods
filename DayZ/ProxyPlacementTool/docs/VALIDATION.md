@@ -1,5 +1,7 @@
 # Validation / Проверки
 
+- [1.1.0: release package and verified Workshop delivery](VALIDATION-1.1.0.md) — 689 native assertions per language, 415 localization keys and all 17 matching downloaded files. Physical Ctrl+S and double-click confirmed by the author; published and delivery-file verified on 30 December 2026.
+
 - [1.0.0: release package and Workshop delivery](VALIDATION-1.0.0.md) — 658 assertions per language, 410 localization keys and all 17 matching downloaded files; published and delivery-file verified on 2026-11-25.
 
 - [0.4.0-alpha: release package and Workshop delivery](VALIDATION-0.4.0.md) — 395 checks per language, 255 localization keys, 17 matching downloaded files; published and file-verified, 2026-11-17.
@@ -8,7 +10,7 @@
 - [0.2.0-alpha: package, installed copies and Workshop delivery](VALIDATION-0.2.0.md) — published 2026-11-14.
 - [0.1.0-alpha: original publication record](VALIDATION-0.1.0.md) — historical release, 2026-11-13.
 
-**1.0.0 опубликована и сверена 25 ноября 2026.** Пакет прошёл по 658 проверок на русском и английском, проверены 410 ключей локализации. Все 17 скачанных Workshop-файлов совпали с проверенной сборкой по SHA-256; локальный `dist` содержит те же файлы. Скачанную копию повторно в игре не запускали, так как её файлы совпадают с пакетами, прошедшими игровые проверки.
+**1.1.0 опубликована и сверена 30 декабря 2026.** Пакет прошёл по 689 проверок на русском и английском, проверены 415 ключей локализации. Все 17 скачанных Workshop-файлов совпали с проверенной сборкой по SHA-256; локальный `dist` содержит те же файлы, прежняя 1.0.0 сохранена отдельно. Скачанную копию повторно в игре не запускали: её файлы совпадают с пакетами, прошедшими игровые проверки.
 
 ## Split editor regression — 24 November 2026 (unreleased)
 

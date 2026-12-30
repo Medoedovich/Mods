@@ -1,0 +1,16 @@
+[h1]1.1.0 — Loot filtering and project improvements[/h1]
+
+[list]
+[*]Add the Standard anchor loot filter to Items. Browse candidates compatible with the selected building or wreck's normal loot rules, using data from the installed game.
+[*]Save the current project with Ctrl+S. New projects open the Save dialog; named projects save directly to the same file.
+[*]Suggest the building or wreck's classname as the default name for a new project.
+[*]Fix project selection in Open and Save dialogs: selecting a row now reliably fills the filename field.
+[*]Open projects by double-clicking their rows with the left mouse button. Keep scene replacement confirmation and Save / Don't save / Cancel protection for unsaved changes.
+[*]Add a small duck Easter egg in the lower-right corner for five seconds on startup.
+[/list]
+
+The loot filter combines ordinary Tier1–Tier4 candidates. Actual spawns still depend on the target mission's CE configuration and location.
+
+DayZDiag offline only. Test Range is required.
+
+[url=https://github.com/Medoedovich/Mods/tree/main/DayZ/ProxyPlacementTool]Source code and documentation on GitHub[/url]

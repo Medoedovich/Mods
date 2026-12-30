@@ -1,10 +1,14 @@
 # Proxy Placement Tool
 
-By **Medoedovich**, version **1.0.0**.
+By **Medoedovich**, version **1.1.0**.
 
-An offline authoring tool for positioning items relative to buildings and wrecks, then exporting CE `dispatch` XML. **DayZDiag only.** Tested with DayZDiag **1.30.164289.70**.
+An offline authoring tool for positioning items relative to buildings and wrecks, then exporting CE `dispatch` XML. **DayZDiag only.** Tested with DayZDiag **1.30.164484**.
 
 Use **Save project** to keep an editable scene and **Open project** to resume it after starting the editor. Export the CE XML separately for the target mission.
+
+Version 1.1.0 adds Standard anchor loot filtering in Items, Ctrl+S to update the current project, default project names from the anchor classname, and project opening by double left click. Row selection in Open/Save now fills the filename reliably. Scene replacement, unsaved edits and file overwrites retain their confirmations.
+
+At editor startup, Kitka's duck appears in the lower-right corner for five seconds. The overlay does not intercept clicks.
 
 ## Start
 

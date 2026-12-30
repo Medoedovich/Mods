@@ -1,0 +1,39 @@
+PanelWidgetClass QuackToast {
+ Name "QuackToast"
+ visible 0
+ position 0 0
+ size 290 96
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ color 0 0 0 0
+ style rover_sim_colorable
+ {
+  CanvasWidgetClass QuackDuck {
+   Name "QuackDuck"
+   position 8 8
+   size 80 80
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+  }
+  TextWidgetClass QuackText {
+   Name "QuackText"
+   position 100 34
+   size 180 32
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   ignorepointer 1
+   font "gui/fonts/sdf_MetronBook24"
+   "exact text" 1
+   "exact text size" 20
+   "text color" 1 1 1 1
+  }
+ }
+}

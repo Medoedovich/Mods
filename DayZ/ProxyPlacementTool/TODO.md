@@ -1,5 +1,9 @@
 # TODO
 
+- [x] Добавить переключатель «Штатный лут опоры» в «Предметы», сохранение по Ctrl+S и имя нового проекта по classname опоры. [Поведение и ограничения](docs/ANCHOR-LOOT.md). Изменения готовятся после 1.0.0 и ещё не опубликованы.
+
+  **English:** Add the optional Standard anchor loot filter, Ctrl+S project saving and anchor-based default project names. See [behavior and limits](docs/ANCHOR-LOOT.md). Unreleased after 1.0.0.
+
 - [x] Разбить Industrial на подгруппы контейнеров, амбаров, цементного завода и остальных семейств. В Residential → House/City добавить серии домов и группы городских учреждений. Сохранить все варианты, поиск, карты и счётчики. 24 ноября 2026 прошли 365 проверок каталога на русском, включая 36 новых. [Правила и результаты](docs/MAP-CATALOG.md#industrial-and-cityhouse-families-unreleased).
 
   **English:** Subdivide Industrial and add House/City families inside Residential. Preserve all variants, search, maps and counts. All 365 Russian catalog checks passed, including 36 new assertions. See [details](docs/MAP-CATALOG.md#industrial-and-cityhouse-families-unreleased).

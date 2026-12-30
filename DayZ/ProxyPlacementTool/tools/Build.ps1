@@ -15,6 +15,7 @@ $taskRequired = @('config.cpp','stringtable.csv','scripts\5_Mission\IOTProxyTool
 $taskRequired += @('gui\project_dialog.layout','gui\toolbar_hint.layout','data\loot_volumes.txt')
 $taskRequired += @('gui\unsaved_project.layout')
 $taskRequired += @('gui\editor.styles','gui\editor_matte.layout','gui\editor_backdrop.edds')
+$taskRequired += @('gui\quack.layout')
 foreach ($taskName in $taskRequired) {
     if (-not (Test-Path -LiteralPath (Join-Path $taskSource $taskName) -PathType Leaf)) { throw ('Missing source: '+$taskName) }
 }

@@ -1,0 +1,24 @@
+{
+  "Status": "ORIGINAL_ITEM_UPLOAD_AND_DELIVERY_CONFIRMED",
+  "Version": "1.1.0",
+  "WorkshopItemId": "3839146464",
+  "NewContentManifestId": "5128281062625025238",
+  "UploadFinishedAtLocal": "2026-12-30 15:55:49",
+  "Source": "HOST_STEAM_CLIENT_WORKSHOP_LOG",
+  "SourceLog": "C:\\Program Files (x86)\\Steam\\logs\\workshop_log.txt",
+  "Evidence": [
+    "[2026-12-30 15:55:41] [AppID 221100] Upload starting for workshop item 3839146464 by AppID 221100",
+    "[2026-12-30 15:55:46] [AppID 221100] Uploaded new content ( ManifestID 5128281062625025238 ) for item 3839146464.",
+    "[2026-12-30 15:55:49] [AppID 221100] Upload finished for workshop item 3839146464 : OK"
+  ],
+  "ContentFolderMatchesPreparedCandidate": true,
+  "AccidentalDuplicateItemId": "3866436802",
+  "DuplicateDeletionConfirmedBySteamLog": true,
+  "DuplicateDeletedAtLocal": "2026-12-30 15:55:26",
+  "InstalledVersion": "1.1.0",
+  "InstalledManifest": "5128281062625025238",
+  "DownloadedCandidateFilesMatch": true,
+  "InstalledPboMatchesCandidate": true,
+  "PublicPageIndependentlyVerified": false,
+  "DeliveryVerifiedAt": "2026-12-30T16:04:32.1778358+03:00"
+}

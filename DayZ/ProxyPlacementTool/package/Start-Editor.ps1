@@ -79,7 +79,7 @@ try {
     if (-not $RuntimeRoot) { $RuntimeRoot = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'ProxyPlacementTool' }
     $RuntimeRoot = [IO.Path]::GetFullPath($RuntimeRoot)
     $taskProfiles = Join-Path $RuntimeRoot 'profiles'
-    $taskVersion = '1.0.0'
+    $taskVersion = '1.1.0'
     Write-Host ('Proxy Placement Tool - '+$taskVersion+' / Medoedovich')
     Write-Host ('DayZDiag: '+$taskExecutable)
     Write-Host ('Test Range: '+$TestRange)

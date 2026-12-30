@@ -1,0 +1,12 @@
+{
+  "Status": "SAVE_IMPLEMENTATION_UNCHANGED",
+  "Version": "1.1.0",
+  "AuthorVerifiedPboSHA256": "75C26C7D0963D37138CC384E6342D65DD12BFF56C8695479FCFD22FEA874AFB0",
+  "CandidatePboSHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+  "ImplementationSHA256": "54AE66C2B0F6379BB9BF851A0934B2734110A68CA65E6654266DB57BB5B31C1F",
+  "AuthorVerifiedSource": "GitHubPublish/Mods/DayZ/ProxyPlacementTool/build/20261227-145157-257/iot_proxy_tool/scripts/5_Mission/IOTProxyTool.c",
+  "CandidateSource": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\GitHubPublish\\Mods\\DayZ\\ProxyPlacementTool\\build\\20261230-152613-634\\iot_proxy_tool\\scripts\\5_Mission\\IOTProxyTool.c",
+  "Scope": "Save, load, file IO, focused input and keyboard routing",
+  "NativeRegressionRequired": false,
+  "NativeRegression": "689 checks passed in each of Russian and English against this candidate PBO."
+}

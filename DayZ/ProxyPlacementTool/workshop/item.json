@@ -1,7 +1,6 @@
 {
   "title": "Proxy Placement Tool",
   "author": "Medoedovich",
-  "version": "1.0.0",
   "appId": 221100,
   "workshopItemId": "3839146464",
   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3839146464",
@@ -20,7 +19,6 @@
   "previewSha256": "71FE89A3BEDD302791CC82CF2583C0E6B38B1FF95D104C8403F6BB1AE0E40408",
   "description": "description-combined.bbcode.txt",
   "descriptionSha256": "AB17225BAD64CDA9E27666C6375EFD33E0B624E07B614226EB52115B38795713",
-  "publishedPboSha256": "AC8A616160B47BB992F220563221F4FA7F974FE439DCD4B764A584A5F61D9D2E",
   "discussionUrl": "https://discord.com/channels/452035973786632194/1575067129089228870/1575067129089228870",
   "alphaDiscussionUrl": "https://discord.com/channels/452035973786632194/1570899882439344158/1570899882439344158",
   "discussionUrlSource": "AUTHOR_PROVIDED_LINK_AND_PUBLICATION_SCREENSHOTS",
@@ -35,27 +33,7 @@
   "discordContact": "medoedovich",
   "communityLinksUpdateDate": "2026-11-25",
   "communityLinksVerifiedInEnglishAndRussian": false,
-  "updatedDate": "2026-11-25",
-  "publishedContentManifestId": "8375434699612165101",
   "descriptionBytes": 7785,
-  "workshopUploadStatus": "PUBLISHED_FILES_VERIFIED",
-  "downloadedCopyValidation": {
-    "Status": "FILES_MATCH_PREPARED_PACKAGE",
-    "Version": "1.0.0",
-    "VerifiedPackageFiles": 17,
-    "ValidatedDate": "2026-11-25",
-    "HostFilesystemChecked": true,
-    "RuntimeRetested": false,
-    "PreparedPackageRuntimeValidation": {
-      "Languages": [
-        "Russian",
-        "English"
-      ],
-      "ChecksPerLanguage": 658,
-      "LocalizationKeys": 410,
-      "FilePatching": false
-    }
-  },
   "descriptionSnapshotVersion": "0.2.0-alpha",
   "descriptionSnapshotStatus": "HISTORICAL_SNAPSHOT_CURRENT_DESCRIPTION_NOT_VERIFIED",
   "latestDescriptionDraft": "description-1.0.0-draft.bbcode.txt",
@@ -64,28 +42,116 @@
     "Date": "2026-11-17",
     "PublicTextIndependentlyVerified": false
   },
-  "changeNoteDraft": "changenote-1.0.0.bbcode.txt",
-  "changeNoteDraftVersion": "1.0.0",
   "gallery": {
     "UploadedManuallyByAuthor": true,
     "Images": 3,
     "Date": "2026-11-16",
     "LocalSource": "../docs/screenshots/0.3.0-alpha/"
   },
-  "latestAuthorReportedRelease": {
-    "version": "1.0.0",
-    "date": "2026-11-25",
-    "source": "AUTHOR_CONFIRMATION_IN_CHAT",
-    "downloadedCopyVerification": "FILES_MATCH_PREPARED_PACKAGE",
-    "record": "publication-1.0.0.json"
-  },
   "previewSnapshotStatus": "PREPARED_1.0.0_COVER_PUBLIC_PAGE_NOT_VERIFIED",
   "publicPageIndependentlyVerified": false,
+  "version": "1.1.0",
+  "updatedDate": "2026-12-30",
+  "workshopUploadStatus": "PUBLISHED_AND_DELIVERY_FILES_VERIFIED",
+  "publishedPboSha256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+  "expectedPublishedPboSha256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+  "publishedContentManifestId": "5128281062625025238",
+  "lastVerifiedDelivery": {
+    "Version": "1.1.0",
+    "PboSHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+    "ContentManifestId": "5128281062625025238",
+    "DownloadValidation": {
+      "Status": "FILES_MATCH_PREPARED_PACKAGE",
+      "Version": "1.1.0",
+      "ObservedVersion": "1.1.0",
+      "VerifiedPackageFiles": 17,
+      "ValidatedAt": "2026-12-30T16:04:32.1778358+03:00",
+      "HostFilesystemChecked": true,
+      "ObservedContentManifestId": "5128281062625025238",
+      "NewReleaseFilesVerified": true,
+      "RuntimeRetested": false,
+      "Report": "../docs/workshop-1.1.0-delivery-validation.json",
+      "PreparedPackageRuntimeValidation": {
+        "PackageFiles": 17,
+        "FilePatching": false,
+        "Languages": [
+          "Russian",
+          "English"
+        ],
+        "ChecksPerLanguage": 689,
+        "LocalizationKeys": 415
+      }
+    },
+    "RetainedDistVersion": "1.1.0",
+    "Record": "publication-1.1.0.json",
+    "PreviousDistBackup": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\backups\\published-dist-1.0.0-20261230-160552-111\\@ProxyPlacementTool"
+  },
+  "downloadedCopyValidation": {
+    "Status": "FILES_MATCH_PREPARED_PACKAGE",
+    "Version": "1.1.0",
+    "ObservedVersion": "1.1.0",
+    "VerifiedPackageFiles": 17,
+    "ValidatedAt": "2026-12-30T16:04:32.1778358+03:00",
+    "HostFilesystemChecked": true,
+    "ObservedContentManifestId": "5128281062625025238",
+    "NewReleaseFilesVerified": true,
+    "RuntimeRetested": false,
+    "Report": "../docs/workshop-1.1.0-delivery-validation.json",
+    "PreparedPackageRuntimeValidation": {
+      "PackageFiles": 17,
+      "FilePatching": false,
+      "Languages": [
+        "Russian",
+        "English"
+      ],
+      "ChecksPerLanguage": 689,
+      "LocalizationKeys": 415
+    }
+  },
+  "changeNoteDraft": "changenote-1.1.0.bbcode.txt",
+  "changeNoteDraftVersion": "1.1.0",
+  "latestAuthorReportedRelease": {
+    "record": "publication-1.1.0.json",
+    "source": "AUTHOR_CONFIRMATION_AND_HOST_STEAM_UPLOAD_LOG",
+    "version": "1.1.0",
+    "date": "2026-12-30",
+    "downloadedCopyVerification": "FILES_MATCH_PREPARED_PACKAGE",
+    "detectedCreatedWorkshopItemId": "3866436802",
+    "originalItemUpdateConfirmed": true,
+    "duplicateDeletionConfirmedBySteamLog": true
+  },
   "providedPublicationCopy": {
-    "Version": "1.0.0",
-    "Description": "description-1.0.0-draft.bbcode.txt",
-    "ChangeNotes": "changenote-1.0.0.bbcode.txt",
     "Source": "TEXT_PROVIDED_TO_AUTHOR_IN_CHAT",
-    "PublicTextIndependentlyVerified": false
+    "Description": "Existing description retained; public text not independently checked",
+    "PublicTextIndependentlyVerified": false,
+    "ChangeNotes": "changenote-1.1.0.bbcode.txt",
+    "Version": "1.1.0"
+  },
+  "uploadDiagnosis": "../docs/workshop-1.1.0-upload-diagnosis.json",
+  "publishedContentManifestSource": "HOST_INSTALLED_STEAM_MANIFEST_AND_SUCCESSFUL_UPLOAD_LOG",
+  "uploadConfirmation": "../docs/workshop-1.1.0-upload-confirmation.json",
+  "previousVerifiedDelivery": {
+    "Version": "1.0.0",
+    "PboSHA256": "AC8A616160B47BB992F220563221F4FA7F974FE439DCD4B764A584A5F61D9D2E",
+    "ContentManifestId": "8375434699612165101",
+    "DownloadValidation": {
+      "Status": "FILES_MATCH_PREPARED_PACKAGE",
+      "Version": "1.0.0",
+      "VerifiedPackageFiles": 17,
+      "ValidatedDate": "2026-11-25",
+      "HostFilesystemChecked": true,
+      "RuntimeRetested": false,
+      "PreparedPackageRuntimeValidation": {
+        "Languages": [
+          "Russian",
+          "English"
+        ],
+        "ChecksPerLanguage": 658,
+        "LocalizationKeys": 410,
+        "FilePatching": false
+      }
+    },
+    "RetainedDistVersion": "1.0.0",
+    "Record": "publication-1.0.0.json"
   }
 }

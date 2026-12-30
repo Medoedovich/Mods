@@ -1,0 +1,29 @@
+{
+  "Status": "NEW_WORKSHOP_ITEM_CREATED_INSTEAD_OF_UPDATE",
+  "Version": "1.1.0",
+  "CheckedAt": "2026-12-30T15:52:49.0702626+03:00",
+  "ExpectedWorkshopItemId": "3839146464",
+  "CreatedWorkshopItemId": "3866436802",
+  "CreatedItemUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866436802",
+  "PublisherLog": "D:\\SteamLibrary\\steamapps\\common\\DayZ Tools\\Bin\\Logs\\dayzpublisher.rpt",
+  "PublisherLogReadFromHost": true,
+  "PublisherEvidence": [
+    "2026-12-30 15:38:40,493: Steam Workshop item id is not set. Creating new item.",
+    "2026-12-30 15:38:40,928: Steam Workshop item '3866436802' was created.",
+    "2026-12-30 15:38:40,954: Publishing to Steam Workshop..."
+  ],
+  "UploadedContentSource": "build/20261230-152613-634/@ProxyPlacementTool",
+  "ContentSourceMatchesPreparedCandidate": true,
+  "InstalledOriginalItemVersion": "1.0.0",
+  "InstalledOriginalItemPboSHA256": "AC8A616160B47BB992F220563221F4FA7F974FE439DCD4B764A584A5F61D9D2E",
+  "InstalledOriginalItemManifest": "8375434699612165101",
+  "OriginalItemLatestManifestInLocalSteamMetadata": "8375434699612165101",
+  "InstalledFilesReadFromHost": true,
+  "PublicPageIndependentlyVerified": false,
+  "NewItemVisibilityVerified": false,
+  "OriginalItemUpdateConfirmed": true,
+  "Downloaded110FilesVerified": true,
+  "NextAction": "No remaining upload or delivery action; author manually announces the release in Discord.",
+  "ResolutionStatus": "ORIGINAL_ITEM_UPDATED_DUPLICATE_DELETED_DELIVERY_VERIFIED",
+  "ResolutionRecord": "workshop-1.1.0-upload-confirmation.json"
+}

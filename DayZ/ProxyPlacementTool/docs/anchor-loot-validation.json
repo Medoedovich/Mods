@@ -1,0 +1,18 @@
+{
+  "Feature": "Anchor loot filter and project shortcuts",
+  "Packaging": "UNPACKED_MISSION",
+  "Language": "Russian",
+  "CatalogChecks": 376,
+  "WorkflowChecks": 244,
+  "StateChecks": 105,
+  "CombinedWorkflowChecks": 349,
+  "SourceFingerprint": "1E68856309CCD4DB5C443D82DB848FE67D28C88DF9BF673A7D4E41110BD5240B",
+  "CatalogLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\item-maps\\20261227-131354-404-selftest\\profiles\\script_2026-12-27_13-13-54.log",
+  "StateLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\project-shortcuts\\20261227-140936-192-selftest\\profiles\\script_2026-12-27_14-09-36.log",
+  "WorkflowLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\projects\\20261227-141026-111-selftest\\profiles\\script_2026-12-27_14-10-27.log",
+  "PhysicalCtrlS": "Pending author keyboard check",
+  "VisualReview": "Pending author",
+  "EnglishValidation": "Deferred until Workshop release",
+  "PBOBuilt": false,
+  "Published": false
+}

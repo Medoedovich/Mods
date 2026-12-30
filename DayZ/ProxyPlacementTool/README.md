@@ -2,13 +2,15 @@
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3839146464) · [Русский](README-RU.md) · [Build from source](docs/BUILD.md) · [Validation](docs/VALIDATION.md) · [Publication rules](PUBLICATION.md)
 
-By **Medoedovich** · **1.0.0** · **DayZDiag offline only**
+By **Medoedovich** · **1.1.0** · **DayZDiag offline only**
 
 ![Editor overview with loot volumes, rotation controls and item hover preview](docs/screenshots/0.4.0-alpha/workshop/01-editor-overview.jpg)
 
 An offline authoring tool for placing items relative to buildings and wrecks, then exporting CE `dispatch` XML. Select an item, use the native Gizmo or enter exact coordinates and angles, inspect its take action and nearby inventory in character mode, and export the result.
 
 Use **Save project** to keep an editable scene and **Open project** to resume it after starting the editor. Export CE XML separately for the target mission.
+
+**1.1.0 is published and its Workshop files are verified.** All **17 downloaded files** from original item **3839146464** match the validated candidate by SHA-256, including its PBO, launcher and release manifest. Installed version: 1.1.0; Steam manifest: 5128281062625025238. `dist` contains the same verified files; the previous 1.0.0 distribution is backed up. The update adds anchor-compatible loot filtering, Ctrl+S, anchor-based project names, reliable project selection and double-click opening. See [delivery verification](docs/workshop-1.1.0-delivery-validation.json) and [publication record](workshop/publication-1.1.0.json).
 
 **1.0.0 was published manually by the author on 25 November 2026.** All 17 downloaded Workshop files match the tested package by SHA-256. The package includes Specific/Industrial subgroups and City/House families and passed 658 native checks in each of Russian and English, resolving 410 localization keys. See the [release record](docs/VALIDATION-1.0.0.md) and [new illustrated cover](workshop/1.0.0/preview-1.0.0-v2.jpg).
 

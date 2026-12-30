@@ -1,0 +1,20 @@
+{
+  "Feature": "Open project by double left click",
+  "Status": "VALIDATED_UNRELEASED",
+  "Language": "Russian",
+  "Checks": 123,
+  "DoubleClickChecks": 11,
+  "ProjectChecks": 39,
+  "SourceFingerprint": "E93216003F14B2C2F1A249F7EAC2DD6F6A98D2A6506E38A92F871592FD53AABE",
+  "NativeLog": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\project-shortcuts\\20261227-143153-314-selftest\\profiles\\script_2026-12-27_14-31-53.log",
+  "Runtime": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\validation\\project-shortcuts\\20261227-143153-314-selftest",
+  "OriginalProjectUnchanged": true,
+  "OriginalProjectSHA256": "77AFE50C6E17E267B221F72B6F257F8BDA5E92DEC889699E666991D964B8CC4F",
+  "AuthorProjectItems": 4,
+  "PhysicalDoubleClick": "CONFIRMED_BY_AUTHOR",
+  "PBOBuilt": false,
+  "WorkshopPublished": false,
+  "ClientRetained": true,
+  "PID": 6784,
+  "AuthorConfirmationDate": "2026-12-27"
+}

@@ -1,0 +1,55 @@
+{
+  "Status": "PUBLISHED_DELIVERY_FILES_VERIFIED",
+  "Version": "1.1.0",
+  "PreparedAt": "2026-12-30T15:31:44.9631465+03:00",
+  "Package": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\GitHubPublish\\Mods\\DayZ\\ProxyPlacementTool\\build\\20261230-152613-634\\@ProxyPlacementTool",
+  "Archive": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\artifacts\\ProxyPlacementTool-1.1.0-20261230-152613-634.zip",
+  "ArchiveSHA256": "80DAD685703443DE7DAE0CFF680705E57B2EDE59A27891C99BC2CB2C8834F7F3",
+  "PboSHA256": "89AC6C34A6D7BDF5440E204402793DDDC050124039B3CB37A9178E8F4B865290",
+  "PackageFiles": 17,
+  "ArchiveFilesVerified": 17,
+  "Validation": [
+    {
+      "Language": "Russian",
+      "Checks": 689,
+      "FeatureAssertions": 299,
+      "LocalizationKeys": 415,
+      "XmlExports": 6,
+      "Report": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\RELEASE-110-VALIDATION-Russian.json"
+    },
+    {
+      "Language": "English",
+      "Checks": 689,
+      "FeatureAssertions": 299,
+      "LocalizationKeys": 415,
+      "XmlExports": 6,
+      "Report": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\RELEASE-110-VALIDATION-English.json"
+    }
+  ],
+  "SourceMatchesBuild": true,
+  "InstalledCopiesMatch": true,
+  "LastPublishedVersion": "1.0.0",
+  "WorkshopItemId": "3839146464",
+  "RetainedPublishedDistribution": true,
+  "VisualReview": "AUTHOR_ON_REQUEST",
+  "Published": true,
+  "TechnicalValidation": "PASSED_RUSSIAN_AND_ENGLISH",
+  "AuthorChecks": {
+    "DoubleClick": "CONFIRMED_BY_AUTHOR",
+    "CtrlS": "AUTHOR_CONFIRMED_PRIOR_CANDIDATE_SAVE_IMPLEMENTATION_UNCHANGED",
+    "VisualReview": "AUTHOR_ON_REQUEST"
+  },
+  "FinalAuthorCheckDate": "2026-12-30",
+  "CtrlSConfirmationRecord": "docs/ctrl-s-author-validation.json",
+  "CtrlSSavePathProof": "docs/ctrl-s-unchanged-save-path.json",
+  "PublicationCopy": "Author updated the original Workshop item. Steam client log confirms successful upload to 3839146464, manifest 5128281062625025238. Exact public Change Notes text not independently checked.",
+  "DiscordAnnouncement": "Author posts after Workshop publication, with changes and screenshots when available.",
+  "PublicationDate": "2026-12-30",
+  "PublicationRecord": "workshop/publication-1.1.0.json",
+  "DownloadVerification": "FILES_MATCH_PREPARED_PACKAGE",
+  "UnexpectedCreatedWorkshopItemId": "3866436802",
+  "UploadConfirmation": "docs/workshop-1.1.0-upload-confirmation.json",
+  "DeliveryValidation": "docs/workshop-1.1.0-delivery-validation.json",
+  "RetainedDistributionVersion": "1.1.0",
+  "PreviousDistributionBackup": "C:\\Users\\Phil\\Documents\\ChatGPT\\DayZ\\ProxyPlacementTool\\release\\backups\\published-dist-1.0.0-20261230-160552-111\\@ProxyPlacementTool"
+}

@@ -1,3 +1,17 @@
+# 1.1.0 — 2026-12-30
+
+Published manually by the author on 30 December 2026. All 17 downloaded files from original Workshop item 3839146464 match the validated package by SHA-256; installed Steam manifest 5128281062625025238. See [delivery verification](docs/workshop-1.1.0-delivery-validation.json).
+
+- Show Kitka's duck and message for five seconds after the editor becomes ready, docked inside the lower-right sidebar. Keep the overlay pointer-transparent and show it only once per launch; adapt its position to window resizing.
+
+- Open a project by double-clicking its list row with the left mouse button. Reuse normal validation, scene replacement confirmation and Save / Don't save / Cancel protection. Keep pending confirmation when the native trailing click reselects the same row. Double-clicking in Save only selects the name; it never writes or overwrites a file.
+
+- Fix project-list selection in Open/Save dialogs. Handle native `OnItemSelected` events for mouse and keyboard navigation, and reselecting a highlighted row after editing the filename. Fill the filename without opening immediately, reset stale confirmation on selection changes, and retain explicit overwrite/replacement confirmation. Confirm compatibility with an unchanged public 1.0.0 project containing one shed and four items.
+
+- Add an optional Standard anchor loot filter in Items, using the anchor's installed source-map CE categories, usages, tags and ordinary Tier1–Tier4 candidates. Preserve the full catalog when disabled and show localized empty states when reference data cannot be resolved.
+- Add Ctrl+S: open Save for a new project, then update the named project directly with the existing backup mechanism. Finish focused numeric edits before capture and block duplicate held-key saves and modal actions.
+- Suggest the placed anchor's classname as a new project's default name. Preserve the current name for existing projects and keep explicit overwrite confirmation in the Save dialog.
+
 # 1.0.0 — 2026-11-25
 
 Published manually by the author on 25 November 2026. All 17 downloaded Workshop files match the validated package by SHA-256.

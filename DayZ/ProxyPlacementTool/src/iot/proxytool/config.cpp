@@ -16,7 +16,7 @@ class CfgMods
         dir = "ProxyPlacementTool";
         name = "Proxy Placement Tool";
         author = "Medoedovich";
-        version = "1.0.0";
+        version = "1.1.0";
         type = "mod";
         dependencies[] = {"Game", "World", "Mission"};
         class defs
